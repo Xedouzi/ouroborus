@@ -431,6 +431,40 @@ section>.caixa,.rodape>.caixa{position:relative;z-index:1}
  .js .surge,.js .surge .itens li,.js .surge li,.js .surge .no,.js .surge .rot .viva{opacity:1!important;translate:0 0!important;scale:1!important;transition:none!important}
  .site-mock,.aviso,.no,.no::after,.painel.visto .traco{transition:none}
 }
+
+/* projetos: pastas que abrem e mostram os papeis */
+#projetos{scroll-margin-top:0}
+#projetos .lead{color:#E7D6D8;max-width:34em}
+.pastas{list-style:none;padding:0;margin-top:clamp(56px,7vw,104px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,3vw,44px) clamp(20px,2.4vw,36px)}
+.pasta{--ease:cubic-bezier(.23,1,.32,1);position:relative;display:block;aspect-ratio:4/3;color:#fff;text-decoration:none;border-radius:12px;transition:transform .16s var(--ease);-webkit-tap-highlight-color:transparent}
+.pasta:active{transform:scale(.98)}
+.pasta-fundo{position:absolute;inset:9% 0 0 0;border-radius:4px 12px 12px 12px;background:color-mix(in oklab,var(--cor) 70%,#000)}
+.pasta-fundo::before{content:"";position:absolute;left:0;bottom:100%;width:40%;height:12%;border-radius:10px 10px 0 0;background:inherit}
+.papeis{position:absolute;left:7%;right:7%;top:17%;height:66%}
+.papel{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;background:#fff;border:5px solid #fff;border-radius:5px;box-shadow:0 10px 26px -8px #00000059;transform-origin:50% 100%;transition:transform .26s var(--ease)}
+.papel.p1{rotate:-2.5deg}.papel.p2{rotate:1.8deg}
+.pasta-frente{position:absolute;left:0;right:0;bottom:0;height:64%;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding:clamp(14px,1.4vw,20px);border-radius:12px;background:var(--cor);box-shadow:0 -1px 0 #ffffff2e inset,0 -14px 28px -18px #00000080;transform-origin:50% 100%;transform:perspective(1100px) rotateX(0);transition:transform .26s var(--ease)}
+.pasta-rotulo{display:grid;gap:4px;min-width:0}
+.pasta-rotulo b{font-size:clamp(18px,1.45vw,21px);font-weight:600;letter-spacing:-.01em;line-height:1.15}
+.pasta-rotulo span{font-size:14.5px;line-height:1.3;color:#FFFFFFC4}
+.pasta-seta{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#ffffff1f;transition:transform .26s var(--ease),background-color .2s ease}
+.pasta-seta svg{width:16px;height:16px}
+.pasta:focus-visible{outline:2px solid #fff;outline-offset:6px}
+@media (hover:hover) and (pointer:fine){
+ .pasta:hover .pasta-frente,.pasta:focus-visible .pasta-frente{transform:perspective(1100px) rotateX(-16deg);transition-duration:.42s}
+ .pasta:hover .papel,.pasta:focus-visible .papel{transition-duration:.48s}
+ .pasta:hover .p1,.pasta:focus-visible .p1{transform:translate(-10%,-36%) rotate(-6deg)}
+ .pasta:hover .p2,.pasta:focus-visible .p2{transform:translate(10%,-46%) rotate(5deg);transition-delay:.04s}
+ .pasta:hover .p3,.pasta:focus-visible .p3{transform:translate(0,-58%);transition-delay:.08s}
+ .pasta:hover .pasta-seta,.pasta:focus-visible .pasta-seta{transform:translateX(3px);background:#ffffff38}
+}
+@media (hover:none),(pointer:coarse){.p1{transform:translate(-5%,-12%) rotate(-3deg)}.p2{transform:translate(5%,-16%) rotate(3deg)}.p3{transform:translateY(-20%)}}
+@media (max-width:1100px){.pastas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.pastas{grid-template-columns:minmax(0,1fr);gap:56px}}
+@media (prefers-reduced-motion:reduce){.pasta,.papel,.pasta-frente,.pasta-seta{transition:none!important}}
+.js .pastas.surge li{opacity:0;translate:0 18px}
+.pastas.surge.visto li{opacity:1;translate:0 0;transition:opacity .6s ease calc(.15s + var(--i,0)*70ms),translate .7s cubic-bezier(.16,1,.3,1) calc(.15s + var(--i,0)*70ms)}
+@media (prefers-reduced-motion:reduce){.js .pastas.surge li{opacity:1!important;translate:0 0!important;transition:none!important}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 <noscript><style>.entra{opacity:1!important;transform:none!important}.plano{display:block}#cena{display:none}</style></noscript>
@@ -441,6 +475,7 @@ section>.caixa,.rodape>.caixa{position:relative;z-index:1}
   <button id="menu-botao" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span><span></span></button>
   <nav id="menu" aria-label="Principal">
     <a href="#servicos">Nossos serviços</a>
+    <a href="#projetos">Projetos</a>
     <a href="#como">Como trabalhamos</a>
     <a href="#contato">Contato</a>
     <a class="btn" href="https://wa.me/5516992793465?text=Ol%C3%A1.%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Fale conosco</a>
@@ -522,6 +557,16 @@ section>.caixa,.rodape>.caixa{position:relative;z-index:1}
   <div class="cena terminal surge"><div class="term-topo"><span class="pulso" aria-hidden="true"></span>Todos os sistemas operacionais</div><ol class="term-linhas" aria-hidden="true"></ol></div>
 </div></section>
 </div>
+<section class="bloco escuro" id="projetos"><div class="caixa">
+  <div class="surge"><h2>Projetos que já desenvolvemos</h2>
+  <p class="lead">Um projeto de cliente e três projetos conceito, criados para mostrar como trabalhamos em cada ramo. Abra uma pasta para conhecer o site.</p></div>
+  <ul class="pastas surge">
+    <li style="--i:0"><a class="pasta" href="https://xedouzi.github.io/carvalho-otero/" target="_blank" rel="noopener" style="--cor:#123552"><span class="pasta-fundo" aria-hidden="true"></span><span class="papeis" aria-hidden="true"><img class="papel p1" src="img/projetos/co-3.webp" width="640" height="364" alt="" loading="lazy" decoding="async"><img class="papel p2" src="img/projetos/co-2.webp" width="640" height="364" alt="" loading="lazy" decoding="async"><img class="papel p3" src="img/projetos/co-1.webp" width="640" height="364" alt="" loading="lazy" decoding="async"></span><span class="pasta-frente"><span class="pasta-rotulo"><b>Carvalho e Otero</b><span>Imobiliária · site institucional</span></span><span class="pasta-seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a></li>
+    <li style="--i:1"><a class="pasta" href="projetos/loja-pesca/" style="--cor:#0B2B45"><span class="pasta-fundo" aria-hidden="true"></span><span class="papeis" aria-hidden="true"><img class="papel p1" src="img/projetos/loja-pesca-3.webp" width="640" height="364" alt="" loading="lazy" decoding="async"><img class="papel p2" src="img/projetos/loja-pesca-2.webp" width="640" height="364" alt="" loading="lazy" decoding="async"><img class="papel p3" src="img/projetos/loja-pesca-1.webp" width="640" height="364" alt="" loading="lazy" decoding="async"></span><span class="pasta-frente"><span class="pasta-rotulo"><b>Correnteza Pesca</b><span>Loja virtual · projeto conceito</span></span><span class="pasta-seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a></li>
+    <li style="--i:2"><a class="pasta" href="projetos/corretora/" style="--cor:#12392D"><span class="pasta-fundo" aria-hidden="true"></span><span class="papeis" aria-hidden="true"><img class="papel p1" src="img/projetos/corretora-3.webp" width="640" height="364" alt="" loading="lazy" decoding="async"><img class="papel p2" src="img/projetos/corretora-2.webp" width="640" height="364" alt="" loading="lazy" decoding="async"><img class="papel p3" src="img/projetos/corretora-1.webp" width="640" height="364" alt="" loading="lazy" decoding="async"></span><span class="pasta-frente"><span class="pasta-rotulo"><b>Ipê Seguros</b><span>Corretora · projeto conceito</span></span><span class="pasta-seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a></li>
+    <li style="--i:3"><a class="pasta" href="projetos/veterinaria/" style="--cor:#142E8C"><span class="pasta-fundo" aria-hidden="true"></span><span class="papeis" aria-hidden="true"><img class="papel p1" src="img/projetos/veterinaria-3.webp" width="640" height="364" alt="" loading="lazy" decoding="async"><img class="papel p2" src="img/projetos/veterinaria-2.webp" width="640" height="364" alt="" loading="lazy" decoding="async"><img class="papel p3" src="img/projetos/veterinaria-1.webp" width="640" height="364" alt="" loading="lazy" decoding="async"></span><span class="pasta-frente"><span class="pasta-rotulo"><b>Jatobá Veterinária</b><span>Clínica · projeto conceito</span></span><span class="pasta-seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a></li>
+  </ul>
+</div></section>
 <section class="faixa" id="como"><div class="caixa como">
   <div class="como-lado surge">
     <h2>O trabalho continua depois da entrega</h2>
