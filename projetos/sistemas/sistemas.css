@@ -36,7 +36,9 @@
 .negocio.levando{opacity:.4}
 .crm-ficha{background:#1B1D45;padding:22px;display:flex;flex-direction:column;gap:14px}
 .crm-ficha .vazio{margin:auto;text-align:center;color:#B9BCE8;max-width:15em}
-.crm-ficha h4{font-size:22px;font-weight:540;letter-spacing:-.02em}
+.crm-ficha{min-width:0}
+.nota{min-width:0;overflow-wrap:anywhere}
+.crm-ficha h4{overflow-wrap:anywhere;font-size:22px;font-weight:540;letter-spacing:-.02em}
 .crm-ficha h4+p{font-size:28px;letter-spacing:-.025em;font-variant-numeric:tabular-nums;color:#C9F26B}
 .crm-etapas{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
 .crm-etapas button{height:44px;padding:0;position:relative}
@@ -234,7 +236,10 @@
  .crm-topo{display:grid;grid-template-columns:auto auto auto;justify-content:space-between;gap:12px;padding:14px 16px}
  .crm-topo b{font-size:17px}
  .crm-regua{grid-column:1/-1}
- .crm-quadro{padding:14px 9px 14px;scroll-padding-left:9px;scrollbar-width:none}
+ .crm-quadro{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 0;overflow:visible;padding:14px 9px}
+ .crm-col{padding:4px 5px}.crm-col>p{margin-bottom:8px}.crm-col ul{gap:7px}
+ .negocio{padding:10px 11px;gap:5px}
+ .negocio b{overflow-wrap:anywhere}.negocio span{flex-wrap:wrap;gap:4px}
  .crm-novo{padding:14px 16px}
  .crm-ficha:has(.vazio){display:none}
  .ag-lado{order:2;padding:18px 16px}
@@ -249,4 +254,17 @@
  .caixa-prod{min-height:0;gap:2px}
  .caixa-prod .cx{height:62px;margin-top:6px}
  .caixa-prod .nome{font-size:15px}
+}
+@media (max-width:350px){
+ .crm-topo{padding:14px 12px;gap:10px 8px}
+ .crm-topo div{font-size:12.5px}.crm-topo b{font-size:15px}
+ .crm-quadro{padding:12px 5px}
+ .negocio{padding:9px 9px}.negocio span{font-size:13px}.negocio i{width:23px;height:23px;font-size:10.5px}
+}
+@media (max-width:300px){
+ .crm-topo{grid-template-columns:minmax(0,1fr)}
+ .crm-topo div:not(.crm-regua){display:flex;justify-content:space-between;align-items:baseline}
+ .crm-quadro{grid-template-columns:minmax(0,1fr)}
+ .ag-dias{gap:4px;padding:12px 8px 0}.ag-dias button{padding:0;font-size:13px}
+ .crm-ficha h4+p{font-size:21px}
 }
