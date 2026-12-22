@@ -3,11 +3,11 @@
 .projeto.t-crm{background:#15163A;color:#fff}
 .projeto.t-agenda{background:#DDF1EA}
 .projeto.t-estoque{background:#F6C445}
-.projeto.t-os{background:#1F5FD6;color:#fff}
+.projeto.t-os{background:#E1E5E8}
 .t-crm .texto,.t-crm .nota{color:#C6C8EC}
 .t-agenda .texto,.t-agenda .nota{color:#24544A}
 .t-estoque .texto,.t-estoque .nota{color:#3F2E05}
-.t-os .texto,.t-os .nota{color:#E3ECFF}
+.t-os .texto,.t-os .nota{color:#3E4A50}
 .app{margin-top:clamp(28px,3vw,44px);border-radius:16px;overflow:hidden;min-width:0;font-size:15px}
 :where(.app) button{font:inherit;color:inherit}
 .nota+.nota{margin-top:4px}
@@ -119,25 +119,25 @@
 
 /* 4. Ordens de servico: escritorio e celular do tecnico em tempo real */
 .os{overflow:visible;display:grid;grid-template-columns:minmax(0,1fr) 316px;gap:clamp(24px,4vw,64px);align-items:center;font-stretch:108%}
-.os-mesa{background:#fff;color:var(--tinta);border-radius:16px;box-shadow:0 26px 60px #0A2A6B59;padding:8px 0;min-width:0}
+.os-mesa{background:#fff;color:var(--tinta);border-radius:16px;box-shadow:0 26px 60px #1B2E3329;padding:8px 0;min-width:0}
 .os-mesa h3{padding:18px 24px 14px;font-size:19px;font-weight:600}
-.os-lin{width:100%;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(80px,1fr) 122px;gap:18px;align-items:center;text-align:left;padding:16px 24px;border-top:1px solid #1F5FD61F;transition:background-color .18s ease}
-.os-lin[aria-pressed=true]{background:#E8F0FF}
+.os-lin{width:100%;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(80px,1fr) 122px;gap:18px;align-items:center;text-align:left;padding:16px 24px;border-top:1px solid #1F5C661F;transition:background-color .18s ease}
+.os-lin[aria-pressed=true]{background:#E7F0F1}
 .os-lin b{display:block;font-size:16px;font-weight:580}
 .os-lin small{font-size:14px;color:var(--apoio)}
-.os-prog{height:10px;border-radius:5px;background:#1F5FD622;overflow:hidden}
-.os-prog i{display:block;height:100%;width:100%;background:#1F5FD6;border-radius:5px;transform-origin:0 50%;transform:scaleX(var(--v));transition:transform .4s var(--ease),background-color .3s ease}
+.os-prog{height:10px;border-radius:5px;background:#1F5C6622;overflow:hidden}
+.os-prog i{display:block;height:100%;width:100%;background:#1F5C66;border-radius:5px;transform-origin:0 50%;transform:scaleX(var(--v));transition:transform .4s var(--ease),background-color .3s ease}
 .os-prog.fim i{background:#12915A}
 .os-sit{justify-self:end;font-size:14px;font-weight:580;padding:5px 11px;border-radius:20px;background:#FFE7D1;color:#8A3E00;white-space:nowrap}
-.os-sit.and{background:#DCE8FF;color:#174BAC}.os-sit.fim{background:#D8F3E5;color:#0B6B41}
-.os-aviso{padding:14px 24px;border-top:1px solid #1F5FD61F;font-size:15px;color:#174BAC;min-height:50px}
-.fone-tec{width:100%;max-width:316px;justify-self:center;background:#0B1530;border-radius:44px;padding:11px;box-shadow:0 30px 60px #06184280}
-.fone-tela{background:#F3F6FF;color:var(--tinta);border-radius:34px;padding:22px 18px 18px;min-height:560px;display:flex;flex-direction:column;gap:14px;font-stretch:100%}
+.os-sit.and{background:#D7E8EA;color:#174A53}.os-sit.fim{background:#D8F3E5;color:#0B6B41}
+.os-aviso{padding:14px 24px;border-top:1px solid #1F5C661F;font-size:15px;color:#174A53;min-height:50px}
+.fone-tec{width:100%;max-width:316px;justify-self:center;background:#17191C;border-radius:44px;padding:11px;box-shadow:0 30px 60px #1B2E3340}
+.fone-tela{background:#F1F4F4;color:var(--tinta);border-radius:34px;padding:22px 18px 18px;min-height:560px;display:flex;flex-direction:column;gap:14px;font-stretch:100%}
 .fone-tela header{font-size:14px;color:var(--apoio)}
 .fone-tela header b{display:block;font-size:22px;font-weight:600;color:var(--tinta);letter-spacing:-.02em;line-height:1.15;margin:2px 0}
 .fone-tela label{display:flex;align-items:center;gap:12px;background:#fff;border-radius:12px;padding:0 14px;min-height:50px;font-size:15.5px;cursor:pointer}
-.fone-tela input{appearance:none;width:24px;height:24px;min-height:0;padding:0;border-radius:50%;border:2px solid #1F5FD6;flex:none;display:grid;place-items:center;cursor:pointer}
-.fone-tela input:checked{background:#1F5FD6}
+.fone-tela input{appearance:none;width:24px;height:24px;min-height:0;padding:0;border-radius:50%;border:2px solid #1F5C66;flex:none;display:grid;place-items:center;cursor:pointer}
+.fone-tela input:checked{background:#1F5C66}
 .fone-tela input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;rotate:45deg;translate:0 -1px}
 .fone-tela input:checked+span{color:var(--apoio);text-decoration:line-through}
 .fone-tela .lista-tec{display:grid;gap:8px}
@@ -153,7 +153,7 @@
  .crm-b:hover{background:#D8F98A}.crm-b.leve:hover{background:#ffffff2b}
  .ag-vaga:not(.sel):hover{background:#E9F7F2}
  .caixa-prod:not([aria-pressed=true]):hover .cx{transform:translateY(-4px)}
- .os-lin:not([aria-pressed=true]):hover{background:#F4F8FF}
+ .os-lin:not([aria-pressed=true]):hover{background:#F3F7F7}
 }
 @media (max-width:1080px){
  .crm,.estq{grid-template-columns:minmax(0,1fr)}
@@ -179,4 +179,50 @@
  .os-lin{grid-template-columns:minmax(0,1fr) auto;gap:10px 12px;padding:15px 18px}
  .os-lin .os-prog{grid-column:1/-1;grid-row:2}
  .os-mesa h3,.os-aviso{padding-left:18px;padding-right:18px}
+}
+/* computador: tudo numa tela so */
+@media (min-width:901px){
+ .projeto.t-crm,.projeto.t-agenda,.projeto.t-estoque,.projeto.t-os{padding:30px 0}
+ .app{margin-top:16px;font-size:14.5px}
+ .app input,.app select{min-height:38px;padding:6px 11px;font-size:15px}
+ .crm{grid-template-columns:minmax(0,1fr) 270px}
+ .crm-topo{padding:12px 18px}.crm-topo b{font-size:18px}
+ .crm-quadro{min-height:290px;padding:12px 8px}
+ .crm-col>p{margin-bottom:8px}.crm-col ul{gap:7px}
+ .negocio{padding:9px 11px;gap:3px}.negocio b{font-size:15px}
+ .negocio i{width:24px;height:24px;font-size:11px}
+ .crm-ficha{padding:16px;gap:8px}
+ .crm-ficha h4{font-size:18px}.crm-ficha h4+p{font-size:22px}
+ .crm-etapas button{height:28px}.crm-etapas button::before{top:10px}
+ .crm-b{min-height:38px}
+ .crm-hist{gap:6px;font-size:14px}.crm-hist li:nth-child(n+4){display:none}
+ .crm-novo{padding:10px 18px}
+ .agenda{grid-template-columns:230px minmax(0,1fr)}
+ .ag-lado{padding:16px;gap:10px}.ag-lado h3{font-size:19px}.ag-lado h3 br{display:none}
+ .ag-lado form{gap:8px}.ag-lado label{gap:3px;font-size:14px}.ag-hora{font-size:15px}
+ .ag-b{min-height:40px;margin-top:4px}
+ .ag-filtros button{min-height:28px;font-size:14.5px}
+ .ag-semana{--h:35px;padding-bottom:10px}
+ .ag-semana header{padding:9px 8px 12px;display:flex;align-items:baseline;justify-content:center;gap:7px}
+ .ag-semana header b{font-size:18px}
+ .ag-ev{padding:3px 8px;flex-direction:row;flex-wrap:wrap;align-content:flex-start;align-items:baseline;gap:0 7px;line-height:26px}
+ .ag-ev span{white-space:nowrap}
+ .prateleiras{padding:18px 26px;gap:22px;align-content:center}
+ .prat{padding-bottom:12px}.prat::after{height:10px}
+ .caixa-prod{gap:3px;min-height:0}.caixa-prod .cx{height:92px;margin-top:7px}
+ .estq{grid-template-columns:minmax(0,1fr) 290px}
+ .estq-lado{padding:16px;gap:14px}
+ .etiqueta{padding:12px 14px;gap:6px}.etiqueta h4{font-size:19px}.barras-cod{height:28px}
+ .mov b{font-size:34px}.mov button{height:42px}
+ .compras h4{font-size:16px;margin-bottom:4px}.compras li{padding:5px 0;font-size:14.5px}.compras p{margin-top:6px}
+ .os{grid-template-columns:minmax(0,1fr) 270px;gap:44px}
+ .os-mesa h3{padding:10px 20px;font-size:17px}
+ .os-lin{padding:11px 20px}.os-aviso{padding:11px 20px;min-height:42px}
+ .fone-tec{border-radius:34px;padding:8px;max-width:270px}
+ .fone-tela{border-radius:27px;padding:16px 14px 14px;min-height:0;gap:10px}
+ .fone-tela header{font-size:13.5px}.fone-tela header b{font-size:18px}
+ .fone-tela .lista-tec{gap:5px}
+ .fone-tela label{min-height:38px;font-size:14.5px;padding:0 11px}
+ .fone-tela input{width:21px;height:21px;min-height:0;padding:0}
+ .assina{height:68px}.os-b{min-height:42px}
 }

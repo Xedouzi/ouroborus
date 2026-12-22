@@ -23,8 +23,8 @@
 .fio{fill:none;stroke:#8A6E76;stroke-width:2.4;transition:stroke .25s ease}
 .fio.sub{stroke-dasharray:5 6}
 .fio.feito{stroke:#45D08A}
-.pulso-fio{fill:none;stroke:#D7FFE9;stroke-width:4;stroke-linecap:round;stroke-dasharray:14 1000;animation:corre .55s linear forwards}
-@keyframes corre{from{stroke-dashoffset:14}to{stroke-dashoffset:calc(var(--l)*-1)}}
+.pulso-fio{fill:none;stroke:#45D08A;stroke-width:2.4;stroke-dasharray:var(--l);animation:enche .4s cubic-bezier(.45,0,.3,1) both}
+@keyframes enche{from{stroke-dashoffset:var(--l)}to{stroke-dashoffset:0}}
 .fio-txt{fill:#D9C3C7;font:520 13px Archivo,Arial,sans-serif;text-anchor:middle;paint-order:stroke;stroke:#1D0F13;stroke-width:6px}
 .fio-txt.feito{fill:#7BEBB2}
 .no-fx{position:absolute;width:140px;margin-left:-70px;margin-top:-37px;display:flex;flex-direction:column;align-items:center;text-align:center;touch-action:pan-x pan-y;cursor:grab;user-select:none}
@@ -37,13 +37,14 @@
 .no-fx.mini .cubo{width:60px;height:60px;border-radius:50%;margin-top:7px}
 .no-fx svg{width:32px;height:32px}
 .no-fx.mini svg{width:26px;height:26px}
-.no-fx b{font-size:14.5px;font-weight:580;line-height:1.2;margin-top:9px;color:#fff}
+.no-fx b{white-space:nowrap;font-size:14.5px;font-weight:580;line-height:1.2;margin-top:9px;color:#fff}
 .no-fx small{font-size:13px;color:#CDB6BB;line-height:1.25;margin-top:2px}
 .no-fx[aria-pressed=true] .cubo{background:#553A46}
-.no-fx.roda .cubo{border-color:#FFB454;transform:scale(1.06)}
-.no-fx.roda .cubo::before{content:"";position:absolute;inset:-7px;border-radius:inherit;border:2.5px solid transparent;border-top-color:#FFB454;animation:gira .7s linear infinite}
-.no-fx.gatilho.roda .cubo::before,.no-fx.agente.roda .cubo::before{display:none}
-@keyframes gira{to{rotate:360deg}}
+/* a luz percorre a propria borda do no: so o angulo gira, a forma fica parada */
+@property --giro{syntax:"<angle>";inherits:false;initial-value:0deg}
+.no-fx.roda .cubo{border-color:#FFB4544D}
+.no-fx.roda .cubo::before{content:"";position:absolute;inset:-2px;padding:2.5px;border-radius:inherit;background:conic-gradient(from var(--giro),#FFB45400 25%,#FFB454 92%,#FFE2B8 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:luz .9s linear infinite}
+@keyframes luz{to{--giro:360deg}}
 .no-fx.ok .cubo{border-color:#45D08A}
 .no-fx.ok .cubo::after{content:"";position:absolute;right:7px;bottom:8px;width:6px;height:11px;border:solid #45D08A;border-width:0 2.5px 2.5px 0;rotate:42deg}
 .fx-lado{padding:20px;background:#2B1A20;border-left:1px solid #ffffff14;display:flex;flex-direction:column;gap:14px;min-width:0}
@@ -100,24 +101,24 @@
 .rec-b:disabled{opacity:.45}
 
 /* lembretes no celular */
-.projeto.t-lem{background:#FFD9C7}
-.t-lem .texto,.t-lem .nota{color:#6B2A10}
+.projeto.t-lem{background:#DDE7ED}
+.t-lem .texto,.t-lem .nota{color:#34495A}
 .lem{margin-top:clamp(28px,3vw,44px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,360px);gap:clamp(28px,5vw,84px);align-items:center}
 .lem h3{font-size:clamp(22px,2vw,28px);font-weight:480;letter-spacing:-.022em}
 .lem h3 b{font-weight:640}
 .lem-faixa{margin:26px 0 30px}
-.lem-faixa input{appearance:none;width:100%;height:44px;min-height:0;padding:0;border:0;background:linear-gradient(#8A3412,#8A3412) center/100% 4px no-repeat;cursor:pointer}
+.lem-faixa input{appearance:none;width:100%;height:44px;min-height:0;padding:0;border:0;background:linear-gradient(#5E7C90,#5E7C90) center/100% 4px no-repeat;cursor:pointer}
 .lem-faixa input:focus{outline:none}
-.lem-faixa input::-webkit-slider-thumb{appearance:none;width:32px;height:32px;border-radius:50%;background:#C8102E;border:5px solid #fff;box-shadow:0 4px 12px #6B2A1055}
+.lem-faixa input::-webkit-slider-thumb{appearance:none;width:32px;height:32px;border-radius:50%;background:#C8102E;border:5px solid #fff;box-shadow:0 4px 12px #1F344355}
 .lem-faixa input::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#C8102E;border:5px solid #fff}
-.lem-faixa input:focus-visible::-webkit-slider-thumb{outline:3px solid #6B2A10;outline-offset:2px}
+.lem-faixa input:focus-visible::-webkit-slider-thumb{outline:3px solid #34495A;outline-offset:2px}
 .lem-linha{display:grid;gap:2px}
 .lem-linha button{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;text-align:left;width:100%;min-height:58px;padding:8px 14px;border-radius:12px;font-size:16px;transition:background-color .18s ease,opacity .2s ease}
 .lem-linha b{font-weight:600;font-variant-numeric:tabular-nums}
 .lem-linha button[aria-pressed=true]{background:#fff}
-.lem-linha button.espera{opacity:.55}
+.lem-linha button.espera{color:#5B6B77}
 .lem-linha small{font-size:14.5px}
-.zapfone{background:#1B1B1F;border-radius:44px;padding:11px;box-shadow:0 30px 60px #6B2A104D}
+.zapfone{background:#1B1B1F;border-radius:44px;padding:11px;box-shadow:0 30px 60px #1F344333}
 .zapfone>div{background:#EFE7DD;border-radius:34px;overflow:hidden;min-height:470px;display:flex;flex-direction:column}
 .zapfone header{background:#0B6B5B;color:#fff;padding:22px 20px 14px;font-weight:580;font-size:17px}
 .zapfone header small{display:block;font-weight:400;font-size:13.5px;color:#D5F0EA}
@@ -134,4 +135,39 @@
  .lem-linha button:not([aria-pressed=true]):hover{background:#ffffff70}
 }
 @media (max-width:1000px){.fx-corpo,.pl,.rec,.lem{grid-template-columns:minmax(0,1fr)}.fx-lado{border-left:0;border-top:1px solid #ffffff14}.zapfone{width:100%;max-width:360px;justify-self:center}}
-@media (max-width:560px){.fx-rodar,.fx-caso{width:100%;justify-content:center}.fx-caso button{flex:1}.fx-tela{height:450px}.pl td input{padding:8px 7px;font-size:16px}.pl th{padding:8px 7px}.pl-graf{gap:7px}.rec-papel{rotate:none}.lem-linha button{grid-template-columns:50px minmax(0,1fr) auto;padding:8px 10px;gap:8px}}
+@media (max-width:560px){.fx-rodar,.fx-caso{width:100%;justify-content:center}.fx-caso button{flex:1}.fx-tela{height:450px}.fx-lado{min-height:300px}.pl td input{padding:8px 7px;font-size:16px}.pl th{padding:8px 7px}.pl-graf{gap:7px}.rec-papel{rotate:none}.lem-linha button{grid-template-columns:50px minmax(0,1fr) auto;padding:8px 10px;gap:8px}}
+/* computador: tudo numa tela so */
+@media (min-width:901px){
+ .projeto.t-fluxo{padding:30px 0}
+ .fx,.pl,.rec,.lem{margin-top:18px}
+ .fx-abas{padding:7px 8px 0}.fx-abas button{min-height:38px;padding:0 15px;font-size:15px}
+ .fx-barra{padding:9px 14px}.fx-barra p{font-size:15px}
+ .fx-caso button{min-height:32px;font-size:14.5px}
+ .fx-rodar{min-height:40px;padding:0 17px}
+ .fx-corpo{grid-template-columns:minmax(0,1fr) 260px}
+ .fx-tela{height:322px;min-width:780px}
+ .no-fx{width:124px;margin-left:-62px;margin-top:-28px}
+ .no-fx .cubo{width:56px;height:56px;border-radius:12px}
+ .no-fx.gatilho .cubo{border-radius:28px 12px 12px 28px}
+ .no-fx.agente{width:150px;margin-left:-75px}.no-fx.agente .cubo{width:132px}
+ .no-fx.mini{width:90px;margin-left:-45px}.no-fx.mini .cubo{width:46px;height:46px;border-radius:50%;margin-top:5px}
+ .no-fx svg{width:25px;height:25px}.no-fx.mini svg{width:21px;height:21px}
+ .no-fx b{font-size:14px;margin-top:6px}.no-fx small{font-size:12.5px;margin-top:0}
+ .no-fx.ok .cubo::after{right:5px;bottom:5px;width:5px;height:9px}
+ .fx-lado{padding:14px;gap:9px}.fx-lado h3{font-size:17px}.fx-lado>p{font-size:14.5px}
+ .fx-dados{padding:2px 12px}.fx-dados div{padding:7px 0;font-size:14.5px}
+ .fx-log{padding:9px 14px;min-height:38px;gap:3px 16px;font-size:13.5px}
+ .pl-folha header{padding:7px 14px}.pl-folha header button{min-height:34px}
+ .pl th{padding:5px 10px}.pl td input{min-height:36px;padding:5px 10px;font-size:15px}
+ .pl-rel{padding:18px 22px;gap:12px}.pl-rel h3 b{font-size:36px}
+ .pl-graf{height:128px}.pl-b{min-height:40px}
+ .rec{gap:56px}.rec form{gap:12px}.rec form label{gap:0}.rec form input{font-size:19px;min-height:40px;padding:3px 0}
+ .rec-b{min-height:42px;margin-top:4px}
+ .rec-papel{padding:28px 34px;font-size:16px;line-height:1.55}.rec-papel h4{font-size:21px;padding-bottom:10px;margin-bottom:12px}.rec-papel .ass{margin-top:34px}
+ .lem{grid-template-columns:minmax(0,1fr) 280px;gap:56px}
+ .lem h3{font-size:21px}.lem-faixa{margin:4px 0 8px}.lem-faixa input{height:36px}
+ .lem-linha button{min-height:42px;padding:5px 12px;font-size:15px}
+ .zapfone{border-radius:34px;padding:8px}.zapfone>div{border-radius:27px;min-height:350px}
+ .zapfone header{padding:14px 16px 10px;font-size:16px}
+ .zapfone p{font-size:15px;margin:14px 12px 0 30px}
+}

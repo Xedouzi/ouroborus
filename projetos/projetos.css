@@ -31,15 +31,22 @@ ul,ol{list-style:none;padding:0}
 #menu-botao[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 #menu-botao[aria-expanded=true] span:nth-child(2){opacity:0}
 #menu-botao[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-#contato{background:var(--faixa);color:#fff;padding:clamp(48px,6vw,88px) 0}
-#contato h2{font-size:clamp(28px,3.1vw,44px);font-weight:500;letter-spacing:-.025em;line-height:1.12}
-#contato p{font-size:clamp(17px,1.35vw,19px);line-height:1.45;color:#C9CBD1;max-width:36em;margin-top:12px}
+#contato{background:var(--faixa);color:#fff;padding:clamp(40px,3.4vw,52px) 0}
+#contato .caixa{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 48px}
+#contato h2{font-size:clamp(26px,2.3vw,34px);font-weight:500;letter-spacing:-.025em;line-height:1.12}
+#contato p{font-size:16.5px;line-height:1.45;color:#C9CBD1;margin-top:8px}
 #contato .btn{background:#fff;color:var(--tinta)}
-.acoes{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:24px}
+.acoes{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}
 .tel{font-size:17px;padding:12px 0}
-.rodape{background:var(--faixa);color:#C9CBD1;border-top:1px solid #ffffff24;font-size:14px}
-.rodape .caixa{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;padding-top:18px;padding-bottom:18px}
-.cnpj{margin-left:14px;padding-left:14px;border-left:1px solid #ffffff2e}
+.rodape{background:var(--faixa);color:#C9CBD1;font-size:14.5px}
+.rodape .caixa>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 32px;padding:18px 0 22px;border-top:1px solid #ffffff24}
+.rodape .assin{color:#fff}
+.rodape .assin svg{width:30px;height:30px}
+.rodape .assin path{fill:currentColor}
+.rodape .assin b{font-size:16px}
+.rodape nav{display:flex;flex-wrap:wrap;gap:0 24px}
+.rodape nav a{padding:10px 0;color:#fff}
+.rodape nav a:hover{text-decoration:underline;text-underline-offset:4px}
 
 /* cabeca da pagina */
 .cabeca{padding:clamp(28px,4vw,56px) 0 clamp(40px,5vw,72px)}
@@ -99,7 +106,33 @@ input:focus,select:focus{outline:2px solid var(--acento);outline-offset:-1px;bor
 @media (max-width:560px){
  .trilho{display:grid;grid-template-columns:1fr 1fr}
  .trilho a{text-align:center;padding:12px 8px}
- .cnpj{display:block;margin:4px 0 0;padding:0;border:0}
+ .acoes{width:100%}
+ .rodape .caixa>div{flex-direction:column;align-items:flex-start}
+ .rodape nav{display:grid;grid-template-columns:auto auto;gap:0 32px}
  #contato .btn,.par .btn{width:100%}
 }
+/* computador: cada projeto cabe inteiro numa tela de 768 px */
+@media (min-width:901px){
+ :root{--largura:1140px}
+ .topo .caixa{height:62px}
+ .assin svg{width:38px;height:38px}.assin b{font-size:19px}
+ .btn{min-height:44px;padding:0 20px;font-size:15.5px}
+ .cabeca{padding:14px 0 34px}
+ h1{font-size:clamp(40px,4vw,54px);margin-top:4px}
+ .lead{font-size:17px;margin-top:10px;max-width:none}
+ .trilho{margin-top:18px}
+ .trilho a{padding:9px 14px;font-size:15px}
+ .projeto{padding:32px 0}
+ .cabeca+.projeto{padding-top:32px}
+ .projeto h2{font-size:32px}
+ .texto{font-size:16px;line-height:1.42;margin-top:10px}
+ .tipo{font-size:14.5px;margin-bottom:6px}
+ .itens{margin-top:16px;gap:8px;font-size:15.5px}
+ .par .btn{margin-top:20px}
+ .par{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px}
+ .par.inv{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
+ .nota{margin-top:12px;font-size:14px}
+ .nota+.nota{margin-top:2px}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .surge{opacity:1;translate:0 0}}
+.mouse :focus-visible:not(input,select){outline:none}

@@ -54,12 +54,13 @@ function brl(v){return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'
       g:[92,72,'Apontar diferenças','Aviso','sino','#FFB454','','Avisa quem precisa corrigir.',{Para:'Financeiro',Itens:'2'}]},
     fios:[['a','b'],['a','c'],['b','d'],['c','d'],['d','e'],['e','f'],['e','g','se houver']],casos:[['Com diferenças',[['a'],['b','c'],['d'],['e'],['f','g']]],['Tudo certo',[['a'],['b','c'],['d'],['e'],['f']]]]}];
   var r=um('#workflows'),abas=um('.fx-abas',r),tela=um('.fx-tela',r),des=um('svg',tela),lado=um('.fx-lado',r),log=um('.fx-log',r),rodar=um('.fx-rodar',r),casos=um('.fx-caso',r),w,caso,els,pos,fios,vez=0;
-  function meia(k){var t=w.nos[k][6];return t==='agente'?88:39;}
+  // medidas lidas da tela: o no muda de tamanho entre computador e celular
+  function meia(k){return els[k].firstChild.offsetWidth/2+2;}
   function traca(){
     var L=tela.clientWidth,A=tela.clientHeight;
     fios.forEach(function(f){
       var p=pos[f.a],q=pos[f.b],x1=p[0]*L/100,y1=p[1]*A/100,x2=q[0]*L/100,y2=q[1]*A/100,d;
-      if(f.sub){y1-=31;y2+=78;x2+=(x1-x2)*.35;d='M'+x1+' '+y1+'C'+x1+' '+(y1-34)+' '+x2+' '+(y2+34)+' '+x2+' '+y2;}
+      if(f.sub){y1=els[f.a].offsetTop+els[f.a].firstChild.offsetTop-3;y2=els[f.b].offsetTop+els[f.b].offsetHeight+5;x2+=(x1-x2)*.35;d='M'+x1+' '+y1+'C'+x1+' '+(y1-34)+' '+x2+' '+(y2+34)+' '+x2+' '+y2;}
       else{x1+=meia(f.a);x2-=meia(f.b);var c=Math.max(34,Math.abs(x2-x1)/2);d='M'+x1+' '+y1+'C'+(x1+c)+' '+y1+' '+(x2-c)+' '+y2+' '+x2+' '+y2;}
       f.p.setAttribute('d',d);if(f.t){f.t.setAttribute('x',(x1+x2)/2);f.t.setAttribute('y',(y1+y2)/2+4);}});
   }
@@ -90,15 +91,15 @@ function brl(v){return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'
     limpa();var minha=vez,ps=w.casos[caso][1],t0=Date.now(),feitos={},T=calmo?120:620;rodar.disabled=true;
     (function passo(i){
       if(minha!==vez)return;
-      if(i===ps.length){rodar.disabled=false;var li=cria('li','Concluído: '+Object.keys(feitos).length+' etapas, sem ninguém mexer');log.append(li);return;}
+      if(i===ps.length){rodar.disabled=false;var li=cria('li','Concluído: '+Object.keys(feitos).length+' etapas');log.append(li);return;}
       ps[i].forEach(function(k){els[k].classList.add('roda');});painel(ps[i][0]);
       var x=pos[ps[i][0]][0]*tela.clientWidth/100,ro=um('.fx-rola',r);if(ro.scrollWidth>ro.clientWidth+4)ro.scrollTo({left:x-ro.clientWidth/2,behavior:calmo?'auto':'smooth'});
       setTimeout(function(){
         if(minha!==vez)return;
         ps[i].forEach(function(k){els[k].classList.remove('roda');els[k].classList.add('ok');feitos[k]=1;var h=cria('li',w.nos[k][2]+' · '+((Date.now()-t0)/1000).toFixed(1).replace('.',',')+' s');log.append(h);});
         var prox=ps[i+1]||[];
-        fios.forEach(function(f){var vai=feitos[f.a]&&prox.indexOf(f.b)>=0;if(!vai||f.p.classList.contains('feito'))return;f.p.classList.add('feito');if(f.t)f.t.classList.add('feito');
-          if(!calmo){var p=svg('path',{'class':'pulso-fio',d:f.p.getAttribute('d')});p.style.setProperty('--l',f.p.getTotalLength()+'px');p.addEventListener('animationend',function(){p.remove();});des.append(p);}});
+        fios.forEach(function(f){var vai=feitos[f.a]&&prox.indexOf(f.b)>=0;if(!vai||f.p.classList.contains('feito'))return;if(f.t)f.t.classList.add('feito');
+          if(calmo||f.sub)f.p.classList.add('feito');else{var p=svg('path',{'class':'pulso-fio',d:f.p.getAttribute('d')});p.style.setProperty('--l',f.p.getTotalLength()+'px');p.addEventListener('animationend',function(){f.p.classList.add('feito');p.remove();});f.p.after(p);}});
         setTimeout(function(){passo(i+1);},calmo?60:420);
       },T);
     })(0);
@@ -146,14 +147,15 @@ function brl(v){return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'
 
 // ---------- lembretes ----------
 (function(){
-  var r=um('#lembretes'),l=[['Cliente 30',-4,150],['Cliente 04',0,180],['Cliente 11',2,240],['Cliente 16',3,95.5],['Cliente 23',6,320],['Cliente 09',9,410]],at=1,s=um('input',r),ti=um('h3',r),li=um('.lem-linha',r),fo=um('.zapfone>div',r);
+  var r=um('#lembretes'),l=[['Cliente 30',-4,150],['Cliente 04',0,180],['Cliente 11',2,240],['Cliente 16',3,95.5],['Cliente 23',6,320],['Cliente 09',9,410]],at=1,s=um('input',r),ti=um('h3',r),li=um('.lem-linha',r),fo=um('.zapfone>div',r),dito='';
   function data(x){var d=new Date();d.setDate(d.getDate()+x);return d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'});}
   function faz(){
     var lim=+s.value;ti.textContent='Avisar ';ti.append(cria('b',lim===1?'1 dia antes':lim+' dias antes'));li.textContent='';
     l.forEach(function(c,i){var vai=c[1]<=lim,b=botao(null,vai?'':'espera',function(){at=i;faz();li.children[i].focus({preventScroll:true});});b.setAttribute('aria-pressed',i===at);b.append(cria('b',data(c[1])),cria('span',c[0]+' · '+brl(c[2])),cria('small',c[1]<0?'Em atraso':!c[1]?'Vence hoje':vai?'Avisar hoje':'Aguardando'));li.append(b);});
     var c=l[at],v=brl(c[2]),h=cria('header',c[0]),p;h.append(cria('small','WhatsApp'));fo.textContent='';
     p=c[1]>lim?cria('p','Ainda não é hora. A mensagem sai '+data(c[1]-lim)+'.','nada'):cria('p',c[1]<0?'Olá. O pagamento de '+v+', com vencimento em '+data(c[1])+', ainda consta em aberto. Podemos ajudar?':!c[1]?'Olá. O seu pagamento de '+v+' vence hoje.':'Olá. O seu pagamento de '+v+' vence em '+data(c[1])+'.');
-    fo.append(h,p);}
+    // a mensagem so entra com movimento quando o texto muda de verdade
+    if(p.textContent===dito)p.style.animation='none';dito=p.textContent;fo.append(h,p);}
   s.addEventListener('input',faz);faz();
 })();
 })();
