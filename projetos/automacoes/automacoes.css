@@ -1,6 +1,5 @@
 /* editor de workflows */
 .projeto.t-fluxo{background:#1A0A0D;color:#fff;padding:clamp(48px,6vw,92px) 0 clamp(56px,7vw,108px)}
-.t-fluxo .texto,.t-fluxo .nota{color:#E7D6D8}
 .fx{margin-top:clamp(28px,3vw,44px);border-radius:16px;overflow:hidden;background:#241418;border:1px solid #ffffff1f;box-shadow:0 30px 80px #00000066}
 :where(.fx) button{font:inherit;color:inherit}
 .fx-tela marker{fill:#B79AA3}
@@ -18,7 +17,7 @@
 .fx-rodar svg{width:15px;height:15px}
 .fx-corpo{display:grid;grid-template-columns:minmax(0,1fr) 300px}
 .fx-rola{overflow-x:auto;background:#1D0F13}
-.fx-tela{position:relative;width:100%;min-width:900px;height:470px;background-image:radial-gradient(#ffffff24 1.2px,transparent 1.3px);background-size:22px 22px}
+.fx-tela{position:relative;width:100%;min-width:700px;height:470px;background-image:radial-gradient(#ffffff24 1.2px,transparent 1.3px);background-size:22px 22px}
 .fx-tela>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
 .fio{fill:none;stroke:#8A6E76;stroke-width:2.4;transition:stroke .25s ease}
 .fio.sub{stroke-dasharray:5 6}
@@ -60,7 +59,6 @@
 
 /* planilha verde */
 .projeto.t-plan{background:#D6EBD9}
-.t-plan .texto,.t-plan .nota{color:#234A2B}
 .pl{margin-top:clamp(28px,3vw,44px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border-radius:14px;overflow:hidden;box-shadow:0 26px 60px #1B4D272E}
 .pl-folha{background:#fff;min-width:0}
 .pl-folha header{background:#176B34;color:#fff;padding:14px 18px;font-weight:560;display:flex;justify-content:space-between;align-items:center;gap:12px}
@@ -86,7 +84,6 @@
 
 /* recibo no papel */
 .projeto.t-rec{background:#EAE2F8}
-.t-rec .texto,.t-rec .nota{color:#43306B}
 .rec{margin-top:clamp(28px,3vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,84px);align-items:center}
 .rec form{display:grid;gap:20px}
 .rec form label{font-size:15px;color:#43306B}
@@ -102,7 +99,6 @@
 
 /* lembretes no celular */
 .projeto.t-lem{background:#DDE7ED}
-.t-lem .texto,.t-lem .nota{color:#34495A}
 .lem{margin-top:clamp(28px,3vw,44px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,360px);gap:clamp(28px,5vw,84px);align-items:center}
 .lem h3{font-size:clamp(22px,2vw,28px);font-weight:480;letter-spacing:-.022em}
 .lem h3 b{font-weight:640}
@@ -145,7 +141,7 @@
  .fx-caso button{min-height:32px;font-size:14.5px}
  .fx-rodar{min-height:40px;padding:0 17px}
  .fx-corpo{grid-template-columns:minmax(0,1fr) 260px}
- .fx-tela{height:322px;min-width:780px}
+ .fx-tela{height:322px;min-width:0}
  .no-fx{width:124px;margin-left:-62px;margin-top:-28px}
  .no-fx .cubo{width:56px;height:56px;border-radius:12px}
  .no-fx.gatilho .cubo{border-radius:28px 12px 12px 28px}
@@ -170,4 +166,36 @@
  .zapfone{border-radius:34px;padding:8px}.zapfone>div{border-radius:27px;min-height:350px}
  .zapfone header{padding:14px 16px 10px;font-size:16px}
  .zapfone p{font-size:15px;margin:14px 12px 0 30px}
+}
+@media (max-width:900px){
+ .projeto.t-fluxo{padding:42px 0}
+ .fx,.pl,.rec,.lem{margin-top:18px}
+ .lem-faixa{margin:8px 0 12px}
+ .lem-linha button{min-height:50px}
+ .zapfone{border-radius:36px;padding:9px}.zapfone>div{min-height:230px;border-radius:27px}
+ .zapfone header{padding:16px 18px 12px}
+}
+/* tela estreita: workflow em pe, inteiro, sem rolar para o lado */
+.em-pe .fx-rola{overflow:hidden}
+.em-pe .fx-tela{min-width:0}
+.em-pe .no-fx{width:132px;margin-left:-66px;margin-top:-23px}
+.em-pe .no-fx .cubo{width:46px;height:46px;border-radius:12px}
+.em-pe .no-fx.gatilho .cubo{border-radius:23px 23px 12px 12px}
+.em-pe .no-fx.agente .cubo{width:104px}
+.em-pe .no-fx.mini{width:76px;margin-left:-38px}
+.em-pe .no-fx.mini .cubo{border-radius:50%;margin-top:0}
+.em-pe .no-fx svg,.em-pe .no-fx.mini svg{width:22px;height:22px}
+.em-pe .no-fx b{font-size:14px;margin-top:5px}
+.em-pe .no-fx small{font-size:12.5px;margin-top:0}
+.em-pe .no-fx.ok .cubo::after{right:4px;bottom:4px;width:5px;height:9px}
+@media (max-width:700px){
+ .fx-abas{display:grid;grid-template-columns:1fr 1fr;padding:8px}
+ .fx-abas button{padding:0 6px;min-height:44px;border-radius:9px;font-size:14.5px}
+}
+@media (max-width:560px){
+ .fx-barra{padding:14px}.fx-barra p{flex-basis:100%;font-size:15px}
+ .fx-lado{min-height:222px;padding:16px 14px;gap:10px}
+ .fx-dados div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:10px;padding:9px 0;font-size:14.5px}
+ .fx-dados dd{margin:0}
+ .fx-log{display:none}
 }

@@ -369,6 +369,7 @@
 </script>
 </head>
 <body>
+<a class="oub-selo" href="../paginas-web/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg><span>Projeto conceito · <b>Ouroborus</b></span></a>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
 
 <header class="topo">
@@ -772,6 +773,8 @@ addEventListener("resize", ajustarMenu);
 document.fonts.ready.then(ajustarMenu);
 </script>
 <style>.oub-selo{position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 12px;border-radius:999px;background:#0A0A0C;color:#fff;font:500 14px/1.1 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;text-decoration:none;box-shadow:0 6px 20px #0000002e;transition:transform .16s cubic-bezier(.23,1,.32,1),background-color .2s ease}.oub-selo:hover{background:#C8102E}.oub-selo:active{transform:scale(.97)}.oub-selo svg{width:16px;height:16px;flex:none}.oub-selo b{font-weight:600}@media (max-width:600px){.oub-selo{font-size:13px;left:10px;bottom:10px}}@media print{.oub-selo{display:none}}@media (max-width: 900px){.oub-selo{bottom:calc(82px + env(safe-area-inset-bottom))}}</style>
-<a class="oub-selo" href="../paginas-web/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg><span>Projeto conceito · <b>Ouroborus</b></span></a>
+<style>/* celular: o selo vira uma faixa no topo, sem cobrir botoes */
+@media (max-width:760px){.oub-selo,.oub-selo:active{position:static;display:flex;min-height:44px;padding:0 16px;border-radius:0;box-shadow:none;transform:none;font-size:13.5px}}
+@media print{.oub-selo{display:none}}</style>
 </body>
 </html>

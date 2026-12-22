@@ -243,6 +243,8 @@ h1{font-size:clamp(33px,4.1vw,62px);line-height:1.08;font-weight:500;letter-spac
 .fone .confirma{display:block;width:100%;margin-top:14px;padding:13px 0;border-radius:10px;background:var(--faixa);color:#fff;font-size:14px;font-weight:600}
 .aviso{position:absolute;left:8px;right:8px;top:8px;z-index:2;display:flex;gap:10px;align-items:center;padding:10px 11px;border-radius:14px;background:#fff;box-shadow:0 12px 32px #1A0A0D40;font-size:12.5px;line-height:1.25;translate:0 -120%;transition:translate .5s cubic-bezier(.16,1,.3,1)}
 .aviso.ver{translate:0 0}
+.tela>.mini-rot,.tela>h4{transition:opacity .25s ease}
+.aviso.ver~.mini-rot,.aviso.ver~h4{opacity:0}
 .aviso svg{flex:none;width:30px;height:30px}
 .aviso b{display:block;font-size:13px;font-weight:600}
 
@@ -556,7 +558,36 @@ section>.caixa,.rodape>.caixa{position:relative;z-index:1}
  #contato .acoes .btn{max-width:none}
  .rodape .caixa>div{flex-direction:column;align-items:flex-start}
  .rodape nav{display:grid;grid-template-columns:auto auto;gap:0 32px}
+}/* celular: menos rolagem, pastas duas a duas */
+@media (max-width:900px){
+ .bloco,.faixa{padding:48px 0}
+ .rot svg{width:38px;height:38px}
+ .dupla .cena,.dupla.inv .cena{margin-top:26px}
+ .painel{margin-top:26px}
+ .fluxo{margin-top:28px}
+ .fone{height:415px}
+ .pastas{margin-top:44px}
 }
+@media (max-width:560px){
+ .bloco h2,.painel-violeta h2{margin-top:10px}
+ .lista{grid-template-columns:1fr 1fr;column-gap:16px}
+ .lista a{padding:11px 0 12px}
+ .lista a:nth-child(2){border-top:0}
+ .lista b{font-size:15px}.lista span{font-size:13.5px}
+ .nav-palco{height:330px}
+ .m-heroi{padding-top:14px;padding-bottom:14px}
+ .pastas{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 14px}
+ .pasta{aspect-ratio:1.08}
+ .pasta-frente{padding:12px;height:58%}
+ .pasta-rotulo{min-height:30px}
+ .pasta-rotulo b{font-size:16px}
+ .pasta-seta{width:28px;height:28px}.pasta-seta svg{width:13px;height:13px}
+ .papel{border-width:3px}
+ .no{padding:11px 14px 12px}
+ .fluxo-linha{gap:18px}.no::after{height:18px}
+ .etapas li{padding:14px 0}
+}
+
 .mouse :focus-visible{outline:none!important}
 </style>
 <script>document.documentElement.classList.add('js')</script>
@@ -586,7 +617,7 @@ section>.caixa,.rodape>.caixa{position:relative;z-index:1}
     <div class="logo3d" id="logo3d" aria-hidden="true"><svg class="plano" viewBox="0 0 256 256" aria-hidden="true"><path fill="#0A0A0C" d="M193.53 60.44A94 94 0 0 1 206.34 73.19A8 8 0 0 1 194.02 83.4A78 78 0 0 0 183.39 72.82A8 8 0 0 1 193.53 60.44Z"/><path fill="#0A0A0C" d="M223.85 98.08A96.5 96.5 0 0 1 229.77 121.68A10.5 10.5 0 0 1 208.92 124.18A75.5 75.5 0 0 0 204.29 105.71A10.5 10.5 0 0 1 223.85 98.08Z"/><path fill="#0A0A0C" d="M229.65 158.49A99 99 0 0 1 217.2 186.73A13 13 0 0 1 195.34 172.66A73 73 0 0 0 204.52 151.83A13 13 0 0 1 229.65 158.49Z"/><path fill="#0A0A0C" d="M187.88 219.73A102 102 0 0 1 151.39 233.65A16 16 0 0 1 145.92 202.12A70 70 0 0 0 170.96 192.57A16 16 0 0 1 187.88 219.73Z"/><path fill="#0A0A0C" d="M98.95 232.15A105 105 0 0 1 58.82 206.5A19 19 0 0 1 86.01 179.96A67 67 0 0 0 111.62 196.32A19 19 0 0 1 98.95 232.15Z"/><path fill="#0A0A0C" d="M27.94 153.76A108 108 0 0 1 32.05 97.36A22 22 0 0 1 73.57 111.94A64 64 0 0 0 71.13 145.36A22 22 0 0 1 27.94 153.76Z"/><path fill="#0A0A0C" fill-rule="evenodd" d="M72.94 40.42A111 111 0 0 1 155.79 24.32A25 25 0 0 1 145.95 73.34A61 61 0 0 0 100.42 82.19A25 25 0 0 1 72.94 40.42Z M140.89 42.37A8 8 0 1 0 156.89 42.37A8 8 0 1 0 140.89 42.37Z"/></svg></div>
   </div>
   <div class="caixa"><div class="lista entra e4">
-    <a href="#sites"><b>Sites e lojas virtuais</b><span>Presença digital e e-commerce.</span></a>
+    <a href="#sites"><b>Sites e lojas virtuais</b><span>Presença digital e <nobr>e-commerce.</nobr></span></a>
     <a href="#aplicativos"><b>Aplicativos</b><span>iOS e Android, para clientes ou equipes.</span></a>
     <a href="#sistemas"><b>Sistemas sob medida</b><span>Plataformas e dashboards de gestão.</span></a>
     <a href="#automacoes"><b>Automações</b><span>Workflows e integrações sem retrabalho.</span></a>

@@ -20,8 +20,8 @@
 <meta name="color-scheme" content="only light">
 <meta name="darkreader-lock">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../projetos.css?v=6">
-<link rel="stylesheet" href="sistemas.css?v=6">
+<link rel="stylesheet" href="../projetos.css?v=7">
+<link rel="stylesheet" href="sistemas.css?v=7">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -40,43 +40,43 @@
 <div class="cabeca"><div class="caixa">
   <a class="volta" href="../../#projetos"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5M11 6l-6 6 6 6"/></svg>Todos os projetos</a>
   <h1>Sistemas</h1>
-  <p class="lead">Cada empresa trabalha de um jeito, e o sistema precisa ter a cara dela. Preparamos quatro demonstrações para você usar aqui mesmo, sem cadastro.</p>
+  <p class="lead">Quatro demonstrações para você usar aqui mesmo, sem cadastro e com dados fictícios.</p>
   <nav class="trilho" aria-label="Tipos de projeto" style="--aba:#15163A;--letra:#fff"><a href="../paginas-web/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5h17v14h-17zM3.5 9.5h17M6.500 7.300h.01M9 7.300h.01"/></svg>Páginas web</a><a href="../lojas-virtuais/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4zM8.500 10.500V7a3.500 3.500 0 0 1 7 0v3.500"/></svg>Lojas virtuais</a><a href="../sistemas/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v9H4zM13 4h7v5h-7zM13 11h7v9h-7zM4 15h7v5H4z"/></svg>Sistemas</a><a href="../automacoes/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 9h5v6h-5zM15.500 4h5v5h-5zM15.500 15h5v5h-5zM8.500 12H12M15.500 6.500H12v11h3.500"/></svg>Automações</a></nav>
 </div></div>
-<section class="projeto t-crm"><div class="caixa">
-  <div class="demo-topo surge"><h2>CRM de vendas</h2><p class="texto">Cada cliente é um cartão que anda pelo funil, com valor, responsável e histórico. Arraste para mudar de etapa.</p></div>
+<section class="projeto t-crm"><div class="caixa demo">
+  <h2 class="surge">CRM de vendas</h2>
   <div class="app crm surge" id="crm">
     <div class="crm-topo"><div>Em aberto<b data-n="aberto"></b></div><div>Fechado<b data-n="fechado"></b></div><div>Conversão<b data-n="taxa"></b></div><div class="crm-regua" aria-hidden="true"></div></div>
     <div class="crm-quadro"></div><aside class="crm-ficha" aria-label="Ficha do cliente"></aside>
     <form class="crm-novo"><input name="nome" maxlength="40" autocomplete="off" required placeholder="Novo contato" aria-label="Novo contato"><input name="valor" type="number" inputmode="decimal" min="1" max="9999999" step="0.01" required placeholder="Valor estimado (R$)" aria-label="Valor estimado em reais"><button class="crm-b">Adicionar</button></form>
   </div>
-  <p class="nota" role="status">Arraste um cartão ou clique nele para abrir a ficha.</p>
-  <div class="demo-pe"><p class="nota">Demonstração com dados fictícios. O que você mudar aqui não fica salvo.</p><a class="pede" href="https://wa.me/5516992793465?text=Ol%C3%A1.%20Vi%20no%20site%20da%20Ouroborus%20a%20demonstra%C3%A7%C3%A3o%20do%20CRM%20de%20vendas%20e%20gostaria%20de%20algo%20parecido%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir um CRM parecido</a></div>
+  <p class="nota" role="status"></p>
+  <a class="pede" href="https://wa.me/5516992793465?text=Ol%C3%A1.%20Vi%20no%20site%20da%20Ouroborus%20a%20demonstra%C3%A7%C3%A3o%20do%20CRM%20de%20vendas%20e%20gostaria%20de%20algo%20parecido%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir um CRM parecido</a>
 </div></section>
-<section class="projeto t-agenda"><div class="caixa">
-  <div class="demo-topo surge"><h2>Agenda da semana</h2><p class="texto">A equipe vê a semana inteira, com uma cor para cada serviço, e não marca dois clientes no mesmo horário.</p></div>
+<section class="projeto t-agenda"><div class="caixa demo">
+  <h2 class="surge">Agenda da semana</h2>
   <div class="app agenda surge" id="agenda">
     <div class="ag-lado"><h3>Semana de <br>14 a 18</h3><form><p class="ag-hora" aria-live="polite"></p><label>Cliente<input name="cliente" maxlength="40" autocomplete="off" required></label><label>Serviço<select name="servico"></select></label><label>Duração<select name="duracao"><option value="1">1 hora</option><option value="2">2 horas</option></select></label><button class="ag-b">Agendar</button></form><div class="ag-filtros" role="group" aria-label="Mostrar serviços"></div></div>
     <div><div class="ag-dias" role="group" aria-label="Dia da semana"></div><div class="ag-semana"></div></div>
   </div>
-  <p class="nota" role="status">Clique em um espaço livre para agendar. Clique em um horário marcado para desmarcar.</p>
-  <div class="demo-pe"><p class="nota">Demonstração com dados fictícios. O que você mudar aqui não fica salvo.</p><a class="pede" href="https://wa.me/5516992793465?text=Ol%C3%A1.%20Vi%20no%20site%20da%20Ouroborus%20a%20demonstra%C3%A7%C3%A3o%20da%20agenda%20da%20semana%20e%20gostaria%20de%20algo%20parecido%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir uma agenda parecida</a></div>
+  <p class="nota" role="status"></p>
+  <a class="pede" href="https://wa.me/5516992793465?text=Ol%C3%A1.%20Vi%20no%20site%20da%20Ouroborus%20a%20demonstra%C3%A7%C3%A3o%20da%20agenda%20da%20semana%20e%20gostaria%20de%20algo%20parecido%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir uma agenda parecida</a>
 </div></section>
-<section class="projeto t-estoque"><div class="caixa">
-  <div class="demo-topo surge"><h2>Estoque em prateleiras</h2><p class="texto">A tela imita o depósito. A caixa esvazia a cada saída e fica vermelha quando passa do mínimo.</p></div>
+<section class="projeto t-estoque"><div class="caixa demo">
+  <h2 class="surge">Estoque em prateleiras</h2>
   <div class="app estq surge" id="estoque">
     <div class="prateleiras"></div>
     <div class="estq-lado"><div class="etiqueta" aria-live="polite"></div><div class="mov"><button type="button" aria-label="Dar saída de 1">−</button><b></b><button type="button" aria-label="Dar entrada de 1">+</button></div><div class="compras"></div></div>
   </div>
-  <div class="demo-pe"><p class="nota">Demonstração com dados fictícios. O que você mudar aqui não fica salvo.</p><a class="pede" href="https://wa.me/5516992793465?text=Ol%C3%A1.%20Vi%20no%20site%20da%20Ouroborus%20a%20demonstra%C3%A7%C3%A3o%20do%20estoque%20em%20prateleiras%20e%20gostaria%20de%20algo%20parecido%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir um controle parecido</a></div>
+  <a class="pede" href="https://wa.me/5516992793465?text=Ol%C3%A1.%20Vi%20no%20site%20da%20Ouroborus%20a%20demonstra%C3%A7%C3%A3o%20do%20estoque%20em%20prateleiras%20e%20gostaria%20de%20algo%20parecido%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir um controle parecido</a>
 </div></section>
-<section class="projeto t-os"><div class="caixa">
-  <div class="demo-topo surge"><h2>Ordens de serviço</h2><p class="texto">O técnico marca as tarefas no celular, e o escritório acompanha no mesmo instante.</p></div>
+<section class="projeto t-os"><div class="caixa demo">
+  <h2 class="surge">Ordens de serviço</h2>
   <div class="app os surge" id="ordens">
     <div class="os-mesa"><h3>No escritório</h3><div class="os-linhas"></div><p class="os-aviso" role="status">Marque uma tarefa no celular e veja aqui.</p></div>
     <div class="fone-tec"><div class="fone-tela"></div></div>
   </div>
-  <div class="demo-pe"><p class="nota">Demonstração com dados fictícios. O que você mudar aqui não fica salvo.</p><a class="pede" href="https://wa.me/5516992793465?text=Ol%C3%A1.%20Vi%20no%20site%20da%20Ouroborus%20a%20demonstra%C3%A7%C3%A3o%20das%20ordens%20de%20servi%C3%A7o%20e%20gostaria%20de%20algo%20parecido%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir um sistema parecido</a></div>
+  <a class="pede" href="https://wa.me/5516992793465?text=Ol%C3%A1.%20Vi%20no%20site%20da%20Ouroborus%20a%20demonstra%C3%A7%C3%A3o%20das%20ordens%20de%20servi%C3%A7o%20e%20gostaria%20de%20algo%20parecido%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir um sistema parecido</a>
 </div></section>
 
 </main>
@@ -89,7 +89,7 @@
   <nav aria-label="Projetos"><a href="../paginas-web/">Páginas web</a><a href="../lojas-virtuais/">Lojas virtuais</a><a href="../sistemas/">Sistemas</a><a href="../automacoes/">Automações</a></nav>
   <span>Cravinhos, SP · CNPJ 70.044.336/0001-31</span>
 </div></div></footer>
-<script src="../projetos.js?v=6"></script>
-<script src="sistemas.js?v=6"></script>
+<script src="../projetos.js?v=7"></script>
+<script src="sistemas.js?v=7"></script>
 </body>
 </html>

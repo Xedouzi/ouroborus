@@ -88,13 +88,12 @@ h1{font-size:clamp(42px,6vw,88px);line-height:1.02;font-weight:450;letter-spacin
 .par-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:28px}
 .pede{position:relative;font-weight:560;font-size:16px;line-height:1.3;border-bottom:1px solid var(--acento);padding-bottom:1px}
 .pede::after{content:"";position:absolute;inset:-12px -6px}
-.demo-pe{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 32px;margin-top:16px}
-.demo-pe .nota{margin-top:0}
-.demo-pe .pede{border-color:currentColor}
+.demo{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:32px;align-items:baseline}
+.demo>*{grid-column:1/-1;min-width:0}
+.demo>h2{grid-column:1;grid-row:1}
+.demo>.pede{grid-column:2;grid-row:1;border-color:currentColor}
 
 /* demonstracoes: o visual de cada uma fica na pasta da pagina */
-.demo-topo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px clamp(32px,5vw,84px);align-items:end}
-.demo-topo .texto{margin-top:0}
 .nota{margin-top:16px;font-size:14.5px;line-height:1.45;color:var(--apoio)}
 label{font-size:14.5px;font-weight:520;display:grid;gap:6px}
 input,select{width:100%;min-height:46px;padding:10px 13px;border:1px solid #0A0A0C70;border-radius:8px;background:#fff;font-size:16px;font-weight:400}
@@ -116,20 +115,24 @@ input:focus,select:focus{outline:2px solid var(--acento);outline-offset:-1px;bor
  #menu.aberto{display:flex}
  #menu a{display:flex;align-items:center;min-height:52px;padding:0}
  #menu .btn{justify-content:center;min-height:48px;margin-top:8px}
- .par,.par.inv,.demo-topo{grid-template-columns:minmax(0,1fr)}
+ .par,.par.inv{grid-template-columns:minmax(0,1fr)}
  .par.inv .telas{order:0}
+ .demo>.pede{grid-column:1/-1;grid-row:auto;justify-self:start;margin-top:22px}
+ .nota:empty{margin:0}
 }
-@media (max-width:560px){
+@media (max-width:700px){
  .trilho{gap:4px;padding:0;margin-left:-8px;margin-right:-8px}
  .trilho a,.trilho a[aria-current]{flex:1 1 auto;flex-direction:column;justify-content:center;gap:4px;height:58px;padding:0 4px;font-size:13px;letter-spacing:-.01em}
  .trilho a[aria-current]{height:68px}
  .trilho a[aria-current]::before,.trilho a[aria-current]::after{width:10px;height:10px;background:radial-gradient(circle at 0 0,transparent 9.5px,var(--aba) 10px)}
+}
+@media (max-width:350px){.trilho a,.trilho a[aria-current]{font-size:11.5px;padding:0 2px}}
+@media (max-width:560px){
  .acoes{width:100%}
  .rodape .caixa>div{flex-direction:column;align-items:flex-start}
  .rodape nav{display:grid;grid-template-columns:auto auto;gap:0 32px}
  #contato .btn,.par .btn{width:100%}
  .par-acoes{flex-direction:column;gap:20px}
- .demo-pe{margin-top:18px;gap:18px}
 }
 /* computador: cada projeto cabe inteiro numa tela de 768 px */
 @media (min-width:901px){
@@ -148,11 +151,17 @@ input:focus,select:focus{outline:2px solid var(--acento);outline-offset:-1px;bor
  .itens{margin-top:16px;gap:8px;font-size:15.5px}
  .par-acoes{margin-top:20px}
  .pede{font-size:15.5px}
- .demo-pe{margin-top:12px}
  .par{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px}
  .par.inv{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
- .nota{margin-top:12px;font-size:14px}
- .nota+.nota{margin-top:2px}
+ /* o aviso da demonstracao aparece na folga de baixo, sem empurrar a pagina */
+ .nota{position:absolute;left:var(--margem);bottom:-26px;margin:0;font-size:14px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .surge{opacity:1;translate:0 0}}
 .mouse :focus-visible:not(input,select){outline:none}
+/* celular: menos folga entre os projetos */
+@media (max-width:900px){
+ .projeto{padding:42px 0}
+ .par{gap:26px}
+ .cabeca{padding-top:10px}
+ .par-acoes{margin-top:22px}
+}
