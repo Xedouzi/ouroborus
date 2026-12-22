@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aroeira Odontologia | Projeto conceito Ouroborus</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%231B4E63%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2720%27 text-anchor=%27middle%27 fill=%27%23fff%27%3EA%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Projeto conceito de site para clínica odontológica, com guia de tratamentos e pedido de avaliação.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#1B4E63">
+
+<meta name="darkreader-lock">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700&family=Source+Serif+4:opsz,wght@8..60,500..700&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  
+  @font-face { font-family: "Bodoni reserva"; src: local("Georgia"); size-adjust: 96%; }
+  @font-face { font-family: "Source reserva"; src: local("Georgia"); size-adjust: 97%; }
+  @font-face { font-family: "Red Hat reserva"; src: local("Arial"); size-adjust: 99%; }
+
+  :root {
+    color-scheme: only light;
+    --petroleo: #0B6E91;
+    --petroleo-forte: #085A77;
+    --azul: #1B4E63;
+    --madeira: #926649;
+    --prata: #AFBBC0;
+    --nevoa: #E1EDF2;
+    --tinta: #12303B;
+    --suave: #4A6470;
+    --linha: #D2E6EE;
+    --fundo: #EEF2F3;
+    --cartao: #FFFFFF;
+    --botao-texto: #FFFFFF;
+    --destaque: var(--petroleo);
+    --amarelo: #FFF1A8;
+    --zap: #179A48;
+    --raio: 12px;
+    --largura: 1180px;
+    --serif: "Source Serif 4", "Source reserva", Georgia, serif;
+    --logo: "Bodoni Moda", "Bodoni reserva", Georgia, serif;
+    --sans: "Red Hat Text", "Red Hat reserva", Arial, sans-serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--fundo); color: var(--tinta); font: 400 1.0625rem/1.65 var(--sans); }
+  img, svg { display: block; max-width: 100%; }
+  a { color: var(--destaque); text-underline-offset: .18em; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 600; font-optical-sizing: auto; line-height: 1.12; margin: 0; letter-spacing: -.012em; overflow-wrap: break-word; }
+  p { margin: 0; }
+  :focus-visible { outline: 3px solid var(--destaque); outline-offset: 3px; border-radius: 4px; }
+  .pular { position: absolute; left: -999px; top: 0; background: var(--petroleo); color: #fff; padding: .7rem 1rem; z-index: 99; }
+  .pular:focus { left: 1rem; }
+  [hidden] { display: none !important; }
+  .so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .a-preencher { background: var(--amarelo); color: var(--tinta); padding: 0 .3em; border-radius: 4px; }
+  main section[id] { scroll-margin-top: 5rem; }
+  .faixa { padding: clamp(4rem, 8vw, 6.5rem) 1.25rem; }
+  .faixa--nevoa { background: var(--nevoa); }
+  .faixa--azul { background: var(--azul); color: #EAF6FB; }
+  .faixa--azul .titulo-secao { color: #FFFFFF; }
+  
+  .faixa--nevoa, .faixa--azul, .rodape { position: relative; }
+  .faixa--nevoa { --cor-faixa: var(--nevoa); }
+  .faixa--azul { --cor-faixa: var(--azul); }
+  .rodape { --cor-faixa: var(--azul); }
+  .faixa--nevoa::before, .faixa--azul::before, .rodape::before {
+    content: ""; position: absolute; left: 0; right: 0; top: -15px; height: 16px; pointer-events: none;
+    background: var(--cor-faixa);
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='488' height='16' viewBox='0 0 488 16'%3E%3Cpath d='M0 16 C13.0 1.5 59.0 1.5 72 16 C82.1 1.5 117.9 1.5 128 16 C139.2 1.5 178.8 1.5 190 16 C199.0 1.5 231.0 1.5 240 16 C251.9 1.5 294.1 1.5 306 16 C316.4 1.5 353.6 1.5 364 16 C376.6 1.5 421.4 1.5 434 16 C443.7 1.5 478.3 1.5 488 16 Z'/%3E%3C/svg%3E"); -webkit-mask-size: 488px 16px; -webkit-mask-repeat: repeat-x;
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='488' height='16' viewBox='0 0 488 16'%3E%3Cpath d='M0 16 C13.0 1.5 59.0 1.5 72 16 C82.1 1.5 117.9 1.5 128 16 C139.2 1.5 178.8 1.5 190 16 C199.0 1.5 231.0 1.5 240 16 C251.9 1.5 294.1 1.5 306 16 C316.4 1.5 353.6 1.5 364 16 C376.6 1.5 421.4 1.5 434 16 C443.7 1.5 478.3 1.5 488 16 Z'/%3E%3C/svg%3E"); mask-size: 488px 16px; mask-repeat: repeat-x;
+  }
+  .miolo { max-width: var(--largura); margin: 0 auto; }
+  .titulo-secao { font-size: clamp(2rem, 4.2vw, 3rem); max-width: 18em; }
+  .intro-secao { color: var(--suave); max-width: 40em; margin-top: 1rem; font-size: 1.125rem; }
+
+  
+  .botao { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 52px; padding: .8rem 1.5rem; border-radius: 999px; font: 600 1rem/1.2 var(--sans); text-decoration: none; border: 1.5px solid var(--destaque); max-width: 100%; text-align: center; transition: background-color .25s, color .25s, border-color .25s; }
+  .botao--cheio { background: var(--destaque); color: var(--botao-texto); }
+  .botao--cheio:hover { background: var(--petroleo-forte); border-color: var(--petroleo-forte); }
+  .botao--linha { color: var(--destaque); background: transparent; }
+  .botao--linha:hover { background: var(--nevoa); }
+  .botao svg { width: 20px; height: 20px; flex: none; }
+  @media (prefers-reduced-motion: reduce) { .botao { transition: none; } }
+
+  
+  .mono { font-family: var(--logo); font-weight: 700; font-optical-sizing: auto; letter-spacing: -.02em; line-height: 1; display: inline-flex; align-items: baseline; }
+  .mono span { font-size: .5em; margin: 0 .02em; transform: translateY(-.08em); }
+
+  
+  .topo { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--fundo) 94%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--linha); }
+  .topo-miolo { max-width: var(--largura); margin: 0 auto; padding: 0 1.25rem; min-height: 4.75rem; display: flex; align-items: center; gap: 1.5rem; }
+  .marca { display: flex; align-items: center; gap: .75rem; color: var(--tinta); text-decoration: none; min-height: 44px; }
+  .marca .selo { width: 44px; height: 44px; border-radius: 50%; background: var(--azul); color: #FFFFFF; display: grid; place-items: center; font-size: 1.15rem; flex: none; }
+  .marca .selo .mono { transform: translateY(.04em); }
+  .marca-nome { font-family: var(--serif); font-weight: 600; font-size: 1.4rem; line-height: 1; letter-spacing: -.01em; }
+  .marca-nome small { display: block; font-family: var(--sans); font-weight: 500; font-size: .78rem; color: var(--suave); letter-spacing: .02em; margin-top: .25rem; }
+  .topo-miolo > nav { margin-left: auto; }
+  .menu { display: flex; align-items: center; gap: .25rem; list-style: none; padding: 0; margin-top: 0; margin-bottom: 0; }
+  .menu a { display: flex; align-items: center; min-height: 44px; white-space: nowrap; padding: 0 .8rem; color: var(--tinta); text-decoration: none; border-radius: 999px; font-weight: 500; }
+  .menu a:hover { background: var(--nevoa); }
+  .menu .menu-acao a { background: var(--destaque); color: var(--botao-texto); padding: 0 1.15rem; margin-left: .5rem; }
+  .menu .menu-acao a:hover { background: var(--petroleo-forte); }
+  .menu-botao { display: none; }
+  .topo.compacto .topo-miolo { gap: .75rem; }
+  .topo.compacto .topo-miolo > nav { display: contents; }
+  .topo.compacto .marca { min-width: 0; }
+  .topo.compacto .menu-botao { display: grid; place-content: center; gap: 5px; width: 52px; height: 52px; margin-left: auto; margin-right: -.5rem; background: none; border: 0; border-radius: 10px; cursor: pointer; }
+  .topo.compacto .menu-botao span { display: block; width: 28px; height: 4px; border-radius: 4px; background: var(--destaque); transition: transform .22s cubic-bezier(.2, .7, .2, 1), opacity .2s; }
+  .topo.compacto.menu-aberto .menu-botao span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+  .topo.compacto.menu-aberto .menu-botao span:nth-child(2) { opacity: 0; }
+  .topo.compacto.menu-aberto .menu-botao span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
+  .topo.compacto .menu { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; padding: .5rem 1.25rem 1.25rem; background: var(--fundo); border-bottom: 1px solid var(--linha); box-shadow: 0 18px 30px -24px rgba(0, 40, 45, .35); }
+  .topo.compacto.menu-aberto .menu { display: flex; }
+  .topo.compacto .menu a { min-height: 52px; border-radius: 0; border-bottom: 1px solid var(--linha); padding: 0 .25rem; }
+  .topo.compacto .menu .menu-acao a { margin: 1rem 0 0; justify-content: center; border-radius: 999px; border-bottom: 0; }
+  @media (prefers-reduced-motion: reduce) { .menu-botao span { transition: none; } }
+
+  
+  .abertura { padding: clamp(2.5rem, 6vw, 5rem) 1.25rem clamp(3rem, 7vw, 5.5rem); }
+  .abertura-miolo { max-width: var(--largura); margin: 0 auto; display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: clamp(2rem, 4vw, 3.5rem); align-items: center; }
+  .abertura h1 { font-size: clamp(2.4rem, 4.4vw, 3.6rem); max-width: 11em; font-weight: 600; line-height: 1.06; letter-spacing: -.018em; }
+  .abertura-texto { margin-top: 1.5rem; font-size: clamp(1.1rem, 1.6vw, 1.25rem); color: var(--suave); max-width: 32em; }
+  .abertura-acoes { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+  .abertura-fatos { margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; color: var(--suave); font-size: .98rem; }
+  .agora { display: inline-flex; align-items: center; gap: .5rem; }
+  .agora::before { content: ""; width: .6rem; height: .6rem; border-radius: 50%; background: var(--suave); flex: none; }
+  .agora.aberto::before { background: #1E9E57; }
+  .agora.aberto { color: var(--tinta); }
+  .abertura-figura { margin: 0; position: relative; }
+  .tela { position: relative; border-radius: 18px; padding: clamp(.75rem, 2vw, 1.25rem); background-color: var(--nevoa);
+    background-image: linear-gradient(rgba(11, 110, 145, .07) 1px, transparent 1px), linear-gradient(90deg, rgba(11, 110, 145, .07) 1px, transparent 1px);
+    background-size: 24px 24px; background-position: center; }
+  .tela-notas { list-style: none; margin: 1.25rem 0 0; padding: .35rem 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: #FFFFFF; border-radius: 12px; border: 1px solid var(--linha); }
+  .tela-notas li { display: flex; align-items: center; justify-content: center; gap: .55rem; padding: .55rem .75rem; font-size: .9rem; line-height: 1.3; color: var(--tinta); text-align: left; }
+  .tela-notas li + li { border-left: 1px solid var(--linha); }
+  .tela-notas li::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: var(--azul); flex: none; }
+  @media (max-width: 480px) {
+    .tela-notas { grid-template-columns: minmax(0, 1fr); }
+    .tela-notas li { justify-content: flex-start; }
+    .tela-notas li + li { border-left: 0; border-top: 1px solid var(--linha); }
+  }
+  .atalhos { margin-top: 1.75rem; }
+  .atalhos-rotulo { font-weight: 600; font-size: .98rem; }
+  .atalhos ul { list-style: none; margin: .6rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+  .atalhos a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; border-radius: 999px; background: var(--nevoa); color: var(--petroleo); font-weight: 500; text-decoration: none; border: 1px solid var(--linha); transition: background-color .2s, border-color .2s; }
+  .atalhos a:hover { background: #D7EEF8; border-color: var(--azul); }
+  @media (prefers-reduced-motion: reduce) { .atalhos a { transition: none; } }
+  .arcada { width: 100%; height: auto; overflow: visible; }
+  .a-dente { fill: none; stroke: var(--petroleo); stroke-width: 1.4; stroke-linejoin: round; }
+  .a-anel { fill: none; stroke: var(--petroleo); stroke-width: .7; opacity: .55; }
+  .a-malha { fill: none; stroke: var(--petroleo); stroke-width: .5; opacity: .4; }
+  .a-gengiva, .a-rugas { fill: none; stroke: var(--prata); stroke-width: 1.1; }
+  .abertura-figura figcaption { margin-top: 1rem; color: var(--suave); font-size: .95rem; max-width: 30em; }
+  .abertura-figura figcaption strong { color: var(--tinta); font-weight: 600; }
+  
+  .varredura .arcada { clip-path: inset(0 0 100% 0); animation: varrer 2.2s .35s cubic-bezier(.4, .1, .2, 1) forwards; }
+  .varredura::after { content: ""; position: absolute; left: -2%; right: -2%; top: 0; height: 2px; background: linear-gradient(90deg, transparent, var(--destaque), transparent); opacity: 0; animation: linha 2.2s .35s cubic-bezier(.4, .1, .2, 1) forwards; }
+  @keyframes varrer { to { clip-path: inset(0 0 0 0); } }
+  @keyframes linha { 0% { opacity: .9; top: 0; } 92% { opacity: .9; } 100% { opacity: 0; top: var(--altura-arcada, 70%); } }
+  @media (prefers-reduced-motion: reduce) {
+    .varredura .arcada { clip-path: none; animation: none; }
+    .varredura::after { display: none; }
+  }
+  @media (max-width: 820px) {
+    .abertura-miolo { grid-template-columns: minmax(0, 1fr); }
+    .abertura-bloco { display: contents; }
+    .abertura-bloco > * { order: 3; }
+    .abertura h1 { order: 1; }
+    .abertura-figura { max-width: 40rem; order: 2; margin-top: 1.25rem; }
+    .abertura-figura figcaption, .abertura-figura .tela-notas { display: none; }
+    .abertura { padding-top: 1.25rem; }
+    .abertura-miolo { gap: 0; }
+  }
+
+  
+  .guia { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(1.5rem, 4vw, 3.5rem); margin-top: 2.5rem; align-items: start; }
+  .guia fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+  .guia legend { font-weight: 600; margin-bottom: .75rem; padding: 0; }
+  .opcao { display: block; position: relative; }
+  .opcao input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+  .opcao span { display: flex; align-items: center; min-height: 56px; padding: .7rem 1rem .7rem 1.1rem; border-bottom: 1px solid var(--linha); font-size: 1.06rem; transition: background-color .2s, color .2s; }
+  .opcao:first-of-type span { border-top: 1px solid var(--linha); }
+  .opcao input:hover + span { background: var(--cartao); }
+  .opcao input:checked + span { background: var(--cartao); color: var(--destaque); font-weight: 600; box-shadow: inset 3px 0 0 var(--destaque); }
+  .opcao input:focus-visible + span { outline: 3px solid var(--destaque); outline-offset: -3px; }
+  @media (prefers-reduced-motion: reduce) { .opcao span { transition: none; } }
+  .guia-painel { background: var(--cartao); border-radius: var(--raio); padding: clamp(1.25rem, 3vw, 2rem); border: 1px solid var(--linha); }
+  .guia-painel h3 { font-size: clamp(1.6rem, 3vw, 2.1rem); }
+  .guia-painel .explica { margin-top: .75rem; color: var(--suave); }
+  .campo { display: grid; gap: .35rem; margin-top: 1.25rem; }
+  .campo label { font-weight: 600; font-size: .95rem; }
+  .campo input, .campo textarea { font: inherit; color: var(--tinta); background: var(--cartao); border: 1px solid #8FA5A8; border-radius: 10px; padding: .7rem .85rem; min-height: 48px; width: 100%; }
+  .campo textarea { min-height: 88px; resize: vertical; }
+  .previa { margin-top: 1.25rem; }
+  .previa-rotulo { font-size: .9rem; color: var(--suave); }
+  .balao { margin-top: .4rem; background: #DCF8C6; color: #111B21; border-radius: 12px 12px 12px 3px; padding: .75rem .95rem; font-size: .98rem; max-width: 34em; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .guia-acoes { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+  @media (max-width: 820px) { .guia { grid-template-columns: minmax(0, 1fr); } }
+
+  
+  .guia-figura { margin: 2rem 0 0; }
+  .arcada-guia { width: 100%; max-width: 26rem; height: auto; overflow: visible; }
+  .guia-figura figcaption { margin-top: .75rem; color: var(--suave); font-size: .95rem; max-width: 26rem; }
+  .arcada-guia .d-corpo { fill: transparent; stroke: var(--petroleo); stroke-width: 1.3; opacity: .45; transition: fill .25s, opacity .25s; }
+  .arcada-guia .d-anel, .arcada-guia .d-malha { fill: none; stroke: var(--petroleo); stroke-width: .5; opacity: .22; }
+  .arcada-guia .g-linha { fill: none; stroke: var(--prata); stroke-width: 1.2; transition: stroke .25s, stroke-width .25s; }
+  .arcada-guia .dente.sel .d-corpo { fill: #BDE6F5; opacity: 1; stroke-width: 1.6; }
+  .arcada-guia .dente.sel .d-anel, .arcada-guia .dente.sel .d-malha { opacity: .55; }
+  .arcada-guia .dente.falta .d-corpo { stroke-dasharray: 4 4; opacity: .9; }
+  .arcada-guia .dente.falta .d-anel, .arcada-guia .dente.falta .d-malha { display: none; }
+  .arcada-guia .implante, .arcada-guia .dor, .arcada-guia .rosto { display: none; }
+  .arcada-guia .implante circle:first-child { fill: #BDE6F5; }
+  .arcada-guia .implante circle, .arcada-guia .implante path { stroke: var(--petroleo); stroke-width: 1.4; }
+  .arcada-guia .implante circle + circle, .arcada-guia .implante path { fill: none; }
+  .arcada-guia .dor { fill: none; stroke: var(--petroleo); stroke-width: 2.4; stroke-linecap: round; }
+  .arcada-guia .r-base { fill: none; stroke: #8FA5A8; stroke-width: 1.4; stroke-linecap: round; }
+  .arcada-guia .r-linhas { fill: none; stroke: var(--petroleo); stroke-width: 2.6; stroke-linecap: round; }
+  .arcada-guia[data-assunto="implante"] .implante, .arcada-guia[data-assunto="dor"] .dor, .arcada-guia[data-assunto="harmonizacao"] .rosto { display: inline; }
+  .arcada-guia[data-assunto="prevencao"] .g-linha { stroke: var(--petroleo); stroke-width: 3; }
+  .arcada-guia[data-assunto="harmonizacao"] .dente, .arcada-guia[data-assunto="harmonizacao"] .g-linha { display: none; }
+  @media (prefers-reduced-motion: reduce) { .arcada-guia .d-corpo, .arcada-guia .g-linha { transition: none; } }
+
+  
+  .lista-trat { list-style: none; margin: 2.5rem 0 0; padding: 0; border-top: 1px solid var(--linha); }
+  .lista-trat li { display: grid; grid-template-columns: 4.5rem minmax(0, 15rem) minmax(0, 1fr) auto; gap: .75rem 2rem; align-items: baseline; padding: 1.6rem 0; border-bottom: 1px solid var(--linha); }
+  .lista-trat h3 { font-size: clamp(1.45rem, 2.4vw, 1.85rem); }
+  .ico { width: 4.5rem; height: 4.5rem; align-self: center; padding: .55rem; border-radius: 50%; background: var(--nevoa); overflow: visible; fill: none; stroke: var(--petroleo); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .ico .claro { fill: #BDE6F5; }
+  .ico circle { fill: var(--petroleo); stroke: none; }
+  .lista-trat p { color: var(--suave); max-width: 36em; overflow-wrap: break-word; min-width: 0; }
+  .lista-trat .perguntar { white-space: nowrap; font-weight: 600; min-height: 44px; display: inline-flex; align-items: center; }
+  @media (max-width: 760px) {
+    .lista-trat { border-top: 0; display: grid; gap: .9rem; }
+    .lista-trat li { grid-template-columns: 3rem minmax(0, 1fr); background: var(--cartao); border: 1px solid var(--linha); border-radius: var(--raio); padding: 1.25rem clamp(.8rem, 4vw, 1.2rem); }
+    .lista-trat li > p, .lista-trat li > .perguntar { grid-column: 1 / -1; }
+    .ico { width: 3rem; height: 3rem; }
+    .lista-trat .perguntar { white-space: normal; }
+  }
+
+  
+  .espaco { display: grid; gap: 2rem; }
+  .espaco-texto p { margin-top: .75rem; max-width: 34em; font-size: 1.125rem; }
+  .espaco-fotos { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr) minmax(0, 1fr); gap: .75rem; }
+  .foto-zoom { position: relative; display: block; padding: 0; border: 0; background: none; border-radius: var(--raio); overflow: hidden; cursor: zoom-in; }
+  .foto-zoom img { display: block; width: 100%; height: clamp(15rem, 30vw, 24rem); object-fit: cover; transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+  .foto-zoom:hover img, .foto-zoom:focus-visible img { transform: scale(1.05); }
+  .foto-zoom:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 3px; }
+  .lupa { position: absolute; right: .75rem; bottom: .75rem; width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, .92); color: var(--azul); display: grid; place-items: center; opacity: .9; transition: opacity .25s, transform .25s; }
+  .lupa svg { width: 22px; height: 22px; }
+  .foto-zoom:hover .lupa, .foto-zoom:focus-visible .lupa { opacity: 1; transform: scale(1.06); }
+  @media (prefers-reduced-motion: reduce) { .foto-zoom img, .lupa { transition: none; } .foto-zoom:hover img, .foto-zoom:focus-visible img { transform: none; } }
+
+  
+  .galeria { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; color: #FFFFFF; overflow: hidden; }
+  .galeria::backdrop { background: rgba(9, 28, 36, .9); backdrop-filter: blur(6px); }
+  .galeria-palco { position: absolute; inset: 0; display: grid; place-items: center; padding: 4.5rem 4.5rem 5.5rem; }
+  .galeria figure { margin: 0; display: grid; justify-items: center; gap: .9rem; max-width: 100%; max-height: 100%; }
+  .galeria img { max-width: min(100%, 1400px); max-height: calc(100vh - 11rem); max-height: calc(100dvh - 11rem); width: auto; height: auto; border-radius: 14px; box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .6); opacity: 0; transform: scale(.94); transition: opacity .35s ease, transform .45s cubic-bezier(.2, .7, .2, 1); }
+  .galeria.pronta img { opacity: 1; transform: none; }
+  .galeria figcaption { font-size: 1rem; color: #EAF6FB; text-align: center; }
+  .galeria figcaption span { color: #9FC3D2; margin-left: .6rem; }
+  .galeria-botao { position: absolute; width: 52px; height: 52px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .12); color: #FFFFFF; display: grid; place-items: center; cursor: pointer; transition: background-color .2s; }
+  .galeria-botao:hover { background: rgba(255, 255, 255, .24); }
+  .galeria-botao:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 2px; }
+  .galeria-botao svg { width: 24px; height: 24px; }
+  .galeria-fechar { top: 1rem; right: 1rem; }
+  .galeria-ant { left: 1rem; top: 50%; translate: 0 -50%; }
+  .galeria-prox { right: 1rem; top: 50%; translate: 0 -50%; }
+  @media (max-width: 700px) {
+    .galeria-palco { padding: 4.5rem .75rem 6.5rem; }
+    .galeria-ant, .galeria-prox { top: auto; bottom: 1rem; translate: none; }
+    .galeria-ant { left: calc(50% - 64px); }
+    .galeria-prox { right: calc(50% - 64px); }
+  }
+  @media (prefers-reduced-motion: reduce) { .galeria img { transition: none; transform: none; } .galeria-botao { transition: none; } }
+  @media (max-width: 700px) {
+    .espaco-fotos { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    .espaco-fotos .f-recepcao { grid-column: 1 / -1; }
+    .espaco-fotos .f-recepcao img { height: auto; aspect-ratio: 4 / 3; }
+    .foto-zoom img { height: 13rem; }
+  }
+
+  
+  .etapas { list-style: none; margin: 2.75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13em), 1fr)); gap: 2rem; counter-reset: etapa; }
+  .etapas li { counter-increment: etapa; background: var(--cartao); border: 1px solid var(--linha); border-radius: var(--raio); padding: 1.5rem 1.4rem 1.6rem; }
+  .etapas li::before { content: counter(etapa); display: block; font-family: var(--serif); font-size: 3.4rem; line-height: 1; color: var(--petroleo); margin-bottom: .75rem; font-weight: 500; }
+  .etapas h3 { font-size: 1.4rem; }
+  @media (max-width: 520px) { .etapas li::before { font-size: 2.4rem; margin-bottom: .4rem; } }
+
+  .etapas p { margin-top: .5rem; color: var(--suave); }
+
+  
+  .equipe { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+  .retrato { width: 6.5rem; height: 6.5rem; border-radius: 50%; background: var(--nevoa); color: var(--petroleo); display: grid; place-items: center; font-family: var(--serif); font-size: 2.2rem; font-weight: 600; letter-spacing: .02em; border: 1px solid var(--linha); }
+  .equipe h3 { font-size: 1.4rem; margin-top: 1rem; }
+  .equipe p { color: var(--suave); margin-top: .3rem; }
+  .nota-google { margin-top: 2.5rem; color: var(--suave); }
+  @media (max-width: 820px) { .equipe { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 520px) { .equipe { grid-template-columns: minmax(0, 1fr); } }
+
+  
+  .chegar { background: var(--fundo); }
+  .chegar-grade { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(2rem, 5vw, 4rem); align-items: stretch; }
+  .dados { display: grid; gap: 1.4rem; margin: 2.25rem 0 0; }
+  .dados dt { color: var(--suave); font-size: .95rem; }
+  .dados dd { margin: .2rem 0 0; font-size: 1.15rem; }
+  .fachada { margin: 2rem 0 0; }
+  .fachada img { width: 100%; max-width: 19rem; height: auto; border-radius: var(--raio); }
+  .fachada figcaption { margin-top: .5rem; color: var(--suave); font-size: .95rem; }
+  .chegar-acoes { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+  .mapa { position: relative; border-radius: var(--raio); overflow: hidden; min-height: 460px; height: 100%; background: #FFFFFF; border: 1px solid var(--linha); }
+  .mapa-ruas { position: absolute; inset: 0; background:
+      linear-gradient(90deg, transparent 0 22%, var(--linha) 22% 23%, transparent 23% 61%, var(--linha) 61% 62.4%, transparent 62.4%),
+      linear-gradient(0deg, transparent 0 30%, var(--linha) 30% 31.6%, transparent 31.6% 72%, var(--linha) 72% 73%, transparent 73%),
+      linear-gradient(28deg, transparent 0 48%, #E3ECED 48% 49.5%, transparent 49.5%); }
+  .mapa-pino { position: absolute; left: 61.7%; top: 30.8%; width: 18px; height: 18px; margin: -9px; border-radius: 50%; background: var(--petroleo); box-shadow: 0 0 0 6px rgba(11, 110, 145, .18); }
+  .mapa-capa { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; font: inherit; }
+  .mapa-capa .mapa-ruas { display: block; transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+  .mapa-capa:hover .mapa-ruas { transform: scale(1.03); }
+  .mapa-capa:focus-visible { outline: 3px solid var(--petroleo); outline-offset: -3px; }
+  .mapa-rotulo { position: absolute; left: 50%; bottom: 1.25rem; translate: -50% 0; display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.2rem; border-radius: 999px; background: var(--petroleo); color: #FFFFFF; font-weight: 600; max-width: calc(100% - 2rem); text-align: center; line-height: 1.25; padding-block: .5rem; box-shadow: 0 8px 18px -10px rgba(0, 0, 0, .45); }
+  @media (prefers-reduced-motion: reduce) { .mapa-capa .mapa-ruas { transition: none; } .mapa-capa:hover .mapa-ruas { transform: none; } }
+  .mapa iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  @media (max-width: 820px) { .chegar-grade { grid-template-columns: minmax(0, 1fr); } .mapa { min-height: 340px; height: auto; } }
+
+  
+  .rodape { background: var(--azul); color: #EAF6FB; padding: 3rem 1.25rem 6rem; font-size: .95rem; }
+  .rodape-miolo { max-width: var(--largura); margin: 0 auto; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.5rem 2.5rem; align-items: start; }
+  .rodape .mono { font-size: 4.5rem; color: #BDE6F5; }
+  .rodape p + p { margin-top: .4rem; }
+  .rodape a { color: #FFFFFF; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { .rodape-miolo { grid-template-columns: minmax(0, 1fr); } }
+
+  
+  .zap-flutuante { position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 30; width: 58px; height: 58px; border-radius: 50%; background: var(--zap); color: #fff; display: grid; place-items: center; box-shadow: 0 10px 24px -8px rgba(0, 0, 0, .45); opacity: 0; transform: translateY(12px); pointer-events: none; transition: opacity .25s, transform .25s, background-color .25s; }
+  .zap-flutuante.visivel { opacity: 1; transform: none; pointer-events: auto; }
+  .zap-flutuante:hover { background: #12803B; }
+  .zap-flutuante svg { width: 30px; height: 30px; }
+  @media (prefers-reduced-motion: reduce) { .zap-flutuante { transition: none; transform: none; } }
+
+</style>
+<script>
+
+(() => {
+  let viaPonteiro = false;
+  addEventListener("pointerdown", () => { viaPonteiro = true; }, true);
+  addEventListener("keydown", (e) => { if (["Tab", "Enter", " "].includes(e.key)) viaPonteiro = false; }, true);
+  const abrir = HTMLDialogElement.prototype.showModal;
+  HTMLDialogElement.prototype.showModal = function () {
+    const dlg = this;
+    if (viaPonteiro) {
+      
+      const soltar = (ev) => {
+        if (dlg.open) return;
+        document.removeEventListener("focusin", soltar, true);
+        if (viaPonteiro && !ev.target.closest("dialog[open]")) ev.target.blur();
+      };
+      document.addEventListener("focusin", soltar, true);
+      dlg.addEventListener("close", () => setTimeout(() => document.removeEventListener("focusin", soltar, true)), { once: true });
+    }
+    return abrir.apply(this, arguments);
+  };
+})();
+</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo">
+  <div class="topo-miolo">
+    <a class="marca" href="#inicio">
+      <span class="selo" aria-hidden="true"><span class="mono">A</span></span>
+      <span class="marca-nome">Aroeira<small>Odontologia</small></span>
+    </a>
+    <button class="menu-botao" type="button" id="menu-botao" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    <nav aria-label="Principal">
+      <ul class="menu" id="menu">
+        <li><a href="#tratamentos">Tratamentos</a></li>
+        <li><a href="#espaco">Nosso espaço</a></li>
+        <li><a href="#primeira-consulta">Primeira consulta</a></li>
+        
+        <li><a href="#como-chegar">Como chegar</a></li>
+        <li class="menu-acao"><a href="#avaliacao">Agendar avaliação</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="abertura" id="inicio" aria-labelledby="titulo-abertura">
+    <div class="abertura-miolo">
+      <div class="abertura-bloco">
+        <h1 id="titulo-abertura">Clínica odontológica no Centro da cidade</h1>
+        <p class="abertura-texto">Implantes, facetas, harmonização orofacial e prevenção. Planejamos cada tratamento a partir do escaneamento digital da boca, sem massa de moldagem.</p>
+        <div class="abertura-acoes">
+          <a class="botao botao--cheio" id="zap-abertura" href="https://wa.me/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+            Agendar avaliação pelo WhatsApp</a>
+          <a class="botao botao--linha" href="tel:+551600000000">Ligar (16) 0000-0000</a>
+        </div>
+        <div class="atalhos">
+          <p class="atalhos-rotulo" id="rotulo-atalhos">Do que você precisa?</p>
+          <ul aria-labelledby="rotulo-atalhos">
+            <li><a href="#avaliacao" data-escolher="implante">Repor um dente</a></li>
+            <li><a href="#avaliacao" data-escolher="facetas">Facetas</a></li>
+            <li><a href="#avaliacao" data-escolher="harmonizacao">Harmonização</a></li>
+            <li><a href="#avaliacao" data-escolher="prevencao">Limpeza</a></li>
+            <li><a href="#avaliacao" data-escolher="dor">Estou com dor</a></li>
+          </ul>
+        </div>
+        <p class="abertura-fatos">
+          <span class="agora" id="agora">Segunda a sexta, das 8h30 às 18h30</span>
+          
+        </p>
+      </div>
+      <figure class="abertura-figura">
+        <div class="tela varredura">
+          <svg class="arcada" viewBox="83 51 435 292" role="img" aria-labelledby="arcada-titulo"><title id="arcada-titulo">Arcada dentária em malha, como aparece na tela do escaneamento intraoral</title><path class="a-gengiva" d="M90.6 323.0 L91.6 312.7 L92.8 302.4 L94.3 292.2 L96.1 282.1 L98.1 272.0 L100.3 262.1 L102.7 252.3 L105.4 242.6 L108.4 233.0 L111.6 223.6 L115.0 214.3 L118.6 205.2 L122.5 196.2 L126.5 187.5 L130.9 178.9 L135.4 170.5 L140.1 162.4 L145.1 154.5 L150.3 146.8 L155.7 139.3 L161.3 132.2 L167.1 125.2 L173.1 118.6 L179.3 112.2 L185.7 106.2 L192.3 100.4 L199.0 95.0 L206.0 89.9 L213.1 85.2 L220.4 80.8 L227.9 76.8 L235.5 73.1 L243.2 69.9 L251.1 67.0 L259.0 64.6 L267.1 62.6 L275.3 61.0 L283.5 59.9 L291.7 59.2 L300.0 59.0 L308.3 59.2 L316.5 59.9 L324.7 61.0 L332.9 62.6 L341.0 64.6 L348.9 67.0 L356.8 69.9 L364.5 73.1 L372.1 76.8 L379.6 80.8 L386.9 85.2 L394.0 89.9 L401.0 95.0 L407.7 100.4 L414.3 106.2 L420.7 112.2 L426.9 118.6 L432.9 125.2 L438.7 132.2 L444.3 139.3 L449.7 146.8 L454.9 154.5 L459.9 162.4 L464.6 170.5 L469.1 178.9 L473.5 187.5 L477.5 196.2 L481.4 205.2 L485.0 214.3 L488.4 223.6 L491.6 233.0 L494.6 242.6 L497.3 252.3 L499.7 262.1 L501.9 272.0 L503.9 282.1 L505.7 292.2 L507.2 302.4 L508.4 312.7 L509.4 323.0 M171.2 320.5 L172.2 312.4 L173.4 304.3 L174.8 296.4 L176.3 288.5 L178.1 280.8 L180.0 273.2 L182.0 265.7 L184.3 258.3 L186.7 251.1 L189.2 244.1 L191.9 237.2 L194.8 230.5 L197.7 224.0 L200.8 217.7 L204.1 211.6 L207.4 205.8 L210.9 200.1 L214.4 194.7 L218.1 189.5 L221.8 184.6 L225.6 179.9 L229.4 175.5 L233.3 171.4 L237.2 167.5 L241.2 163.9 L245.2 160.5 L249.2 157.4 L253.2 154.5 L257.2 151.9 L261.2 149.6 L265.2 147.5 L269.2 145.7 L273.1 144.1 L277.0 142.7 L280.9 141.6 L284.7 140.6 L288.6 139.9 L292.4 139.4 L296.2 139.1 L300.0 139.0 L303.8 139.1 L307.6 139.4 L311.4 139.9 L315.3 140.6 L319.1 141.6 L323.0 142.7 L326.9 144.1 L330.8 145.7 L334.8 147.5 L338.8 149.6 L342.8 151.9 L346.8 154.5 L350.8 157.4 L354.8 160.5 L358.8 163.9 L362.8 167.5 L366.7 171.4 L370.6 175.5 L374.4 179.9 L378.2 184.6 L381.9 189.5 L385.6 194.7 L389.1 200.1 L392.6 205.8 L395.9 211.6 L399.2 217.7 L402.3 224.0 L405.2 230.5 L408.1 237.2 L410.8 244.1 L413.3 251.1 L415.7 258.3 L418.0 265.7 L420.0 273.2 L421.9 280.8 L423.7 288.5 L425.2 296.4 L426.6 304.3 L427.8 312.4 L428.8 320.5"/><path class="a-rugas" d="M330.0 154.5 L325.4 153.7 L320.6 153.1 L315.6 152.6 L310.5 152.3 L305.3 152.1 L300.0 152.0 L294.7 152.1 L289.5 152.3 L284.4 152.6 L279.4 153.1 L274.6 153.7 L270.0 154.5 M339.4 178.5 L333.4 177.7 L327.1 177.1 L320.5 176.6 L313.8 176.3 L306.9 176.1 L300.0 176.0 L293.1 176.1 L286.2 176.3 L279.5 176.6 L272.9 177.1 L266.6 177.7 L260.6 178.5 M348.9 202.5 L341.4 201.7 L333.6 201.1 L325.4 200.6 L317.1 200.3 L308.6 200.1 L300.0 200.0 L291.4 200.1 L282.9 200.3 L274.6 200.6 L266.4 201.1 L258.6 201.7 L251.1 202.5"/><path class="a-malha" d="M347.3 102.6 L338.9 100.8 L330.9 99.0 M343.6 110.3 L336.6 105.5 L329.9 101.0 M336.9 114.5 L332.4 108.1 L328.2 102.1 M327.5 115.5 L326.6 108.7 L325.7 102.3 M315.5 112.8 L319.1 107.1 L322.6 101.7 M307.4 108.0 L314.1 104.1 L320.5 100.4 M303.0 101.4 L311.4 100.0 L319.4 98.7 M302.9 92.9 L311.3 94.7 L319.3 96.5 M306.6 85.2 L313.6 90.0 L320.3 94.5 M313.3 81.0 L317.8 87.3 L322.1 93.4 M322.7 80.0 L323.6 86.8 L324.5 93.1 M334.7 82.7 L331.1 88.4 L327.6 93.8 M342.8 87.4 L336.1 91.4 L329.7 95.1 M347.2 94.1 L338.8 95.5 L330.9 96.8 M347.3 102.6 L336.6 105.5 M336.9 114.5 L326.6 108.7 M315.5 112.8 L314.1 104.1 M303.0 101.4 L311.3 94.7 M306.6 85.2 L317.8 87.3 M322.7 80.0 L331.1 88.4 M342.8 87.4 L338.8 95.5 M381.5 124.2 L375.8 120.7 L370.5 117.4 M376.0 130.2 L372.4 124.4 L369.1 118.9 M369.4 132.4 L368.4 125.8 L367.4 119.5 M362.1 131.2 L363.8 125.0 L365.5 119.2 M354.1 126.2 L358.9 121.9 L363.4 117.9 M349.8 120.1 L356.2 118.2 L362.3 116.3 M348.9 113.3 L355.6 113.9 L362.0 114.5 M351.8 105.7 L357.5 109.2 L362.8 112.6 M357.3 99.8 L360.9 105.5 L364.2 111.0 M363.9 97.5 L364.9 104.2 L365.9 110.4 M371.2 98.8 L369.5 104.9 L367.8 110.8 M379.2 103.8 L374.4 108.0 L369.9 112.1 M383.5 109.8 L377.1 111.8 L371.0 113.6 M384.4 116.7 L377.7 116.0 L371.3 115.4 M381.5 124.2 L372.4 124.4 M369.4 132.4 L363.8 125.0 M354.1 126.2 L356.2 118.2 M348.9 113.3 L357.5 109.2 M357.3 99.8 L364.9 104.2 M371.2 98.8 L374.4 108.0 M383.5 109.8 L377.7 116.0 M411.7 154.6 L406.7 149.4 L402.0 144.6 M403.4 160.0 L401.6 152.8 L399.8 146.0 M394.1 161.7 L395.8 153.8 L397.4 146.4 M385.8 159.3 L390.7 152.4 L395.3 145.8 M380.0 153.3 L387.0 148.6 L393.8 144.2 M377.8 144.8 L385.7 143.4 L393.2 142.0 M379.8 135.7 L387.0 137.7 L393.7 139.7 M385.5 127.6 L390.5 132.7 L395.2 137.6 M393.8 122.1 L395.6 129.3 L397.4 136.1 M403.0 120.4 L401.4 128.3 L399.8 135.7 M411.4 122.8 L406.5 129.8 L401.9 136.3 M417.2 128.8 L410.1 133.5 L403.4 137.9 M419.4 137.3 L411.5 138.7 L404.0 140.1 M417.4 146.5 L410.2 144.4 L403.5 142.5 M411.7 154.6 L401.6 152.8 M394.1 161.7 L390.7 152.4 M380.0 153.3 L385.7 143.4 M379.8 135.7 L390.5 132.7 M393.8 122.1 L401.4 128.3 M411.4 122.8 L410.1 133.5 M419.4 137.3 L410.2 144.4 M434.5 189.1 L430.7 183.3 L427.1 177.8 M423.2 194.6 L423.7 186.7 L424.2 179.3 M414.1 195.3 L418.1 187.1 L421.8 179.4 M406.8 191.6 L413.6 184.9 L419.9 178.5 M401.2 182.9 L410.0 179.5 L418.5 176.2 M400.8 174.8 L409.8 174.4 L418.4 174.1 M405.0 166.8 L412.4 169.5 L419.5 172.0 M414.7 158.7 L418.4 164.4 L422.0 169.9 M426.0 153.1 L425.4 161.0 L424.9 168.5 M435.0 152.5 L431.0 160.6 L427.3 168.3 M442.3 156.1 L435.6 162.9 L429.2 169.2 M448.0 164.8 L439.1 168.2 L430.6 171.5 M448.4 173.0 L439.3 173.3 L430.7 173.6 M444.1 181.0 L436.7 178.3 L429.6 175.7 M434.5 189.1 L423.7 186.7 M414.1 195.3 L413.6 184.9 M401.2 182.9 L409.8 174.4 M405.0 166.8 L418.4 164.4 M426.0 153.1 L431.0 160.6 M442.3 156.1 L439.1 168.2 M448.4 173.0 L436.7 178.3 M451.3 225.4 L448.5 219.3 L445.9 213.6 M439.0 229.4 L440.9 221.8 L442.7 214.7 M429.8 228.9 L435.2 221.5 L440.3 214.5 M423.2 224.5 L431.1 218.8 L438.6 213.4 M419.0 215.4 L428.5 213.1 L437.5 211.0 M420.1 207.5 L429.2 208.2 L437.8 209.0 M425.7 200.2 L432.7 203.7 L439.3 207.1 M436.8 193.6 L439.5 199.6 L442.1 205.4 M449.1 189.6 L447.2 197.1 L445.3 204.3 M458.2 190.1 L452.8 197.4 L447.7 204.4 M464.9 194.5 L457.0 200.2 L449.5 205.6 M469.0 203.6 L459.5 205.8 L450.5 208.0 M468.0 211.5 L458.9 210.7 L450.3 210.0 M462.4 218.7 L455.4 215.2 L448.8 211.9 M451.3 225.4 L440.9 221.8 M429.8 228.9 L431.1 218.8 M419.0 215.4 L429.2 208.2 M425.7 200.2 L439.5 199.6 M449.1 189.6 L452.8 197.4 M464.9 194.5 L459.5 205.8 M468.0 211.5 L455.4 215.2 M468.1 281.4 L465.4 271.6 L462.8 262.4 M450.2 284.6 L454.2 273.6 L458.1 263.2 M440.3 281.8 L448.1 271.9 L455.5 262.5 M433.6 273.6 L443.9 266.8 L453.8 260.4 M428.2 254.7 L440.6 255.1 L452.4 255.4 M429.7 244.2 L441.5 248.6 L452.8 252.7 M436.6 236.7 L445.8 243.9 L454.6 250.7 M453.6 230.0 L456.4 239.8 L459.0 249.0 M471.6 226.8 L467.5 237.8 L463.7 248.2 M481.4 229.6 L473.6 239.5 L466.2 248.9 M488.2 237.8 L477.8 244.6 L468.0 251.0 M493.5 256.7 L481.1 256.3 L469.4 255.9 M492.1 267.1 L480.2 262.8 L469.0 258.7 M485.1 274.7 L475.9 267.5 L467.2 260.6 M468.1 281.4 L454.2 273.6 M440.3 281.8 L443.9 266.8 M428.2 254.7 L441.5 248.6 M436.6 236.7 L456.4 239.8 M471.6 226.8 L473.6 239.5 M488.2 237.8 L481.1 256.3 M492.1 267.1 L475.9 267.5 M474.9 334.2 L473.8 325.1 L472.7 316.5 M457.8 334.7 L463.2 325.5 L468.2 316.7 M449.1 330.9 L457.8 323.1 L466.0 315.7 M444.0 322.8 L454.6 318.0 L464.7 313.6 M441.8 305.2 L453.3 307.2 L464.1 309.0 M444.7 296.0 L455.0 301.5 L464.8 306.6 M452.2 290.2 L459.7 297.8 L466.8 305.1 M468.9 286.4 L470.0 295.5 L471.1 304.1 M486.0 285.9 L480.6 295.2 L475.6 304.0 M494.7 289.7 L486.0 297.6 L477.8 305.0 M499.8 297.9 L489.2 302.6 L479.1 307.1 M502.0 315.5 L490.5 313.5 L479.7 311.7 M499.1 324.6 L488.8 319.2 L479.0 314.0 M491.6 330.5 L484.1 322.8 L477.0 315.6 M474.9 334.2 L463.2 325.5 M449.1 330.9 L454.6 318.0 M441.8 305.2 L455.0 301.5 M452.2 290.2 L470.0 295.5 M486.0 285.9 L486.0 297.6 M499.8 297.9 L490.5 313.5 M499.1 324.6 L484.1 322.8 M297.1 92.9 L288.7 94.7 L280.7 96.5 M297.0 101.4 L288.6 100.0 L280.6 98.7 M292.6 108.0 L285.9 104.1 L279.5 100.4 M284.5 112.8 L280.9 107.1 L277.4 101.7 M272.5 115.5 L273.4 108.7 L274.3 102.3 M263.1 114.5 L267.6 108.1 L271.8 102.1 M256.4 110.3 L263.4 105.5 L270.1 101.0 M252.7 102.6 L261.1 100.8 L269.1 99.0 M252.8 94.1 L261.2 95.5 L269.1 96.8 M257.2 87.4 L263.9 91.4 L270.3 95.1 M265.3 82.7 L268.9 88.4 L272.4 93.8 M277.3 80.0 L276.4 86.8 L275.5 93.1 M286.7 81.0 L282.2 87.3 L277.9 93.4 M293.4 85.2 L286.4 90.0 L279.7 94.5 M297.1 92.9 L288.6 100.0 M292.6 108.0 L280.9 107.1 M272.5 115.5 L267.6 108.1 M256.4 110.3 L261.1 100.8 M252.8 94.1 L263.9 91.4 M265.3 82.7 L276.4 86.8 M286.7 81.0 L286.4 90.0 M248.2 105.7 L242.5 109.2 L237.2 112.6 M251.1 113.3 L244.4 113.9 L238.0 114.5 M250.2 120.1 L243.8 118.2 L237.7 116.3 M245.9 126.2 L241.1 121.9 L236.6 117.9 M237.9 131.2 L236.2 125.0 L234.5 119.2 M230.6 132.4 L231.6 125.8 L232.6 119.5 M224.0 130.2 L227.6 124.4 L230.9 118.9 M218.5 124.2 L224.2 120.7 L229.5 117.4 M215.6 116.7 L222.3 116.0 L228.7 115.4 M216.5 109.8 L222.9 111.8 L229.0 113.6 M220.8 103.8 L225.6 108.0 L230.1 112.1 M228.8 98.8 L230.5 104.9 L232.2 110.8 M236.1 97.5 L235.1 104.2 L234.1 110.4 M242.7 99.8 L239.1 105.5 L235.8 111.0 M248.2 105.7 L244.4 113.9 M250.2 120.1 L241.1 121.9 M237.9 131.2 L231.6 125.8 M224.0 130.2 L224.2 120.7 M215.6 116.7 L222.9 111.8 M220.8 103.8 L230.5 104.9 M236.1 97.5 L239.1 105.5 M214.5 127.6 L209.5 132.7 L204.8 137.6 M220.2 135.7 L213.0 137.7 L206.3 139.7 M222.2 144.8 L214.3 143.4 L206.8 142.0 M220.0 153.3 L213.0 148.6 L206.2 144.2 M214.2 159.3 L209.3 152.4 L204.7 145.8 M205.9 161.7 L204.2 153.8 L202.6 146.4 M196.6 160.0 L198.4 152.8 L200.2 146.0 M188.3 154.6 L193.3 149.4 L198.0 144.6 M182.6 146.5 L189.8 144.4 L196.5 142.5 M180.6 137.3 L188.5 138.7 L196.0 140.1 M182.8 128.8 L189.9 133.5 L196.6 137.9 M188.6 122.8 L193.5 129.8 L198.1 136.3 M197.0 120.4 L198.6 128.3 L200.2 135.7 M206.2 122.1 L204.4 129.3 L202.6 136.1 M214.5 127.6 L213.0 137.7 M222.2 144.8 L213.0 148.6 M214.2 159.3 L204.2 153.8 M196.6 160.0 L193.3 149.4 M182.6 146.5 L188.5 138.7 M182.8 128.8 L193.5 129.8 M197.0 120.4 L204.4 129.3 M185.3 158.7 L181.6 164.4 L178.0 169.9 M195.0 166.8 L187.6 169.5 L180.5 172.0 M199.2 174.8 L190.2 174.4 L181.6 174.1 M198.8 182.9 L190.0 179.5 L181.5 176.2 M193.2 191.6 L186.4 184.9 L180.1 178.5 M185.9 195.3 L181.9 187.1 L178.2 179.4 M176.8 194.6 L176.3 186.7 L175.8 179.3 M165.5 189.1 L169.3 183.3 L172.9 177.8 M155.9 181.0 L163.3 178.3 L170.4 175.7 M151.6 173.0 L160.7 173.3 L169.3 173.6 M152.0 164.8 L160.9 168.2 L169.4 171.5 M157.7 156.1 L164.4 162.9 L170.8 169.2 M165.0 152.5 L169.0 160.6 L172.7 168.3 M174.0 153.1 L174.6 161.0 L175.1 168.5 M185.3 158.7 L187.6 169.5 M199.2 174.8 L190.0 179.5 M193.2 191.6 L181.9 187.1 M176.8 194.6 L169.3 183.3 M155.9 181.0 L160.7 173.3 M152.0 164.8 L164.4 162.9 M165.0 152.5 L174.6 161.0 M163.2 193.6 L160.5 199.6 L157.9 205.4 M174.3 200.2 L167.3 203.7 L160.7 207.1 M179.9 207.5 L170.8 208.2 L162.2 209.0 M181.0 215.4 L171.5 213.1 L162.5 211.0 M176.8 224.5 L168.9 218.8 L161.4 213.4 M170.2 228.9 L164.8 221.5 L159.7 214.5 M161.0 229.4 L159.1 221.8 L157.3 214.7 M148.7 225.4 L151.5 219.3 L154.1 213.6 M137.6 218.7 L144.6 215.2 L151.2 211.9 M132.0 211.5 L141.1 210.7 L149.7 210.0 M131.0 203.6 L140.5 205.8 L149.5 208.0 M135.1 194.5 L143.0 200.2 L150.5 205.6 M141.8 190.1 L147.2 197.4 L152.3 204.4 M150.9 189.6 L152.8 197.1 L154.7 204.3 M163.2 193.6 L167.3 203.7 M179.9 207.5 L171.5 213.1 M176.8 224.5 L164.8 221.5 M161.0 229.4 L151.5 219.3 M137.6 218.7 L141.1 210.7 M131.0 203.6 L143.0 200.2 M141.8 190.1 L152.8 197.1 M146.4 230.0 L143.6 239.8 L141.0 249.0 M163.4 236.7 L154.2 243.9 L145.4 250.7 M170.3 244.2 L158.5 248.6 L147.2 252.7 M171.8 254.7 L159.4 255.1 L147.6 255.4 M166.4 273.6 L156.1 266.8 L146.2 260.4 M159.7 281.8 L151.9 271.9 L144.5 262.5 M149.8 284.6 L145.8 273.6 L141.9 263.2 M131.9 281.4 L134.6 271.6 L137.2 262.4 M114.9 274.7 L124.1 267.5 L132.8 260.6 M107.9 267.1 L119.8 262.8 L131.0 258.7 M106.5 256.7 L118.9 256.3 L130.6 255.9 M111.8 237.8 L122.2 244.6 L132.0 251.0 M118.6 229.6 L126.4 239.5 L133.8 248.9 M128.4 226.8 L132.5 237.8 L136.3 248.2 M146.4 230.0 L154.2 243.9 M170.3 244.2 L159.4 255.1 M166.4 273.6 L151.9 271.9 M149.8 284.6 L134.6 271.6 M114.9 274.7 L119.8 262.8 M106.5 256.7 L122.2 244.6 M118.6 229.6 L132.5 237.8 M131.1 286.4 L130.0 295.5 L128.9 304.1 M147.8 290.2 L140.3 297.8 L133.2 305.1 M155.3 296.0 L145.0 301.5 L135.2 306.6 M158.2 305.2 L146.7 307.2 L135.9 309.0 M156.0 322.8 L145.4 318.0 L135.3 313.6 M150.9 330.9 L142.2 323.1 L134.0 315.7 M142.2 334.7 L136.8 325.5 L131.8 316.7 M125.1 334.2 L126.2 325.1 L127.3 316.5 M108.4 330.5 L115.9 322.8 L123.0 315.6 M100.9 324.6 L111.2 319.2 L121.0 314.0 M98.0 315.5 L109.5 313.5 L120.3 311.7 M100.2 297.9 L110.8 302.6 L120.9 307.1 M105.3 289.7 L114.0 297.6 L122.2 305.0 M114.0 285.9 L119.4 295.2 L124.4 304.0 M131.1 286.4 L140.3 297.8 M155.3 296.0 L146.7 307.2 M156.0 322.8 L142.2 323.1 M142.2 334.7 L126.2 325.1 M108.4 330.5 L111.2 319.2 M98.0 315.5 L110.8 302.6 M105.3 289.7 L119.4 295.2"/><path class="a-anel" d="M338.9 100.8 L338.0 103.5 L336.6 105.5 L334.7 107.1 L332.4 108.1 L329.7 108.7 L326.6 108.7 L322.8 108.1 L319.1 107.1 L316.4 105.8 L314.1 104.1 L312.5 102.2 L311.4 100.0 L311.0 97.6 L311.3 94.7 L312.2 92.0 L313.6 90.0 L315.5 88.4 L317.8 87.3 L320.5 86.8 L323.6 86.8 L327.4 87.4 L331.1 88.4 L333.9 89.7 L336.1 91.4 L337.8 93.3 L338.8 95.5 L339.2 97.9 Z M330.9 99.0 L329.9 101.0 L328.2 102.1 L325.7 102.3 L322.6 101.7 L320.5 100.4 L319.4 98.7 L319.3 96.5 L320.3 94.5 L322.1 93.4 L324.5 93.1 L327.6 93.8 L329.7 95.1 L330.9 96.8 Z M375.8 120.7 L374.2 122.9 L372.4 124.4 L370.5 125.4 L368.4 125.8 L366.2 125.7 L363.8 125.0 L361.2 123.7 L358.9 121.9 L357.3 120.1 L356.2 118.2 L355.6 116.1 L355.6 113.9 L356.2 111.7 L357.5 109.2 L359.1 107.0 L360.9 105.5 L362.8 104.6 L364.9 104.2 L367.2 104.3 L369.5 104.9 L372.1 106.3 L374.4 108.0 L376.0 109.8 L377.1 111.8 L377.7 113.8 L377.7 116.0 L377.1 118.2 Z M370.5 117.4 L369.1 118.9 L367.4 119.5 L365.5 119.2 L363.4 117.9 L362.3 116.3 L362.0 114.5 L362.8 112.6 L364.2 111.0 L365.9 110.4 L367.8 110.8 L369.9 112.1 L371.0 113.6 L371.3 115.4 Z M406.7 149.4 L404.3 151.4 L401.6 152.8 L398.7 153.6 L395.8 153.8 L393.1 153.4 L390.7 152.4 L388.6 150.7 L387.0 148.6 L386.1 146.1 L385.7 143.4 L386.0 140.5 L387.0 137.7 L388.5 135.1 L390.5 132.7 L392.9 130.7 L395.6 129.3 L398.5 128.5 L401.4 128.3 L404.1 128.7 L406.5 129.8 L408.6 131.4 L410.1 133.5 L411.1 136.0 L411.5 138.7 L411.2 141.6 L410.2 144.4 L408.7 147.1 Z M402.0 144.6 L399.8 146.0 L397.4 146.4 L395.3 145.8 L393.8 144.2 L393.2 142.0 L393.7 139.7 L395.2 137.6 L397.4 136.1 L399.8 135.7 L401.9 136.3 L403.4 137.9 L404.0 140.1 L403.5 142.5 Z M430.7 183.3 L426.8 185.5 L423.7 186.7 L420.8 187.3 L418.1 187.1 L415.7 186.3 L413.6 184.9 L411.5 182.3 L410.0 179.5 L409.6 176.9 L409.8 174.4 L410.8 171.9 L412.4 169.5 L414.8 167.1 L418.4 164.4 L422.3 162.2 L425.4 161.0 L428.3 160.5 L431.0 160.6 L433.4 161.4 L435.6 162.9 L437.6 165.4 L439.1 168.2 L439.6 170.8 L439.3 173.3 L438.3 175.8 L436.7 178.3 L434.3 180.7 Z M427.1 177.8 L424.2 179.3 L421.8 179.4 L419.9 178.5 L418.5 176.2 L418.4 174.1 L419.5 172.0 L422.0 169.9 L424.9 168.5 L427.3 168.3 L429.2 169.2 L430.6 171.5 L430.7 173.6 L429.6 175.7 Z M448.5 219.3 L444.3 221.0 L440.9 221.8 L437.9 222.0 L435.2 221.5 L433.0 220.5 L431.1 218.8 L429.5 216.1 L428.5 213.1 L428.5 210.6 L429.2 208.2 L430.6 205.9 L432.7 203.7 L435.5 201.7 L439.5 199.6 L443.8 197.9 L447.2 197.1 L450.2 197.0 L452.8 197.4 L455.1 198.5 L457.0 200.2 L458.6 202.9 L459.5 205.8 L459.6 208.3 L458.9 210.7 L457.5 213.1 L455.4 215.2 L452.6 217.2 Z M445.9 213.6 L442.7 214.7 L440.3 214.5 L438.6 213.4 L437.5 211.0 L437.8 209.0 L439.3 207.1 L442.1 205.4 L445.3 204.3 L447.7 204.4 L449.5 205.6 L450.5 208.0 L450.3 210.0 L448.8 211.9 Z M465.4 271.6 L458.4 273.3 L454.2 273.6 L450.9 273.1 L448.1 271.9 L445.8 269.8 L443.9 266.8 L442.0 261.0 L440.6 255.1 L440.7 251.5 L441.5 248.6 L443.3 246.1 L445.8 243.9 L449.5 242.0 L456.4 239.8 L463.4 238.1 L467.5 237.8 L470.8 238.3 L473.6 239.5 L475.9 241.6 L477.8 244.6 L479.8 250.4 L481.1 256.3 L481.1 259.8 L480.2 262.8 L478.5 265.3 L475.9 267.5 L472.2 269.4 Z M462.8 262.4 L458.1 263.2 L455.5 262.5 L453.8 260.4 L452.4 255.4 L452.8 252.7 L454.6 250.7 L459.0 249.0 L463.7 248.2 L466.2 248.9 L468.0 251.0 L469.4 255.9 L469.0 258.7 L467.2 260.6 Z M473.8 325.1 L467.0 325.7 L463.2 325.5 L460.1 324.6 L457.8 323.1 L455.9 321.0 L454.6 318.0 L453.6 312.6 L453.3 307.2 L453.8 304.0 L455.0 301.5 L457.0 299.4 L459.7 297.8 L463.4 296.6 L470.0 295.5 L476.8 294.9 L480.6 295.2 L483.6 296.1 L486.0 297.6 L487.9 299.7 L489.2 302.6 L490.2 308.0 L490.5 313.5 L490.0 316.7 L488.8 319.2 L486.8 321.2 L484.1 322.8 L480.4 324.0 Z M472.7 316.5 L468.2 316.7 L466.0 315.7 L464.7 313.6 L464.1 309.0 L464.8 306.6 L466.8 305.1 L471.1 304.1 L475.6 304.0 L477.8 305.0 L479.1 307.1 L479.7 311.7 L479.0 314.0 L477.0 315.6 Z M288.7 94.7 L289.0 97.6 L288.6 100.0 L287.5 102.2 L285.9 104.1 L283.6 105.8 L280.9 107.1 L277.2 108.1 L273.4 108.7 L270.3 108.7 L267.6 108.1 L265.3 107.1 L263.4 105.5 L262.0 103.5 L261.1 100.8 L260.8 97.9 L261.2 95.5 L262.2 93.3 L263.9 91.4 L266.1 89.7 L268.9 88.4 L272.6 87.4 L276.4 86.8 L279.5 86.8 L282.2 87.3 L284.5 88.4 L286.4 90.0 L287.8 92.0 Z M280.7 96.5 L280.6 98.7 L279.5 100.4 L277.4 101.7 L274.3 102.3 L271.8 102.1 L270.1 101.0 L269.1 99.0 L269.1 96.8 L270.3 95.1 L272.4 93.8 L275.5 93.1 L277.9 93.4 L279.7 94.5 Z M242.5 109.2 L243.8 111.7 L244.4 113.9 L244.4 116.1 L243.8 118.2 L242.7 120.1 L241.1 121.9 L238.8 123.7 L236.2 125.0 L233.8 125.7 L231.6 125.8 L229.5 125.4 L227.6 124.4 L225.8 122.9 L224.2 120.7 L222.9 118.2 L222.3 116.0 L222.3 113.8 L222.9 111.8 L224.0 109.8 L225.6 108.0 L227.9 106.3 L230.5 104.9 L232.8 104.3 L235.1 104.2 L237.2 104.6 L239.1 105.5 L240.9 107.0 Z M237.2 112.6 L238.0 114.5 L237.7 116.3 L236.6 117.9 L234.5 119.2 L232.6 119.5 L230.9 118.9 L229.5 117.4 L228.7 115.4 L229.0 113.6 L230.1 112.1 L232.2 110.8 L234.1 110.4 L235.8 111.0 Z M209.5 132.7 L211.5 135.1 L213.0 137.7 L214.0 140.5 L214.3 143.4 L213.9 146.1 L213.0 148.6 L211.4 150.7 L209.3 152.4 L206.9 153.4 L204.2 153.8 L201.3 153.6 L198.4 152.8 L195.7 151.4 L193.3 149.4 L191.3 147.1 L189.8 144.4 L188.8 141.6 L188.5 138.7 L188.9 136.0 L189.9 133.5 L191.4 131.4 L193.5 129.8 L195.9 128.7 L198.6 128.3 L201.5 128.5 L204.4 129.3 L207.1 130.7 Z M204.8 137.6 L206.3 139.7 L206.8 142.0 L206.2 144.2 L204.7 145.8 L202.6 146.4 L200.2 146.0 L198.0 144.6 L196.5 142.5 L196.0 140.1 L196.6 137.9 L198.1 136.3 L200.2 135.7 L202.6 136.1 Z M181.6 164.4 L185.2 167.1 L187.6 169.5 L189.2 171.9 L190.2 174.4 L190.4 176.9 L190.0 179.5 L188.5 182.3 L186.4 184.9 L184.3 186.3 L181.9 187.1 L179.2 187.3 L176.3 186.7 L173.2 185.5 L169.3 183.3 L165.7 180.7 L163.3 178.3 L161.7 175.8 L160.7 173.3 L160.4 170.8 L160.9 168.2 L162.4 165.4 L164.4 162.9 L166.6 161.4 L169.0 160.6 L171.7 160.5 L174.6 161.0 L177.7 162.2 Z M178.0 169.9 L180.5 172.0 L181.6 174.1 L181.5 176.2 L180.1 178.5 L178.2 179.4 L175.8 179.3 L172.9 177.8 L170.4 175.7 L169.3 173.6 L169.4 171.5 L170.8 169.2 L172.7 168.3 L175.1 168.5 Z M160.5 199.6 L164.5 201.7 L167.3 203.7 L169.4 205.9 L170.8 208.2 L171.5 210.6 L171.5 213.1 L170.5 216.1 L168.9 218.8 L167.0 220.5 L164.8 221.5 L162.1 222.0 L159.1 221.8 L155.7 221.0 L151.5 219.3 L147.4 217.2 L144.6 215.2 L142.5 213.1 L141.1 210.7 L140.4 208.3 L140.5 205.8 L141.4 202.9 L143.0 200.2 L144.9 198.5 L147.2 197.4 L149.8 197.0 L152.8 197.1 L156.2 197.9 Z M157.9 205.4 L160.7 207.1 L162.2 209.0 L162.5 211.0 L161.4 213.4 L159.7 214.5 L157.3 214.7 L154.1 213.6 L151.2 211.9 L149.7 210.0 L149.5 208.0 L150.5 205.6 L152.3 204.4 L154.7 204.3 Z M143.6 239.8 L150.5 242.0 L154.2 243.9 L156.7 246.1 L158.5 248.6 L159.3 251.5 L159.4 255.1 L158.0 261.0 L156.1 266.8 L154.2 269.8 L151.9 271.9 L149.1 273.1 L145.8 273.6 L141.6 273.3 L134.6 271.6 L127.8 269.4 L124.1 267.5 L121.5 265.3 L119.8 262.8 L118.9 259.8 L118.9 256.3 L120.2 250.4 L122.2 244.6 L124.1 241.6 L126.4 239.5 L129.2 238.3 L132.5 237.8 L136.6 238.1 Z M141.0 249.0 L145.4 250.7 L147.2 252.7 L147.6 255.4 L146.2 260.4 L144.5 262.5 L141.9 263.2 L137.2 262.4 L132.8 260.6 L131.0 258.7 L130.6 255.9 L132.0 251.0 L133.8 248.9 L136.3 248.2 Z M130.0 295.5 L136.6 296.6 L140.3 297.8 L143.0 299.4 L145.0 301.5 L146.2 304.0 L146.7 307.2 L146.4 312.6 L145.4 318.0 L144.1 321.0 L142.2 323.1 L139.9 324.6 L136.8 325.5 L133.0 325.7 L126.2 325.1 L119.6 324.0 L115.9 322.8 L113.2 321.2 L111.2 319.2 L110.0 316.7 L109.5 313.5 L109.8 308.0 L110.8 302.6 L112.1 299.7 L114.0 297.6 L116.4 296.1 L119.4 295.2 L123.2 294.9 Z M128.9 304.1 L133.2 305.1 L135.2 306.6 L135.9 309.0 L135.3 313.6 L134.0 315.7 L131.8 316.7 L127.3 316.5 L123.0 315.6 L121.0 314.0 L120.3 311.7 L120.9 307.1 L122.2 305.0 L124.4 304.0 Z"/><path class="a-dente" d="M347.3 102.6 L345.9 107.1 L343.6 110.3 L340.6 112.8 L336.9 114.5 L332.5 115.4 L327.5 115.5 L321.4 114.5 L315.5 112.8 L311.0 110.7 L307.4 108.0 L304.7 104.9 L303.0 101.4 L302.4 97.5 L302.9 92.9 L304.4 88.4 L306.6 85.2 L309.6 82.7 L313.3 81.0 L317.7 80.1 L322.7 80.0 L328.8 81.0 L334.7 82.7 L339.2 84.8 L342.8 87.4 L345.5 90.6 L347.2 94.1 L347.9 98.0 Z M381.5 124.2 L378.8 127.8 L376.0 130.2 L372.8 131.7 L369.4 132.4 L365.9 132.2 L362.1 131.2 L357.9 129.0 L354.1 126.2 L351.5 123.3 L349.8 120.1 L348.9 116.8 L348.9 113.3 L349.8 109.7 L351.8 105.7 L354.5 102.1 L357.3 99.8 L360.5 98.2 L363.9 97.5 L367.5 97.7 L371.2 98.8 L375.4 101.0 L379.2 103.8 L381.8 106.7 L383.5 109.8 L384.4 113.2 L384.4 116.7 L383.5 120.2 Z M411.7 154.6 L407.8 157.7 L403.4 160.0 L398.8 161.4 L394.1 161.7 L389.7 161.0 L385.8 159.3 L382.5 156.7 L380.0 153.3 L378.4 149.3 L377.8 144.8 L378.3 140.2 L379.8 135.7 L382.3 131.4 L385.5 127.6 L389.4 124.4 L393.8 122.1 L398.4 120.8 L403.0 120.4 L407.4 121.1 L411.4 122.8 L414.7 125.5 L417.2 128.8 L418.8 132.9 L419.4 137.3 L418.9 141.9 L417.4 146.5 L414.9 150.8 Z M434.5 189.1 L428.2 192.7 L423.2 194.6 L418.5 195.5 L414.1 195.3 L410.2 194.0 L406.8 191.6 L403.5 187.6 L401.2 182.9 L400.4 178.8 L400.8 174.8 L402.3 170.7 L405.0 166.8 L408.9 162.9 L414.7 158.7 L420.9 155.1 L426.0 153.1 L430.7 152.2 L435.0 152.5 L438.9 153.7 L442.3 156.1 L445.6 160.2 L448.0 164.8 L448.8 168.9 L448.4 173.0 L446.8 177.0 L444.1 181.0 L440.3 184.8 Z M451.3 225.4 L444.4 228.1 L439.0 229.4 L434.1 229.6 L429.8 228.9 L426.2 227.2 L423.2 224.5 L420.6 220.2 L419.0 215.4 L418.9 211.3 L420.1 207.5 L422.3 203.7 L425.7 200.2 L430.2 197.0 L436.8 193.6 L443.6 190.9 L449.1 189.6 L453.9 189.3 L458.2 190.1 L461.9 191.8 L464.9 194.5 L467.5 198.8 L469.0 203.6 L469.1 207.6 L468.0 211.5 L465.7 215.2 L462.4 218.7 L457.8 222.0 Z M468.1 281.4 L456.8 284.1 L450.2 284.6 L444.8 283.8 L440.3 281.8 L436.6 278.5 L433.6 273.6 L430.4 264.3 L428.2 254.7 L428.3 249.0 L429.7 244.2 L432.5 240.2 L436.6 236.7 L442.5 233.6 L453.6 230.0 L464.9 227.2 L471.6 226.8 L477.0 227.6 L481.4 229.6 L485.1 232.9 L488.2 237.8 L491.4 247.1 L493.5 256.7 L493.5 262.4 L492.1 267.1 L489.3 271.2 L485.1 274.7 L479.2 277.8 Z M474.9 334.2 L464.0 335.2 L457.8 334.7 L452.9 333.3 L449.1 330.9 L446.1 327.5 L444.0 322.8 L442.4 314.0 L441.8 305.2 L442.7 300.1 L444.7 296.0 L447.8 292.8 L452.2 290.2 L458.1 288.2 L468.9 286.4 L479.8 285.5 L486.0 285.9 L490.8 287.3 L494.7 289.7 L497.7 293.2 L499.8 297.9 L501.4 306.6 L502.0 315.5 L501.1 320.6 L499.1 324.6 L496.0 327.9 L491.6 330.5 L485.7 332.5 Z M297.1 92.9 L297.6 97.5 L297.0 101.4 L295.3 104.9 L292.6 108.0 L289.0 110.7 L284.5 112.8 L278.6 114.5 L272.5 115.5 L267.5 115.4 L263.1 114.5 L259.4 112.8 L256.4 110.3 L254.1 107.1 L252.7 102.6 L252.1 98.0 L252.8 94.1 L254.5 90.6 L257.2 87.4 L260.8 84.8 L265.3 82.7 L271.2 81.0 L277.3 80.0 L282.3 80.1 L286.7 81.0 L290.4 82.7 L293.4 85.2 L295.6 88.4 Z M248.2 105.7 L250.2 109.7 L251.1 113.3 L251.1 116.8 L250.2 120.1 L248.5 123.3 L245.9 126.2 L242.1 129.0 L237.9 131.2 L234.1 132.2 L230.6 132.4 L227.2 131.7 L224.0 130.2 L221.2 127.8 L218.5 124.2 L216.5 120.2 L215.6 116.7 L215.6 113.2 L216.5 109.8 L218.2 106.7 L220.8 103.8 L224.6 101.0 L228.8 98.8 L232.5 97.7 L236.1 97.5 L239.5 98.2 L242.7 99.8 L245.5 102.1 Z M214.5 127.6 L217.7 131.4 L220.2 135.7 L221.7 140.2 L222.2 144.8 L221.6 149.3 L220.0 153.3 L217.5 156.7 L214.2 159.3 L210.3 161.0 L205.9 161.7 L201.2 161.4 L196.6 160.0 L192.2 157.7 L188.3 154.6 L185.1 150.8 L182.6 146.5 L181.1 141.9 L180.6 137.3 L181.2 132.9 L182.8 128.8 L185.3 125.5 L188.6 122.8 L192.6 121.1 L197.0 120.4 L201.6 120.8 L206.2 122.1 L210.6 124.4 Z M185.3 158.7 L191.1 162.9 L195.0 166.8 L197.7 170.7 L199.2 174.8 L199.6 178.8 L198.8 182.9 L196.5 187.6 L193.2 191.6 L189.8 194.0 L185.9 195.3 L181.5 195.5 L176.8 194.6 L171.8 192.7 L165.5 189.1 L159.7 184.8 L155.9 181.0 L153.2 177.0 L151.6 173.0 L151.2 168.9 L152.0 164.8 L154.4 160.2 L157.7 156.1 L161.1 153.7 L165.0 152.5 L169.3 152.2 L174.0 153.1 L179.1 155.1 Z M163.2 193.6 L169.8 197.0 L174.3 200.2 L177.7 203.7 L179.9 207.5 L181.1 211.3 L181.0 215.4 L179.4 220.2 L176.8 224.5 L173.8 227.2 L170.2 228.9 L165.9 229.6 L161.0 229.4 L155.6 228.1 L148.7 225.4 L142.2 222.0 L137.6 218.7 L134.3 215.2 L132.0 211.5 L130.9 207.6 L131.0 203.6 L132.5 198.8 L135.1 194.5 L138.1 191.8 L141.8 190.1 L146.1 189.3 L150.9 189.6 L156.4 190.9 Z M146.4 230.0 L157.5 233.6 L163.4 236.7 L167.5 240.2 L170.3 244.2 L171.7 249.0 L171.8 254.7 L169.6 264.3 L166.4 273.6 L163.4 278.5 L159.7 281.8 L155.2 283.8 L149.8 284.6 L143.2 284.1 L131.9 281.4 L120.8 277.8 L114.9 274.7 L110.7 271.2 L107.9 267.1 L106.5 262.4 L106.5 256.7 L108.6 247.1 L111.8 237.8 L114.9 232.9 L118.6 229.6 L123.0 227.6 L128.4 226.8 L135.1 227.2 Z M131.1 286.4 L141.9 288.2 L147.8 290.2 L152.2 292.8 L155.3 296.0 L157.3 300.1 L158.2 305.2 L157.6 314.0 L156.0 322.8 L153.9 327.5 L150.9 330.9 L147.1 333.3 L142.2 334.7 L136.0 335.2 L125.1 334.2 L114.3 332.5 L108.4 330.5 L104.0 327.9 L100.9 324.6 L98.9 320.6 L98.0 315.5 L98.6 306.6 L100.2 297.9 L102.3 293.2 L105.3 289.7 L109.2 287.3 L114.0 285.9 L120.2 285.5 Z"/></svg>
+          <ul class="tela-notas">
+            <li>Sem massa de moldagem</li>
+            <li>Imagem digital da arcada</li>
+            <li>Planejamento digital</li>
+          </ul>
+        </div>
+        <figcaption><strong>Escaneamento intraoral.</strong> Um aparelho registra seus dentes em imagem digital, em vez da massa de moldagem. Com essa imagem, planejamos o tratamento e mostramos cada etapa para você.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="faixa faixa--nevoa" id="avaliacao" aria-labelledby="titulo-guia">
+    <div class="miolo">
+      <h2 class="titulo-secao" id="titulo-guia">O que você gostaria de tratar?</h2>
+      <p class="intro-secao">Escolha o assunto e enviaremos sua mensagem já pronta pelo WhatsApp. Assim, respondemos com o horário certo para a sua avaliação.</p>
+      <form class="guia" id="guia" novalidate>
+        <fieldset>
+          <legend>Assunto</legend>
+          <label class="opcao"><input type="radio" name="assunto" value="implante" checked><span>Repor um dente que falta</span></label>
+          <label class="opcao"><input type="radio" name="assunto" value="facetas"><span>Mudar a cor ou o formato dos dentes</span></label>
+          <label class="opcao"><input type="radio" name="assunto" value="harmonizacao"><span>Suavizar linhas de expressão</span></label>
+          <label class="opcao"><input type="radio" name="assunto" value="prevencao"><span>Limpeza e prevenção</span></label>
+          <label class="opcao"><input type="radio" name="assunto" value="dor"><span>Estou com dor</span></label>
+          <label class="opcao"><input type="radio" name="assunto" value="outro"><span>Outro assunto</span></label>
+          <figure class="guia-figura">
+            <svg class="arcada-guia" id="arcada-guia" viewBox="68 50 464 333" aria-hidden="true" data-assunto="implante"><path class="g-linha" d="M90.6 323.0 L91.6 312.7 L92.8 302.4 L94.3 292.2 L96.1 282.1 L98.1 272.0 L100.3 262.1 L102.7 252.3 L105.4 242.6 L108.4 233.0 L111.6 223.6 L115.0 214.3 L118.6 205.2 L122.5 196.2 L126.5 187.5 L130.9 178.9 L135.4 170.5 L140.1 162.4 L145.1 154.5 L150.3 146.8 L155.7 139.3 L161.3 132.2 L167.1 125.2 L173.1 118.6 L179.3 112.2 L185.7 106.2 L192.3 100.4 L199.0 95.0 L206.0 89.9 L213.1 85.2 L220.4 80.8 L227.9 76.8 L235.5 73.1 L243.2 69.9 L251.1 67.0 L259.0 64.6 L267.1 62.6 L275.3 61.0 L283.5 59.9 L291.7 59.2 L300.0 59.0 L308.3 59.2 L316.5 59.9 L324.7 61.0 L332.9 62.6 L341.0 64.6 L348.9 67.0 L356.8 69.9 L364.5 73.1 L372.1 76.8 L379.6 80.8 L386.9 85.2 L394.0 89.9 L401.0 95.0 L407.7 100.4 L414.3 106.2 L420.7 112.2 L426.9 118.6 L432.9 125.2 L438.7 132.2 L444.3 139.3 L449.7 146.8 L454.9 154.5 L459.9 162.4 L464.6 170.5 L469.1 178.9 L473.5 187.5 L477.5 196.2 L481.4 205.2 L485.0 214.3 L488.4 223.6 L491.6 233.0 L494.6 242.6 L497.3 252.3 L499.7 262.1 L501.9 272.0 L503.9 282.1 L505.7 292.2 L507.2 302.4 L508.4 312.7 L509.4 323.0 M171.2 320.5 L172.2 312.4 L173.4 304.3 L174.8 296.4 L176.3 288.5 L178.1 280.8 L180.0 273.2 L182.0 265.7 L184.3 258.3 L186.7 251.1 L189.2 244.1 L191.9 237.2 L194.8 230.5 L197.7 224.0 L200.8 217.7 L204.1 211.6 L207.4 205.8 L210.9 200.1 L214.4 194.7 L218.1 189.5 L221.8 184.6 L225.6 179.9 L229.4 175.5 L233.3 171.4 L237.2 167.5 L241.2 163.9 L245.2 160.5 L249.2 157.4 L253.2 154.5 L257.2 151.9 L261.2 149.6 L265.2 147.5 L269.2 145.7 L273.1 144.1 L277.0 142.7 L280.9 141.6 L284.7 140.6 L288.6 139.9 L292.4 139.4 L296.2 139.1 L300.0 139.0 L303.8 139.1 L307.6 139.4 L311.4 139.9 L315.3 140.6 L319.1 141.6 L323.0 142.7 L326.9 144.1 L330.8 145.7 L334.8 147.5 L338.8 149.6 L342.8 151.9 L346.8 154.5 L350.8 157.4 L354.8 160.5 L358.8 163.9 L362.8 167.5 L366.7 171.4 L370.6 175.5 L374.4 179.9 L378.2 184.6 L381.9 189.5 L385.6 194.7 L389.1 200.1 L392.6 205.8 L395.9 211.6 L399.2 217.7 L402.3 224.0 L405.2 230.5 L408.1 237.2 L410.8 244.1 L413.3 251.1 L415.7 258.3 L418.0 265.7 L420.0 273.2 L421.9 280.8 L423.7 288.5 L425.2 296.4 L426.6 304.3 L427.8 312.4 L428.8 320.5"/><g class="dente" data-dente="21"><path class="d-corpo" d="M347.3 102.6 L345.9 107.1 L343.6 110.3 L340.6 112.8 L336.9 114.5 L332.5 115.4 L327.5 115.5 L321.4 114.5 L315.5 112.8 L311.0 110.7 L307.4 108.0 L304.7 104.9 L303.0 101.4 L302.4 97.5 L302.9 92.9 L304.4 88.4 L306.6 85.2 L309.6 82.7 L313.3 81.0 L317.7 80.1 L322.7 80.0 L328.8 81.0 L334.7 82.7 L339.2 84.8 L342.8 87.4 L345.5 90.6 L347.2 94.1 L347.9 98.0 Z"/><path class="d-anel" d="M338.9 100.8 L338.0 103.5 L336.6 105.5 L334.7 107.1 L332.4 108.1 L329.7 108.7 L326.6 108.7 L322.8 108.1 L319.1 107.1 L316.4 105.8 L314.1 104.1 L312.5 102.2 L311.4 100.0 L311.0 97.6 L311.3 94.7 L312.2 92.0 L313.6 90.0 L315.5 88.4 L317.8 87.3 L320.5 86.8 L323.6 86.8 L327.4 87.4 L331.1 88.4 L333.9 89.7 L336.1 91.4 L337.8 93.3 L338.8 95.5 L339.2 97.9 Z M330.9 99.0 L329.9 101.0 L328.2 102.1 L325.7 102.3 L322.6 101.7 L320.5 100.4 L319.4 98.7 L319.3 96.5 L320.3 94.5 L322.1 93.4 L324.5 93.1 L327.6 93.8 L329.7 95.1 L330.9 96.8 Z"/><path class="d-malha" d="M347.3 102.6 L338.9 100.8 L330.9 99.0 M343.6 110.3 L336.6 105.5 L329.9 101.0 M336.9 114.5 L332.4 108.1 L328.2 102.1 M327.5 115.5 L326.6 108.7 L325.7 102.3 M315.5 112.8 L319.1 107.1 L322.6 101.7 M307.4 108.0 L314.1 104.1 L320.5 100.4 M303.0 101.4 L311.4 100.0 L319.4 98.7 M302.9 92.9 L311.3 94.7 L319.3 96.5 M306.6 85.2 L313.6 90.0 L320.3 94.5 M313.3 81.0 L317.8 87.3 L322.1 93.4 M322.7 80.0 L323.6 86.8 L324.5 93.1 M334.7 82.7 L331.1 88.4 L327.6 93.8 M342.8 87.4 L336.1 91.4 L329.7 95.1 M347.2 94.1 L338.8 95.5 L330.9 96.8 M347.3 102.6 L336.6 105.5 M336.9 114.5 L326.6 108.7 M315.5 112.8 L314.1 104.1 M303.0 101.4 L311.3 94.7 M306.6 85.2 L317.8 87.3 M322.7 80.0 L331.1 88.4 M342.8 87.4 L338.8 95.5"/></g><g class="dente" data-dente="22"><path class="d-corpo" d="M381.5 124.2 L378.8 127.8 L376.0 130.2 L372.8 131.7 L369.4 132.4 L365.9 132.2 L362.1 131.2 L357.9 129.0 L354.1 126.2 L351.5 123.3 L349.8 120.1 L348.9 116.8 L348.9 113.3 L349.8 109.7 L351.8 105.7 L354.5 102.1 L357.3 99.8 L360.5 98.2 L363.9 97.5 L367.5 97.7 L371.2 98.8 L375.4 101.0 L379.2 103.8 L381.8 106.7 L383.5 109.8 L384.4 113.2 L384.4 116.7 L383.5 120.2 Z"/><path class="d-anel" d="M375.8 120.7 L374.2 122.9 L372.4 124.4 L370.5 125.4 L368.4 125.8 L366.2 125.7 L363.8 125.0 L361.2 123.7 L358.9 121.9 L357.3 120.1 L356.2 118.2 L355.6 116.1 L355.6 113.9 L356.2 111.7 L357.5 109.2 L359.1 107.0 L360.9 105.5 L362.8 104.6 L364.9 104.2 L367.2 104.3 L369.5 104.9 L372.1 106.3 L374.4 108.0 L376.0 109.8 L377.1 111.8 L377.7 113.8 L377.7 116.0 L377.1 118.2 Z M370.5 117.4 L369.1 118.9 L367.4 119.5 L365.5 119.2 L363.4 117.9 L362.3 116.3 L362.0 114.5 L362.8 112.6 L364.2 111.0 L365.9 110.4 L367.8 110.8 L369.9 112.1 L371.0 113.6 L371.3 115.4 Z"/><path class="d-malha" d="M381.5 124.2 L375.8 120.7 L370.5 117.4 M376.0 130.2 L372.4 124.4 L369.1 118.9 M369.4 132.4 L368.4 125.8 L367.4 119.5 M362.1 131.2 L363.8 125.0 L365.5 119.2 M354.1 126.2 L358.9 121.9 L363.4 117.9 M349.8 120.1 L356.2 118.2 L362.3 116.3 M348.9 113.3 L355.6 113.9 L362.0 114.5 M351.8 105.7 L357.5 109.2 L362.8 112.6 M357.3 99.8 L360.9 105.5 L364.2 111.0 M363.9 97.5 L364.9 104.2 L365.9 110.4 M371.2 98.8 L369.5 104.9 L367.8 110.8 M379.2 103.8 L374.4 108.0 L369.9 112.1 M383.5 109.8 L377.1 111.8 L371.0 113.6 M384.4 116.7 L377.7 116.0 L371.3 115.4 M381.5 124.2 L372.4 124.4 M369.4 132.4 L363.8 125.0 M354.1 126.2 L356.2 118.2 M348.9 113.3 L357.5 109.2 M357.3 99.8 L364.9 104.2 M371.2 98.8 L374.4 108.0 M383.5 109.8 L377.7 116.0"/></g><g class="dente" data-dente="23"><path class="d-corpo" d="M411.7 154.6 L407.8 157.7 L403.4 160.0 L398.8 161.4 L394.1 161.7 L389.7 161.0 L385.8 159.3 L382.5 156.7 L380.0 153.3 L378.4 149.3 L377.8 144.8 L378.3 140.2 L379.8 135.7 L382.3 131.4 L385.5 127.6 L389.4 124.4 L393.8 122.1 L398.4 120.8 L403.0 120.4 L407.4 121.1 L411.4 122.8 L414.7 125.5 L417.2 128.8 L418.8 132.9 L419.4 137.3 L418.9 141.9 L417.4 146.5 L414.9 150.8 Z"/><path class="d-anel" d="M406.7 149.4 L404.3 151.4 L401.6 152.8 L398.7 153.6 L395.8 153.8 L393.1 153.4 L390.7 152.4 L388.6 150.7 L387.0 148.6 L386.1 146.1 L385.7 143.4 L386.0 140.5 L387.0 137.7 L388.5 135.1 L390.5 132.7 L392.9 130.7 L395.6 129.3 L398.5 128.5 L401.4 128.3 L404.1 128.7 L406.5 129.8 L408.6 131.4 L410.1 133.5 L411.1 136.0 L411.5 138.7 L411.2 141.6 L410.2 144.4 L408.7 147.1 Z M402.0 144.6 L399.8 146.0 L397.4 146.4 L395.3 145.8 L393.8 144.2 L393.2 142.0 L393.7 139.7 L395.2 137.6 L397.4 136.1 L399.8 135.7 L401.9 136.3 L403.4 137.9 L404.0 140.1 L403.5 142.5 Z"/><path class="d-malha" d="M411.7 154.6 L406.7 149.4 L402.0 144.6 M403.4 160.0 L401.6 152.8 L399.8 146.0 M394.1 161.7 L395.8 153.8 L397.4 146.4 M385.8 159.3 L390.7 152.4 L395.3 145.8 M380.0 153.3 L387.0 148.6 L393.8 144.2 M377.8 144.8 L385.7 143.4 L393.2 142.0 M379.8 135.7 L387.0 137.7 L393.7 139.7 M385.5 127.6 L390.5 132.7 L395.2 137.6 M393.8 122.1 L395.6 129.3 L397.4 136.1 M403.0 120.4 L401.4 128.3 L399.8 135.7 M411.4 122.8 L406.5 129.8 L401.9 136.3 M417.2 128.8 L410.1 133.5 L403.4 137.9 M419.4 137.3 L411.5 138.7 L404.0 140.1 M417.4 146.5 L410.2 144.4 L403.5 142.5 M411.7 154.6 L401.6 152.8 M394.1 161.7 L390.7 152.4 M380.0 153.3 L385.7 143.4 M379.8 135.7 L390.5 132.7 M393.8 122.1 L401.4 128.3 M411.4 122.8 L410.1 133.5 M419.4 137.3 L410.2 144.4"/></g><g class="dente" data-dente="24"><path class="d-corpo" d="M434.5 189.1 L428.2 192.7 L423.2 194.6 L418.5 195.5 L414.1 195.3 L410.2 194.0 L406.8 191.6 L403.5 187.6 L401.2 182.9 L400.4 178.8 L400.8 174.8 L402.3 170.7 L405.0 166.8 L408.9 162.9 L414.7 158.7 L420.9 155.1 L426.0 153.1 L430.7 152.2 L435.0 152.5 L438.9 153.7 L442.3 156.1 L445.6 160.2 L448.0 164.8 L448.8 168.9 L448.4 173.0 L446.8 177.0 L444.1 181.0 L440.3 184.8 Z"/><path class="d-anel" d="M430.7 183.3 L426.8 185.5 L423.7 186.7 L420.8 187.3 L418.1 187.1 L415.7 186.3 L413.6 184.9 L411.5 182.3 L410.0 179.5 L409.6 176.9 L409.8 174.4 L410.8 171.9 L412.4 169.5 L414.8 167.1 L418.4 164.4 L422.3 162.2 L425.4 161.0 L428.3 160.5 L431.0 160.6 L433.4 161.4 L435.6 162.9 L437.6 165.4 L439.1 168.2 L439.6 170.8 L439.3 173.3 L438.3 175.8 L436.7 178.3 L434.3 180.7 Z M427.1 177.8 L424.2 179.3 L421.8 179.4 L419.9 178.5 L418.5 176.2 L418.4 174.1 L419.5 172.0 L422.0 169.9 L424.9 168.5 L427.3 168.3 L429.2 169.2 L430.6 171.5 L430.7 173.6 L429.6 175.7 Z"/><path class="d-malha" d="M434.5 189.1 L430.7 183.3 L427.1 177.8 M423.2 194.6 L423.7 186.7 L424.2 179.3 M414.1 195.3 L418.1 187.1 L421.8 179.4 M406.8 191.6 L413.6 184.9 L419.9 178.5 M401.2 182.9 L410.0 179.5 L418.5 176.2 M400.8 174.8 L409.8 174.4 L418.4 174.1 M405.0 166.8 L412.4 169.5 L419.5 172.0 M414.7 158.7 L418.4 164.4 L422.0 169.9 M426.0 153.1 L425.4 161.0 L424.9 168.5 M435.0 152.5 L431.0 160.6 L427.3 168.3 M442.3 156.1 L435.6 162.9 L429.2 169.2 M448.0 164.8 L439.1 168.2 L430.6 171.5 M448.4 173.0 L439.3 173.3 L430.7 173.6 M444.1 181.0 L436.7 178.3 L429.6 175.7 M434.5 189.1 L423.7 186.7 M414.1 195.3 L413.6 184.9 M401.2 182.9 L409.8 174.4 M405.0 166.8 L418.4 164.4 M426.0 153.1 L431.0 160.6 M442.3 156.1 L439.1 168.2 M448.4 173.0 L436.7 178.3"/></g><g class="dente" data-dente="25"><path class="d-corpo" d="M451.3 225.4 L444.4 228.1 L439.0 229.4 L434.1 229.6 L429.8 228.9 L426.2 227.2 L423.2 224.5 L420.6 220.2 L419.0 215.4 L418.9 211.3 L420.1 207.5 L422.3 203.7 L425.7 200.2 L430.2 197.0 L436.8 193.6 L443.6 190.9 L449.1 189.6 L453.9 189.3 L458.2 190.1 L461.9 191.8 L464.9 194.5 L467.5 198.8 L469.0 203.6 L469.1 207.6 L468.0 211.5 L465.7 215.2 L462.4 218.7 L457.8 222.0 Z"/><path class="d-anel" d="M448.5 219.3 L444.3 221.0 L440.9 221.8 L437.9 222.0 L435.2 221.5 L433.0 220.5 L431.1 218.8 L429.5 216.1 L428.5 213.1 L428.5 210.6 L429.2 208.2 L430.6 205.9 L432.7 203.7 L435.5 201.7 L439.5 199.6 L443.8 197.9 L447.2 197.1 L450.2 197.0 L452.8 197.4 L455.1 198.5 L457.0 200.2 L458.6 202.9 L459.5 205.8 L459.6 208.3 L458.9 210.7 L457.5 213.1 L455.4 215.2 L452.6 217.2 Z M445.9 213.6 L442.7 214.7 L440.3 214.5 L438.6 213.4 L437.5 211.0 L437.8 209.0 L439.3 207.1 L442.1 205.4 L445.3 204.3 L447.7 204.4 L449.5 205.6 L450.5 208.0 L450.3 210.0 L448.8 211.9 Z"/><path class="d-malha" d="M451.3 225.4 L448.5 219.3 L445.9 213.6 M439.0 229.4 L440.9 221.8 L442.7 214.7 M429.8 228.9 L435.2 221.5 L440.3 214.5 M423.2 224.5 L431.1 218.8 L438.6 213.4 M419.0 215.4 L428.5 213.1 L437.5 211.0 M420.1 207.5 L429.2 208.2 L437.8 209.0 M425.7 200.2 L432.7 203.7 L439.3 207.1 M436.8 193.6 L439.5 199.6 L442.1 205.4 M449.1 189.6 L447.2 197.1 L445.3 204.3 M458.2 190.1 L452.8 197.4 L447.7 204.4 M464.9 194.5 L457.0 200.2 L449.5 205.6 M469.0 203.6 L459.5 205.8 L450.5 208.0 M468.0 211.5 L458.9 210.7 L450.3 210.0 M462.4 218.7 L455.4 215.2 L448.8 211.9 M451.3 225.4 L440.9 221.8 M429.8 228.9 L431.1 218.8 M419.0 215.4 L429.2 208.2 M425.7 200.2 L439.5 199.6 M449.1 189.6 L452.8 197.4 M464.9 194.5 L459.5 205.8 M468.0 211.5 L455.4 215.2"/></g><g class="dente" data-dente="26"><path class="d-corpo" d="M468.1 281.4 L456.8 284.1 L450.2 284.6 L444.8 283.8 L440.3 281.8 L436.6 278.5 L433.6 273.6 L430.4 264.3 L428.2 254.7 L428.3 249.0 L429.7 244.2 L432.5 240.2 L436.6 236.7 L442.5 233.6 L453.6 230.0 L464.9 227.2 L471.6 226.8 L477.0 227.6 L481.4 229.6 L485.1 232.9 L488.2 237.8 L491.4 247.1 L493.5 256.7 L493.5 262.4 L492.1 267.1 L489.3 271.2 L485.1 274.7 L479.2 277.8 Z"/><path class="d-anel" d="M465.4 271.6 L458.4 273.3 L454.2 273.6 L450.9 273.1 L448.1 271.9 L445.8 269.8 L443.9 266.8 L442.0 261.0 L440.6 255.1 L440.7 251.5 L441.5 248.6 L443.3 246.1 L445.8 243.9 L449.5 242.0 L456.4 239.8 L463.4 238.1 L467.5 237.8 L470.8 238.3 L473.6 239.5 L475.9 241.6 L477.8 244.6 L479.8 250.4 L481.1 256.3 L481.1 259.8 L480.2 262.8 L478.5 265.3 L475.9 267.5 L472.2 269.4 Z M462.8 262.4 L458.1 263.2 L455.5 262.5 L453.8 260.4 L452.4 255.4 L452.8 252.7 L454.6 250.7 L459.0 249.0 L463.7 248.2 L466.2 248.9 L468.0 251.0 L469.4 255.9 L469.0 258.7 L467.2 260.6 Z"/><path class="d-malha" d="M468.1 281.4 L465.4 271.6 L462.8 262.4 M450.2 284.6 L454.2 273.6 L458.1 263.2 M440.3 281.8 L448.1 271.9 L455.5 262.5 M433.6 273.6 L443.9 266.8 L453.8 260.4 M428.2 254.7 L440.6 255.1 L452.4 255.4 M429.7 244.2 L441.5 248.6 L452.8 252.7 M436.6 236.7 L445.8 243.9 L454.6 250.7 M453.6 230.0 L456.4 239.8 L459.0 249.0 M471.6 226.8 L467.5 237.8 L463.7 248.2 M481.4 229.6 L473.6 239.5 L466.2 248.9 M488.2 237.8 L477.8 244.6 L468.0 251.0 M493.5 256.7 L481.1 256.3 L469.4 255.9 M492.1 267.1 L480.2 262.8 L469.0 258.7 M485.1 274.7 L475.9 267.5 L467.2 260.6 M468.1 281.4 L454.2 273.6 M440.3 281.8 L443.9 266.8 M428.2 254.7 L441.5 248.6 M436.6 236.7 L456.4 239.8 M471.6 226.8 L473.6 239.5 M488.2 237.8 L481.1 256.3 M492.1 267.1 L475.9 267.5"/></g><g class="dente" data-dente="27"><path class="d-corpo" d="M474.9 334.2 L464.0 335.2 L457.8 334.7 L452.9 333.3 L449.1 330.9 L446.1 327.5 L444.0 322.8 L442.4 314.0 L441.8 305.2 L442.7 300.1 L444.7 296.0 L447.8 292.8 L452.2 290.2 L458.1 288.2 L468.9 286.4 L479.8 285.5 L486.0 285.9 L490.8 287.3 L494.7 289.7 L497.7 293.2 L499.8 297.9 L501.4 306.6 L502.0 315.5 L501.1 320.6 L499.1 324.6 L496.0 327.9 L491.6 330.5 L485.7 332.5 Z"/><path class="d-anel" d="M473.8 325.1 L467.0 325.7 L463.2 325.5 L460.1 324.6 L457.8 323.1 L455.9 321.0 L454.6 318.0 L453.6 312.6 L453.3 307.2 L453.8 304.0 L455.0 301.5 L457.0 299.4 L459.7 297.8 L463.4 296.6 L470.0 295.5 L476.8 294.9 L480.6 295.2 L483.6 296.1 L486.0 297.6 L487.9 299.7 L489.2 302.6 L490.2 308.0 L490.5 313.5 L490.0 316.7 L488.8 319.2 L486.8 321.2 L484.1 322.8 L480.4 324.0 Z M472.7 316.5 L468.2 316.7 L466.0 315.7 L464.7 313.6 L464.1 309.0 L464.8 306.6 L466.8 305.1 L471.1 304.1 L475.6 304.0 L477.8 305.0 L479.1 307.1 L479.7 311.7 L479.0 314.0 L477.0 315.6 Z"/><path class="d-malha" d="M474.9 334.2 L473.8 325.1 L472.7 316.5 M457.8 334.7 L463.2 325.5 L468.2 316.7 M449.1 330.9 L457.8 323.1 L466.0 315.7 M444.0 322.8 L454.6 318.0 L464.7 313.6 M441.8 305.2 L453.3 307.2 L464.1 309.0 M444.7 296.0 L455.0 301.5 L464.8 306.6 M452.2 290.2 L459.7 297.8 L466.8 305.1 M468.9 286.4 L470.0 295.5 L471.1 304.1 M486.0 285.9 L480.6 295.2 L475.6 304.0 M494.7 289.7 L486.0 297.6 L477.8 305.0 M499.8 297.9 L489.2 302.6 L479.1 307.1 M502.0 315.5 L490.5 313.5 L479.7 311.7 M499.1 324.6 L488.8 319.2 L479.0 314.0 M491.6 330.5 L484.1 322.8 L477.0 315.6 M474.9 334.2 L463.2 325.5 M449.1 330.9 L454.6 318.0 M441.8 305.2 L455.0 301.5 M452.2 290.2 L470.0 295.5 M486.0 285.9 L486.0 297.6 M499.8 297.9 L490.5 313.5 M499.1 324.6 L484.1 322.8"/></g><g class="dente" data-dente="11"><path class="d-corpo" d="M297.1 92.9 L297.6 97.5 L297.0 101.4 L295.3 104.9 L292.6 108.0 L289.0 110.7 L284.5 112.8 L278.6 114.5 L272.5 115.5 L267.5 115.4 L263.1 114.5 L259.4 112.8 L256.4 110.3 L254.1 107.1 L252.7 102.6 L252.1 98.0 L252.8 94.1 L254.5 90.6 L257.2 87.4 L260.8 84.8 L265.3 82.7 L271.2 81.0 L277.3 80.0 L282.3 80.1 L286.7 81.0 L290.4 82.7 L293.4 85.2 L295.6 88.4 Z"/><path class="d-anel" d="M288.7 94.7 L289.0 97.6 L288.6 100.0 L287.5 102.2 L285.9 104.1 L283.6 105.8 L280.9 107.1 L277.2 108.1 L273.4 108.7 L270.3 108.7 L267.6 108.1 L265.3 107.1 L263.4 105.5 L262.0 103.5 L261.1 100.8 L260.8 97.9 L261.2 95.5 L262.2 93.3 L263.9 91.4 L266.1 89.7 L268.9 88.4 L272.6 87.4 L276.4 86.8 L279.5 86.8 L282.2 87.3 L284.5 88.4 L286.4 90.0 L287.8 92.0 Z M280.7 96.5 L280.6 98.7 L279.5 100.4 L277.4 101.7 L274.3 102.3 L271.8 102.1 L270.1 101.0 L269.1 99.0 L269.1 96.8 L270.3 95.1 L272.4 93.8 L275.5 93.1 L277.9 93.4 L279.7 94.5 Z"/><path class="d-malha" d="M297.1 92.9 L288.7 94.7 L280.7 96.5 M297.0 101.4 L288.6 100.0 L280.6 98.7 M292.6 108.0 L285.9 104.1 L279.5 100.4 M284.5 112.8 L280.9 107.1 L277.4 101.7 M272.5 115.5 L273.4 108.7 L274.3 102.3 M263.1 114.5 L267.6 108.1 L271.8 102.1 M256.4 110.3 L263.4 105.5 L270.1 101.0 M252.7 102.6 L261.1 100.8 L269.1 99.0 M252.8 94.1 L261.2 95.5 L269.1 96.8 M257.2 87.4 L263.9 91.4 L270.3 95.1 M265.3 82.7 L268.9 88.4 L272.4 93.8 M277.3 80.0 L276.4 86.8 L275.5 93.1 M286.7 81.0 L282.2 87.3 L277.9 93.4 M293.4 85.2 L286.4 90.0 L279.7 94.5 M297.1 92.9 L288.6 100.0 M292.6 108.0 L280.9 107.1 M272.5 115.5 L267.6 108.1 M256.4 110.3 L261.1 100.8 M252.8 94.1 L263.9 91.4 M265.3 82.7 L276.4 86.8 M286.7 81.0 L286.4 90.0"/></g><g class="dente" data-dente="12"><path class="d-corpo" d="M248.2 105.7 L250.2 109.7 L251.1 113.3 L251.1 116.8 L250.2 120.1 L248.5 123.3 L245.9 126.2 L242.1 129.0 L237.9 131.2 L234.1 132.2 L230.6 132.4 L227.2 131.7 L224.0 130.2 L221.2 127.8 L218.5 124.2 L216.5 120.2 L215.6 116.7 L215.6 113.2 L216.5 109.8 L218.2 106.7 L220.8 103.8 L224.6 101.0 L228.8 98.8 L232.5 97.7 L236.1 97.5 L239.5 98.2 L242.7 99.8 L245.5 102.1 Z"/><path class="d-anel" d="M242.5 109.2 L243.8 111.7 L244.4 113.9 L244.4 116.1 L243.8 118.2 L242.7 120.1 L241.1 121.9 L238.8 123.7 L236.2 125.0 L233.8 125.7 L231.6 125.8 L229.5 125.4 L227.6 124.4 L225.8 122.9 L224.2 120.7 L222.9 118.2 L222.3 116.0 L222.3 113.8 L222.9 111.8 L224.0 109.8 L225.6 108.0 L227.9 106.3 L230.5 104.9 L232.8 104.3 L235.1 104.2 L237.2 104.6 L239.1 105.5 L240.9 107.0 Z M237.2 112.6 L238.0 114.5 L237.7 116.3 L236.6 117.9 L234.5 119.2 L232.6 119.5 L230.9 118.9 L229.5 117.4 L228.7 115.4 L229.0 113.6 L230.1 112.1 L232.2 110.8 L234.1 110.4 L235.8 111.0 Z"/><path class="d-malha" d="M248.2 105.7 L242.5 109.2 L237.2 112.6 M251.1 113.3 L244.4 113.9 L238.0 114.5 M250.2 120.1 L243.8 118.2 L237.7 116.3 M245.9 126.2 L241.1 121.9 L236.6 117.9 M237.9 131.2 L236.2 125.0 L234.5 119.2 M230.6 132.4 L231.6 125.8 L232.6 119.5 M224.0 130.2 L227.6 124.4 L230.9 118.9 M218.5 124.2 L224.2 120.7 L229.5 117.4 M215.6 116.7 L222.3 116.0 L228.7 115.4 M216.5 109.8 L222.9 111.8 L229.0 113.6 M220.8 103.8 L225.6 108.0 L230.1 112.1 M228.8 98.8 L230.5 104.9 L232.2 110.8 M236.1 97.5 L235.1 104.2 L234.1 110.4 M242.7 99.8 L239.1 105.5 L235.8 111.0 M248.2 105.7 L244.4 113.9 M250.2 120.1 L241.1 121.9 M237.9 131.2 L231.6 125.8 M224.0 130.2 L224.2 120.7 M215.6 116.7 L222.9 111.8 M220.8 103.8 L230.5 104.9 M236.1 97.5 L239.1 105.5"/></g><g class="dente" data-dente="13"><path class="d-corpo" d="M214.5 127.6 L217.7 131.4 L220.2 135.7 L221.7 140.2 L222.2 144.8 L221.6 149.3 L220.0 153.3 L217.5 156.7 L214.2 159.3 L210.3 161.0 L205.9 161.7 L201.2 161.4 L196.6 160.0 L192.2 157.7 L188.3 154.6 L185.1 150.8 L182.6 146.5 L181.1 141.9 L180.6 137.3 L181.2 132.9 L182.8 128.8 L185.3 125.5 L188.6 122.8 L192.6 121.1 L197.0 120.4 L201.6 120.8 L206.2 122.1 L210.6 124.4 Z"/><path class="d-anel" d="M209.5 132.7 L211.5 135.1 L213.0 137.7 L214.0 140.5 L214.3 143.4 L213.9 146.1 L213.0 148.6 L211.4 150.7 L209.3 152.4 L206.9 153.4 L204.2 153.8 L201.3 153.6 L198.4 152.8 L195.7 151.4 L193.3 149.4 L191.3 147.1 L189.8 144.4 L188.8 141.6 L188.5 138.7 L188.9 136.0 L189.9 133.5 L191.4 131.4 L193.5 129.8 L195.9 128.7 L198.6 128.3 L201.5 128.5 L204.4 129.3 L207.1 130.7 Z M204.8 137.6 L206.3 139.7 L206.8 142.0 L206.2 144.2 L204.7 145.8 L202.6 146.4 L200.2 146.0 L198.0 144.6 L196.5 142.5 L196.0 140.1 L196.6 137.9 L198.1 136.3 L200.2 135.7 L202.6 136.1 Z"/><path class="d-malha" d="M214.5 127.6 L209.5 132.7 L204.8 137.6 M220.2 135.7 L213.0 137.7 L206.3 139.7 M222.2 144.8 L214.3 143.4 L206.8 142.0 M220.0 153.3 L213.0 148.6 L206.2 144.2 M214.2 159.3 L209.3 152.4 L204.7 145.8 M205.9 161.7 L204.2 153.8 L202.6 146.4 M196.6 160.0 L198.4 152.8 L200.2 146.0 M188.3 154.6 L193.3 149.4 L198.0 144.6 M182.6 146.5 L189.8 144.4 L196.5 142.5 M180.6 137.3 L188.5 138.7 L196.0 140.1 M182.8 128.8 L189.9 133.5 L196.6 137.9 M188.6 122.8 L193.5 129.8 L198.1 136.3 M197.0 120.4 L198.6 128.3 L200.2 135.7 M206.2 122.1 L204.4 129.3 L202.6 136.1 M214.5 127.6 L213.0 137.7 M222.2 144.8 L213.0 148.6 M214.2 159.3 L204.2 153.8 M196.6 160.0 L193.3 149.4 M182.6 146.5 L188.5 138.7 M182.8 128.8 L193.5 129.8 M197.0 120.4 L204.4 129.3"/></g><g class="dente" data-dente="14"><path class="d-corpo" d="M185.3 158.7 L191.1 162.9 L195.0 166.8 L197.7 170.7 L199.2 174.8 L199.6 178.8 L198.8 182.9 L196.5 187.6 L193.2 191.6 L189.8 194.0 L185.9 195.3 L181.5 195.5 L176.8 194.6 L171.8 192.7 L165.5 189.1 L159.7 184.8 L155.9 181.0 L153.2 177.0 L151.6 173.0 L151.2 168.9 L152.0 164.8 L154.4 160.2 L157.7 156.1 L161.1 153.7 L165.0 152.5 L169.3 152.2 L174.0 153.1 L179.1 155.1 Z"/><path class="d-anel" d="M181.6 164.4 L185.2 167.1 L187.6 169.5 L189.2 171.9 L190.2 174.4 L190.4 176.9 L190.0 179.5 L188.5 182.3 L186.4 184.9 L184.3 186.3 L181.9 187.1 L179.2 187.3 L176.3 186.7 L173.2 185.5 L169.3 183.3 L165.7 180.7 L163.3 178.3 L161.7 175.8 L160.7 173.3 L160.4 170.8 L160.9 168.2 L162.4 165.4 L164.4 162.9 L166.6 161.4 L169.0 160.6 L171.7 160.5 L174.6 161.0 L177.7 162.2 Z M178.0 169.9 L180.5 172.0 L181.6 174.1 L181.5 176.2 L180.1 178.5 L178.2 179.4 L175.8 179.3 L172.9 177.8 L170.4 175.7 L169.3 173.6 L169.4 171.5 L170.8 169.2 L172.7 168.3 L175.1 168.5 Z"/><path class="d-malha" d="M185.3 158.7 L181.6 164.4 L178.0 169.9 M195.0 166.8 L187.6 169.5 L180.5 172.0 M199.2 174.8 L190.2 174.4 L181.6 174.1 M198.8 182.9 L190.0 179.5 L181.5 176.2 M193.2 191.6 L186.4 184.9 L180.1 178.5 M185.9 195.3 L181.9 187.1 L178.2 179.4 M176.8 194.6 L176.3 186.7 L175.8 179.3 M165.5 189.1 L169.3 183.3 L172.9 177.8 M155.9 181.0 L163.3 178.3 L170.4 175.7 M151.6 173.0 L160.7 173.3 L169.3 173.6 M152.0 164.8 L160.9 168.2 L169.4 171.5 M157.7 156.1 L164.4 162.9 L170.8 169.2 M165.0 152.5 L169.0 160.6 L172.7 168.3 M174.0 153.1 L174.6 161.0 L175.1 168.5 M185.3 158.7 L187.6 169.5 M199.2 174.8 L190.0 179.5 M193.2 191.6 L181.9 187.1 M176.8 194.6 L169.3 183.3 M155.9 181.0 L160.7 173.3 M152.0 164.8 L164.4 162.9 M165.0 152.5 L174.6 161.0"/></g><g class="dente" data-dente="15"><path class="d-corpo" d="M163.2 193.6 L169.8 197.0 L174.3 200.2 L177.7 203.7 L179.9 207.5 L181.1 211.3 L181.0 215.4 L179.4 220.2 L176.8 224.5 L173.8 227.2 L170.2 228.9 L165.9 229.6 L161.0 229.4 L155.6 228.1 L148.7 225.4 L142.2 222.0 L137.6 218.7 L134.3 215.2 L132.0 211.5 L130.9 207.6 L131.0 203.6 L132.5 198.8 L135.1 194.5 L138.1 191.8 L141.8 190.1 L146.1 189.3 L150.9 189.6 L156.4 190.9 Z"/><path class="d-anel" d="M160.5 199.6 L164.5 201.7 L167.3 203.7 L169.4 205.9 L170.8 208.2 L171.5 210.6 L171.5 213.1 L170.5 216.1 L168.9 218.8 L167.0 220.5 L164.8 221.5 L162.1 222.0 L159.1 221.8 L155.7 221.0 L151.5 219.3 L147.4 217.2 L144.6 215.2 L142.5 213.1 L141.1 210.7 L140.4 208.3 L140.5 205.8 L141.4 202.9 L143.0 200.2 L144.9 198.5 L147.2 197.4 L149.8 197.0 L152.8 197.1 L156.2 197.9 Z M157.9 205.4 L160.7 207.1 L162.2 209.0 L162.5 211.0 L161.4 213.4 L159.7 214.5 L157.3 214.7 L154.1 213.6 L151.2 211.9 L149.7 210.0 L149.5 208.0 L150.5 205.6 L152.3 204.4 L154.7 204.3 Z"/><path class="d-malha" d="M163.2 193.6 L160.5 199.6 L157.9 205.4 M174.3 200.2 L167.3 203.7 L160.7 207.1 M179.9 207.5 L170.8 208.2 L162.2 209.0 M181.0 215.4 L171.5 213.1 L162.5 211.0 M176.8 224.5 L168.9 218.8 L161.4 213.4 M170.2 228.9 L164.8 221.5 L159.7 214.5 M161.0 229.4 L159.1 221.8 L157.3 214.7 M148.7 225.4 L151.5 219.3 L154.1 213.6 M137.6 218.7 L144.6 215.2 L151.2 211.9 M132.0 211.5 L141.1 210.7 L149.7 210.0 M131.0 203.6 L140.5 205.8 L149.5 208.0 M135.1 194.5 L143.0 200.2 L150.5 205.6 M141.8 190.1 L147.2 197.4 L152.3 204.4 M150.9 189.6 L152.8 197.1 L154.7 204.3 M163.2 193.6 L167.3 203.7 M179.9 207.5 L171.5 213.1 M176.8 224.5 L164.8 221.5 M161.0 229.4 L151.5 219.3 M137.6 218.7 L141.1 210.7 M131.0 203.6 L143.0 200.2 M141.8 190.1 L152.8 197.1"/></g><g class="dente" data-dente="16"><path class="d-corpo" d="M146.4 230.0 L157.5 233.6 L163.4 236.7 L167.5 240.2 L170.3 244.2 L171.7 249.0 L171.8 254.7 L169.6 264.3 L166.4 273.6 L163.4 278.5 L159.7 281.8 L155.2 283.8 L149.8 284.6 L143.2 284.1 L131.9 281.4 L120.8 277.8 L114.9 274.7 L110.7 271.2 L107.9 267.1 L106.5 262.4 L106.5 256.7 L108.6 247.1 L111.8 237.8 L114.9 232.9 L118.6 229.6 L123.0 227.6 L128.4 226.8 L135.1 227.2 Z"/><path class="d-anel" d="M143.6 239.8 L150.5 242.0 L154.2 243.9 L156.7 246.1 L158.5 248.6 L159.3 251.5 L159.4 255.1 L158.0 261.0 L156.1 266.8 L154.2 269.8 L151.9 271.9 L149.1 273.1 L145.8 273.6 L141.6 273.3 L134.6 271.6 L127.8 269.4 L124.1 267.5 L121.5 265.3 L119.8 262.8 L118.9 259.8 L118.9 256.3 L120.2 250.4 L122.2 244.6 L124.1 241.6 L126.4 239.5 L129.2 238.3 L132.5 237.8 L136.6 238.1 Z M141.0 249.0 L145.4 250.7 L147.2 252.7 L147.6 255.4 L146.2 260.4 L144.5 262.5 L141.9 263.2 L137.2 262.4 L132.8 260.6 L131.0 258.7 L130.6 255.9 L132.0 251.0 L133.8 248.9 L136.3 248.2 Z"/><path class="d-malha" d="M146.4 230.0 L143.6 239.8 L141.0 249.0 M163.4 236.7 L154.2 243.9 L145.4 250.7 M170.3 244.2 L158.5 248.6 L147.2 252.7 M171.8 254.7 L159.4 255.1 L147.6 255.4 M166.4 273.6 L156.1 266.8 L146.2 260.4 M159.7 281.8 L151.9 271.9 L144.5 262.5 M149.8 284.6 L145.8 273.6 L141.9 263.2 M131.9 281.4 L134.6 271.6 L137.2 262.4 M114.9 274.7 L124.1 267.5 L132.8 260.6 M107.9 267.1 L119.8 262.8 L131.0 258.7 M106.5 256.7 L118.9 256.3 L130.6 255.9 M111.8 237.8 L122.2 244.6 L132.0 251.0 M118.6 229.6 L126.4 239.5 L133.8 248.9 M128.4 226.8 L132.5 237.8 L136.3 248.2 M146.4 230.0 L154.2 243.9 M170.3 244.2 L159.4 255.1 M166.4 273.6 L151.9 271.9 M149.8 284.6 L134.6 271.6 M114.9 274.7 L119.8 262.8 M106.5 256.7 L122.2 244.6 M118.6 229.6 L132.5 237.8"/></g><g class="dente" data-dente="17"><path class="d-corpo" d="M131.1 286.4 L141.9 288.2 L147.8 290.2 L152.2 292.8 L155.3 296.0 L157.3 300.1 L158.2 305.2 L157.6 314.0 L156.0 322.8 L153.9 327.5 L150.9 330.9 L147.1 333.3 L142.2 334.7 L136.0 335.2 L125.1 334.2 L114.3 332.5 L108.4 330.5 L104.0 327.9 L100.9 324.6 L98.9 320.6 L98.0 315.5 L98.6 306.6 L100.2 297.9 L102.3 293.2 L105.3 289.7 L109.2 287.3 L114.0 285.9 L120.2 285.5 Z"/><path class="d-anel" d="M130.0 295.5 L136.6 296.6 L140.3 297.8 L143.0 299.4 L145.0 301.5 L146.2 304.0 L146.7 307.2 L146.4 312.6 L145.4 318.0 L144.1 321.0 L142.2 323.1 L139.9 324.6 L136.8 325.5 L133.0 325.7 L126.2 325.1 L119.6 324.0 L115.9 322.8 L113.2 321.2 L111.2 319.2 L110.0 316.7 L109.5 313.5 L109.8 308.0 L110.8 302.6 L112.1 299.7 L114.0 297.6 L116.4 296.1 L119.4 295.2 L123.2 294.9 Z M128.9 304.1 L133.2 305.1 L135.2 306.6 L135.9 309.0 L135.3 313.6 L134.0 315.7 L131.8 316.7 L127.3 316.5 L123.0 315.6 L121.0 314.0 L120.3 311.7 L120.9 307.1 L122.2 305.0 L124.4 304.0 Z"/><path class="d-malha" d="M131.1 286.4 L130.0 295.5 L128.9 304.1 M147.8 290.2 L140.3 297.8 L133.2 305.1 M155.3 296.0 L145.0 301.5 L135.2 306.6 M158.2 305.2 L146.7 307.2 L135.9 309.0 M156.0 322.8 L145.4 318.0 L135.3 313.6 M150.9 330.9 L142.2 323.1 L134.0 315.7 M142.2 334.7 L136.8 325.5 L131.8 316.7 M125.1 334.2 L126.2 325.1 L127.3 316.5 M108.4 330.5 L115.9 322.8 L123.0 315.6 M100.9 324.6 L111.2 319.2 L121.0 314.0 M98.0 315.5 L109.5 313.5 L120.3 311.7 M100.2 297.9 L110.8 302.6 L120.9 307.1 M105.3 289.7 L114.0 297.6 L122.2 305.0 M114.0 285.9 L119.4 295.2 L124.4 304.0 M131.1 286.4 L140.3 297.8 M155.3 296.0 L146.7 307.2 M156.0 322.8 L142.2 323.1 M142.2 334.7 L126.2 325.1 M108.4 330.5 L111.2 319.2 M98.0 315.5 L110.8 302.6 M105.3 289.7 L119.4 295.2"/></g><g class="implante"><circle cx="460.9" cy="255.7" r="20.0"/><circle cx="460.9" cy="255.7" r="15.6"/><path d="M471.9 255.7 L466.4 265.2 L455.4 265.2 L449.9 255.7 L455.4 246.2 L466.4 246.2 Z"/></g><path class="dor" d="M105.1 236.1 L91.9 228.5 M125.7 218.8 L120.5 204.5 M152.6 218.8 L157.8 204.5 M102.2 269.1 L87.9 274.3 M102.2 242.3 L87.9 237.1"/><g class="rosto"><path class="r-base" d="M300 70 C215 70 190 150 192 215 C194 290 235 345 300 352 C365 345 406 290 408 215 C410 150 385 70 300 70 Z M236 178 Q258 166 280 176 M320 176 Q342 166 364 178 M240 200 Q258 192 276 200 M324 200 Q342 192 360 200 M300 205 L292 260 Q300 266 308 260 M266 296 Q300 312 334 296"/><path class="r-linhas" d="M262 128 Q300 120 338 128 M268 144 Q300 137 332 144 M292 160 L296 172 M308 160 L304 172 M228 206 L218 200 M228 214 L216 214 M372 206 L382 200 M372 214 L384 214"/></g></svg>
+            <figcaption id="guia-legenda"></figcaption>
+          </figure>
+        </fieldset>
+        <div class="guia-painel" aria-live="polite">
+          <h3 id="guia-titulo">Implante dentário</h3>
+          <p class="explica" id="guia-explica"></p>
+          <div class="campo">
+            <label for="guia-nome">Seu nome (opcional)</label>
+            <input id="guia-nome" name="nome" autocomplete="name">
+          </div>
+          <div class="campo">
+            <label for="guia-obs">Deseja acrescentar algo? (opcional)</label>
+            <textarea id="guia-obs" name="obs" placeholder="Por exemplo: melhor período do dia para atendimento"></textarea>
+          </div>
+          <div class="previa">
+            <p class="previa-rotulo">Mensagem que será enviada</p>
+            <p class="balao" id="guia-previa"></p>
+          </div>
+          <div class="guia-acoes">
+            <a class="botao botao--cheio" id="guia-enviar" href="https://wa.me/" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+            <a class="botao botao--linha" id="guia-ligar" href="tel:+551600000000" hidden>Ligar (16) 0000-0000</a>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="faixa" id="tratamentos" aria-labelledby="titulo-trat">
+    <div class="miolo">
+      <h2 class="titulo-secao" id="titulo-trat">Tratamentos</h2>
+      <p class="intro-secao">Cada tratamento começa por uma avaliação. A indicação depende do exame de cada paciente.</p>
+      <ul class="lista-trat">
+        <li>
+          <svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><path class="claro" d="M22 8C17 8 15 12 16 18c1 5 3 8 6 8h20c3 0 5-3 6-8 1-6-1-10-6-10-4 0-6 2-10 2s-6-2-10-2Z"/><path d="M28 26h8v5h-8z"/><path d="M25 31h14l-3 25q-4 4-8 0Z"/><path d="M25.6 36 38.4 34M26.1 41.5l11.8-2M26.7 47l10.6-2M27.3 52.5l9-1.6"/></svg>
+          <h3>Implantes</h3>
+          <p>Substituem a raiz do dente perdido e recebem uma coroa por cima. Também planejamos próteses fixas sobre implantes para quem perdeu vários dentes.</p>
+          <a class="perguntar" data-assunto="implante" href="https://wa.me/" target="_blank" rel="noopener">Perguntar sobre implantes</a>
+        </li>
+        <li>
+          <svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M22 8h20q4.5 0 4 5l-2 27q-1 12-12 16Q21 52 20 40l-2-27q-.5-5 4-5Z"/><path class="claro" d="M23.5 11.5h17q2.6 0 2.4 3.2L41.2 39q-1 9.6-9.2 13-8.2-3.4-9.2-13L21.1 14.7q-.2-3.2 2.4-3.2Z"/></svg>
+          <h3>Facetas</h3>
+          <p>Lâminas finas aplicadas na frente dos dentes para corrigir cor, formato e pequenos desalinhamentos.</p>
+          <a class="perguntar" data-assunto="facetas" href="https://wa.me/" target="_blank" rel="noopener">Perguntar sobre facetas</a>
+        </li>
+        <li>
+          <svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M40 6C28 6 21 14 21 25c0 4-2 7-5 10l5 2c0 4 1 7 4 8-2 2-1 5 2 5v4c0 3 3 4 8 4h3"/><path d="M27 15h12M27 20.5h12M31 30.5h6"/></svg>
+          <h3>Harmonização orofacial</h3>
+          <p>Aplicação de toxina botulínica e outros procedimentos da face, planejados de acordo com os traços de cada pessoa.</p>
+          <a class="perguntar" data-assunto="harmonizacao" href="https://wa.me/" target="_blank" rel="noopener">Perguntar sobre harmonização</a>
+        </li>
+        <li>
+          <svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 12c-4 0-6 4-5 10 1 6 3 10 4 14h30c1-4 3-8 4-14 1-6-1-10-5-10-5 0-8 3-14 3s-9-3-14-3Z"/><path class="claro" d="M8 41c6-6 12-6 18-2s12 4 18 0 10-6 14 2v10H8Z"/><circle cx="22" cy="33" r="1.6"/><circle cx="28" cy="34.5" r="1.3"/><circle cx="41" cy="33.5" r="1.6"/><path d="M57 4 44 21q-3 4 0 6"/></svg>
+          <h3>Limpeza e prevenção</h3>
+          <p>Remoção de placa e tártaro e orientação de cuidados em casa. O tártaro não dói, por isso a consulta periódica é importante.</p>
+          <a class="perguntar" data-assunto="prevencao" href="https://wa.me/" target="_blank" rel="noopener">Agendar limpeza</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="faixa faixa--azul" id="espaco" aria-labelledby="titulo-espaco">
+    <div class="miolo espaco">
+      <div class="espaco-texto">
+        <h2 class="titulo-secao" id="titulo-espaco">Nosso espaço</h2>
+        <p>Equipamentos digitais, materiais selecionados e consultórios preparados para cada tratamento.</p>
+      </div>
+      <div class="espaco-fotos">
+        <button type="button" class="foto-zoom f-recepcao" data-legenda="Implantes" aria-label="Ampliar foto: implantes"><img src="img/implante.webp" width="1400" height="1050" loading="lazy" alt="Modelo de implante dentário"><span class="lupa"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5M10.5 7.5v6M7.5 10.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></button>
+        <button type="button" class="foto-zoom" data-legenda="Instrumentos" aria-label="Ampliar foto: instrumentos"><img src="img/espelho-alto.webp" width="800" height="1067" loading="lazy" alt="Espelho odontológico e sonda"><span class="lupa"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5M10.5 7.5v6M7.5 10.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></button>
+        <button type="button" class="foto-zoom" data-legenda="Corredor dos consultórios" aria-label="Ampliar foto: corredor dos consultórios"><img src="img/corredor.webp" width="800" height="1067" loading="lazy" alt="Corredor de acesso aos consultórios"><span class="lupa"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5M10.5 7.5v6M7.5 10.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa" id="primeira-consulta" aria-labelledby="titulo-consulta">
+    <div class="miolo">
+      <h2 class="titulo-secao" id="titulo-consulta">Como é a primeira consulta</h2>
+      <ol class="etapas">
+        <li><h3>Conversa e exame</h3><p>Ouvimos o que você deseja tratar e examinamos dentes, gengiva e mordida.</p></li>
+        <li><h3>Escaneamento digital</h3><p>Quando indicado, registramos a arcada com o scanner intraoral, sem massa de moldagem.</p></li>
+        <li><h3>Plano de tratamento</h3><p>Apresentamos as opções indicadas para o seu caso e as etapas de cada uma.</p></li>
+        <li><h3>Acompanhamento</h3><p>Agendamos as sessões e as revisões necessárias até a conclusão.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  
+
+  <section class="faixa chegar" id="como-chegar" aria-labelledby="titulo-chegar">
+    <div class="miolo">
+      <div class="chegar-grade">
+        <div>
+          <h2 class="titulo-secao" id="titulo-chegar">Como chegar</h2>
+          <dl class="dados">
+            <div><dt>Endereço</dt><dd>Centro</dd></div>
+            <div><dt>Horário</dt><dd>Segunda a sexta, das 8h30 às 18h30</dd></div>
+            <div><dt>Telefone</dt><dd><a href="tel:+551600000000">(16) 0000-0000</a></dd></div>
+            <div><dt>WhatsApp</dt><dd><a href="https://wa.me/" target="_blank" rel="noopener">(16) 0000-0000</a></dd></div>
+          </dl>
+          
+          <div class="chegar-acoes">
+            <a class="botao botao--cheio" href="https://wa.me/" target="_blank" rel="noopener">Conversar no WhatsApp</a>
+          </div>
+        </div>
+        <div class="mapa" id="mapa">
+          <button class="mapa-capa" type="button" id="mapa-botao">
+            <span class="mapa-ruas" aria-hidden="true"></span>
+            <span class="mapa-pino" aria-hidden="true"></span>
+            <span class="mapa-rotulo">Toque para ver o mapa<span class="so-leitor"></span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-miolo">
+    <span class="mono" aria-hidden="true">A</span>
+    <div>
+      <p>Aroeira Odontologia</p>
+      
+      
+      <p><a href="#" rel="noopener">Instagram</a></p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="galeria" id="galeria" aria-label="Fotos do nosso espaço">
+  <div class="galeria-palco">
+    <figure>
+      <img id="galeria-img" src="img/implante.webp" alt="">
+      <figcaption><strong id="galeria-legenda"></strong><span id="galeria-conta"></span></figcaption>
+    </figure>
+  </div>
+  <button type="button" class="galeria-botao galeria-fechar" id="galeria-fechar" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  <button type="button" class="galeria-botao galeria-ant" id="galeria-ant" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5.5-6.5 6.5 6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button type="button" class="galeria-botao galeria-prox" id="galeria-prox" aria-label="Próxima foto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5.5 6.5 6.5-6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</dialog>
+
+<a class="zap-flutuante" id="zap-flutuante" href="https://wa.me/" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp" title="Conversar no WhatsApp" tabindex="-1">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+</a>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const ZAP = "";
+const zap = (texto) => "https://wa.me/" + ZAP + "?text=" + encodeURIComponent(texto);
+
+
+const ASSUNTOS = {
+  implante: { dentes: [], falta: ["26"], legenda: "Espaço de um dente perdido. O implante, visto de cima, ocupa o lugar da raiz.", titulo: "Implante dentário", explica: "O implante substitui a raiz do dente perdido e recebe uma coroa por cima. Na avaliação, examinamos a região e indicamos se o implante é o caminho para o seu caso.", pedido: "agendar uma avaliação para implante dentário" },
+  facetas: { dentes: ["13", "12", "11", "21", "22", "23"], legenda: "As facetas costumam ser aplicadas nos dentes da frente, de canino a canino.", titulo: "Facetas", explica: "As facetas corrigem cor, formato e pequenos desalinhamentos. Na avaliação, verificamos se elas são indicadas ou se outro tratamento atende melhor.", pedido: "agendar uma avaliação para facetas" },
+  harmonizacao: { dentes: [], legenda: "Linhas de expressão da testa e ao redor dos olhos.", titulo: "Harmonização orofacial", explica: "Aplicação de toxina botulínica e outros procedimentos da face. Na avaliação, conversamos sobre o que você deseja e planejamos de acordo com os seus traços.", pedido: "agendar uma avaliação de harmonização orofacial" },
+  prevencao: { dentes: [], legenda: "A limpeza remove a placa e o tártaro que se acumulam junto à gengiva.", titulo: "Limpeza e prevenção", explica: "Remoção de placa e tártaro e orientação de cuidados em casa. Recomendamos a consulta periódica mesmo sem dor.", pedido: "agendar uma limpeza" },
+  dor: { dentes: ["16"], legenda: "Na avaliação, identificamos qual dente causa a dor e por quê.", titulo: "Atendimento com dor", explica: "Em caso de dor, ligue para a clínica para verificarmos o primeiro horário disponível. Se preferir, envie a mensagem abaixo.", pedido: "um horário de atendimento, pois estou com dor", ligar: true },
+  outro: { dentes: [], legenda: "Conte o que você precisa e indicamos a avaliação adequada.", titulo: "Outro assunto", explica: "Conte o que você precisa no campo abaixo e retornaremos pelo WhatsApp.", pedido: "agendar uma avaliação" }
+};
+
+const guia = $("#guia");
+function montarMensagem() {
+  const a = ASSUNTOS[guia.assunto.value];
+  const nome = guia.nome.value.trim(), obs = guia.obs.value.trim();
+  let m = "Olá! " + (nome ? "Meu nome é " + nome + ". " : "") + "Gostaria de " + a.pedido + ".";
+  if (obs) m += "\n" + obs;
+  m += "\nPoderiam me informar os horários disponíveis?";
+  return { a, m };
+}
+function atualizarGuia() {
+  const { a, m } = montarMensagem();
+  $("#guia-titulo").textContent = a.titulo;
+  $("#guia-explica").textContent = a.explica;
+  $("#guia-previa").textContent = m;
+  $("#guia-enviar").href = zap(m);
+  $("#guia-ligar").hidden = !a.ligar;
+  const arcada = $("#arcada-guia");
+  arcada.dataset.assunto = guia.assunto.value;
+  arcada.querySelectorAll(".dente").forEach((g) => {
+    g.classList.toggle("sel", a.dentes.includes(g.dataset.dente));
+    g.classList.toggle("falta", (a.falta || []).includes(g.dataset.dente));
+  });
+  $("#guia-legenda").textContent = a.legenda;
+}
+guia.addEventListener("input", atualizarGuia);
+guia.addEventListener("change", atualizarGuia);
+guia.addEventListener("submit", (e) => e.preventDefault());
+atualizarGuia();
+
+
+document.querySelectorAll("[data-escolher]").forEach((a) => {
+  a.addEventListener("click", () => {
+    const r = guia.querySelector('input[value="' + a.dataset.escolher + '"]');
+    r.checked = true;
+    atualizarGuia();
+  });
+});
+
+
+document.querySelectorAll(".perguntar").forEach((l) => {
+  l.href = zap("Olá! Gostaria de " + ASSUNTOS[l.dataset.assunto].pedido + ". Poderiam me informar os horários disponíveis?");
+});
+const geral = zap("Olá! Gostaria de agendar uma avaliação. Poderiam me informar os horários disponíveis?");
+["#zap-abertura", "#zap-flutuante"].forEach((s) => { $(s).href = geral; });
+
+
+const HORARIO = { 1: [8.5, 18.5], 2: [8.5, 18.5], 3: [8.5, 18.5], 4: [8.5, 18.5], 5: [8.5, 18.5] };
+const DIAS = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
+const fmt = (h) => Math.floor(h) + "h" + (h % 1 ? String(Math.round(h % 1 * 60)).padStart(2, "0") : "");
+function agoraBrasilia() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/Sao_Paulo", weekday: "short", hour: "numeric", minute: "numeric", hourCycle: "h23" }).formatToParts(new Date()).map((x) => [x.type, x.value]));
+  const dia = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(p.weekday);
+  return { dia, hora: Number(p.hour) + Number(p.minute) / 60 };
+}
+function proximaAbertura(dia, hora) {
+  for (let i = 0; i < 8; i++) {
+    const d = (dia + i) % 7, h = HORARIO[d];
+    if (h && (i > 0 || hora < h[0])) return (i === 0 ? "hoje" : i === 1 ? "amanhã" : "na " + DIAS[d]) + " às " + fmt(h[0]);
+  }
+  return "";
+}
+function atualizarAgora() {
+  const el = $("#agora"), { dia, hora } = agoraBrasilia(), h = HORARIO[dia];
+  const aberto = h && hora >= h[0] && hora < h[1];
+  el.classList.toggle("aberto", !!aberto);
+  el.textContent = aberto ? "Aberto agora, até " + fmt(h[1]) : "Fechado agora. Abrimos " + proximaAbertura(dia, hora);
+}
+atualizarAgora();
+setInterval(atualizarAgora, 60000);
+
+
+const fotos = [...document.querySelectorAll(".foto-zoom")];
+const galeria = $("#galeria"), gImg = $("#galeria-img");
+let atual = 0, origem = null, toqueX = null;
+function mostrarFoto(i) {
+  atual = (i + fotos.length) % fotos.length;
+  const b = fotos[atual], im = b.querySelector("img");
+  galeria.classList.remove("pronta");
+  gImg.onload = () => requestAnimationFrame(() => galeria.classList.add("pronta"));
+  gImg.src = im.currentSrc || im.src;
+  gImg.alt = im.alt;
+  if (gImg.complete) requestAnimationFrame(() => galeria.classList.add("pronta"));
+  $("#galeria-legenda").textContent = b.dataset.legenda;
+  $("#galeria-conta").textContent = (atual + 1) + " de " + fotos.length;
+}
+function abrirGaleria(i, botao) {
+  origem = botao;
+  galeria.showModal();
+  document.documentElement.style.overflow = "hidden";
+  mostrarFoto(i);
+}
+function fecharGaleria() {
+  if (galeria.open) galeria.close();
+  galeria.classList.remove("pronta");
+  document.documentElement.style.overflow = "";
+  if (origem) origem.focus();
+}
+fotos.forEach((b, i) => b.addEventListener("click", () => abrirGaleria(i, b)));
+$("#galeria-fechar").addEventListener("click", fecharGaleria);
+$("#galeria-ant").addEventListener("click", () => mostrarFoto(atual - 1));
+$("#galeria-prox").addEventListener("click", () => mostrarFoto(atual + 1));
+galeria.addEventListener("cancel", (e) => { e.preventDefault(); fecharGaleria(); });
+galeria.addEventListener("click", (e) => { if (e.target === galeria || e.target.classList.contains("galeria-palco")) fecharGaleria(); });
+galeria.addEventListener("keydown", (e) => {
+  if (e.key === "ArrowLeft") { e.preventDefault(); mostrarFoto(atual - 1); }
+  if (e.key === "ArrowRight") { e.preventDefault(); mostrarFoto(atual + 1); }
+});
+galeria.addEventListener("pointerdown", (e) => { toqueX = e.clientX; });
+galeria.addEventListener("pointerup", (e) => {
+  if (toqueX === null) return;
+  const dx = e.clientX - toqueX;
+  toqueX = null;
+  if (Math.abs(dx) > 50) mostrarFoto(atual + (dx < 0 ? 1 : -1));
+});
+
+
+$("#mapa-botao").addEventListener("click", () => {
+  const f = document.createElement("iframe");
+  f.title = "Mapa do Centro";
+  f.loading = "lazy";
+  f.referrerPolicy = "no-referrer-when-downgrade";
+  f.src = "https://www.google.com/maps?q=Centro%2C%20Cravinhos%20SP&amp;z=15&amp;output=embed";
+  $("#mapa").replaceChildren(f);
+  f.focus();
+});
+
+
+const flutuante = $("#zap-flutuante");
+function posicaoFlutuante() {
+  const fimAbertura = $(".abertura").getBoundingClientRect().bottom;
+  const rodape = $(".rodape").getBoundingClientRect().top;
+  const mostrar = fimAbertura < 0 && rodape > innerHeight - 40;
+  flutuante.classList.toggle("visivel", mostrar);
+  flutuante.tabIndex = mostrar ? 0 : -1;
+}
+addEventListener("scroll", posicaoFlutuante, { passive: true });
+addEventListener("resize", posicaoFlutuante);
+posicaoFlutuante();
+
+
+const topo = $(".topo"), menuBotao = $("#menu-botao");
+function menu(abrir) {
+  topo.classList.toggle("menu-aberto", abrir);
+  menuBotao.setAttribute("aria-expanded", String(abrir));
+  menuBotao.setAttribute("aria-label", abrir ? "Fechar menu" : "Abrir menu");
+}
+menuBotao.addEventListener("click", () => menu(!topo.classList.contains("menu-aberto")));
+$("#menu").addEventListener("click", (e) => { if (e.target.closest("a")) menu(false); });
+document.addEventListener("click", (e) => { if (!topo.contains(e.target)) menu(false); });
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && topo.classList.contains("menu-aberto")) { menu(false); menuBotao.focus(); }
+});
+
+function ajustarMenu() {
+  const eraCompacto = topo.classList.contains("compacto");
+  topo.classList.remove("compacto");
+  const miolo = $(".topo-miolo");
+  const naoCabe = innerWidth <= 960 || miolo.scrollWidth > miolo.clientWidth + 1;
+  topo.classList.toggle("compacto", naoCabe);
+  if (eraCompacto && !naoCabe) menu(false);
+}
+ajustarMenu();
+addEventListener("resize", ajustarMenu);
+document.fonts.ready.then(ajustarMenu);
+</script>
+<style>.oub-selo{position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 12px;border-radius:999px;background:#0A0A0C;color:#fff;font:500 14px/1.1 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;text-decoration:none;box-shadow:0 6px 20px #0000002e;transition:transform .16s cubic-bezier(.23,1,.32,1),background-color .2s ease}.oub-selo:hover{background:#C8102E}.oub-selo:active{transform:scale(.97)}.oub-selo svg{width:16px;height:16px;flex:none}.oub-selo b{font-weight:600}@media (max-width:600px){.oub-selo{font-size:13px;left:10px;bottom:10px}}@media print{.oub-selo{display:none}}@media (max-width: 900px){.oub-selo{bottom:calc(82px + env(safe-area-inset-bottom))}}</style>
+<a class="oub-selo" href="../paginas-web/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg><span>Projeto conceito · <b>Ouroborus</b></span></a>
+</body>
+</html>

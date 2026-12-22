@@ -3,18 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sistemas: projetos | Ouroborus Technology</title>
-<meta name="description" content="Demonstrações de sistemas sob medida da Ouroborus: CRM de vendas, agenda de horários, controle de estoque e ordens de serviço.">
+<title>Projetos: Sistemas | Ouroborus Technology</title>
+<meta name="description" content="Demonstrações de sistemas sob medida da Ouroborus: CRM de vendas, agenda, controle de estoque e ordens de serviço.">
 <link rel="canonical" href="https://ouroborus.com.br/projetos/sistemas/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Sistemas: projetos | Ouroborus Technology">
-<meta property="og:description" content="Demonstrações de sistemas sob medida da Ouroborus: CRM de vendas, agenda de horários, controle de estoque e ordens de serviço.">
+<meta property="og:title" content="Projetos: Sistemas | Ouroborus Technology">
+<meta property="og:description" content="Demonstrações de sistemas sob medida da Ouroborus: CRM de vendas, agenda, controle de estoque e ordens de serviço.">
 <meta property="og:url" content="https://ouroborus.com.br/projetos/sistemas/">
 <meta name="color-scheme" content="only light">
 <meta name="darkreader-lock">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../projetos.css?v=1">
+<link rel="stylesheet" href="../projetos.css?v=2">
+<link rel="stylesheet" href="sistemas.css?v=2">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -33,38 +34,45 @@
 <div class="cabeca"><div class="caixa">
   <a class="volta" href="../../#projetos"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5M11 6l-6 6 6 6"/></svg>Todos os projetos</a>
   <h1>Sistemas</h1>
-  <p class="lead">Ferramentas para organizar a rotina da empresa. Preparamos quatro demonstrações para você usar aqui mesmo, sem cadastro.</p>
+  <p class="lead">Cada empresa trabalha de um jeito, e o sistema precisa ter a cara dela. Preparamos quatro demonstrações para você usar aqui mesmo, sem cadastro.</p>
   <nav class="trilho" aria-label="Tipos de projeto"><a href="../paginas-web/">Páginas web</a><a href="../lojas-virtuais/">Lojas virtuais</a><a href="../sistemas/" aria-current="page">Sistemas</a><a href="../automacoes/">Automações</a></nav>
 </div></div>
-<section class="projeto"><div class="caixa">
-  <div class="demo-topo surge"><h2>CRM de vendas</h2><p class="texto">Para acompanhar cada cliente, do primeiro contato ao fechamento, com valores e histórico no mesmo lugar.</p></div>
-  <div class="demo surge" id="crm"><div class="barra"><h3>Funil de vendas</h3></div>
-  <div class="numeros"><div>Em aberto<b data-n="aberto"></b></div><div>Fechado<b data-n="fechado"></b></div><div>Conversão<b data-n="taxa"></b></div></div>
-  <div class="funil"></div><div class="ficha"></div>
-  <form class="linha-form"><label>Novo contato<input name="nome" maxlength="40" autocomplete="off" required></label><label>Valor estimado (R$)<input name="valor" type="number" inputmode="decimal" min="1" max="9999999" step="0.01" required></label><button class="acao">Adicionar</button></form>
-  <p class="nota" role="status">Clique em um cliente para abrir a ficha dele.</p></div>
-  <p class="nota">Demonstração com dados fictícios. O que você mudar aqui não fica salvo.</p>
-</div></section><section class="projeto"><div class="caixa">
-  <div class="demo-topo surge"><h2>Agenda de horários</h2><p class="texto">Para quem atende com hora marcada. A equipe vê o dia inteiro e não marca dois clientes no mesmo horário.</p></div>
-  <div class="demo surge" id="agenda"><div class="barra"><h3>Agenda da semana</h3><div class="dias" role="group" aria-label="Dia"><button type="button" aria-pressed="true">Segunda</button><button type="button" aria-pressed="false">Terça</button><button type="button" aria-pressed="false">Quarta</button></div></div>
-  <div class="numeros"><div>Marcados<b data-n="marcados"></b></div><div>Livres<b data-n="livres"></b></div><div>Ocupação<b data-n="ocupacao"></b></div></div>
-  <div class="horarios"></div>
-  <form class="linha-form"><label>Cliente<input name="cliente" maxlength="40" autocomplete="off" required></label><label>Serviço<select name="servico"><option>Atendimento</option><option>Avaliação</option><option>Retorno</option></select></label><button class="acao">Agendar</button></form>
-  <p class="nota" role="status">Escolha um horário livre. Para liberar um horário marcado, clique nele.</p></div>
-  <p class="nota">Demonstração com dados fictícios. O que você mudar aqui não fica salvo.</p>
-</div></section><section class="projeto"><div class="caixa">
-  <div class="demo-topo surge"><h2>Controle de estoque</h2><p class="texto">Entradas e saídas em um toque, com aviso assim que um produto fica abaixo do mínimo.</p></div>
-  <div class="demo surge" id="estoque"><div class="barra"><h3>Produtos</h3><input type="search" placeholder="Buscar produto" aria-label="Buscar produto"></div>
-  <div class="numeros"><div>Unidades<b data-n="unidades"></b></div><div>Valor em estoque<b data-n="valor"></b></div><div>Para repor<b data-n="repor"></b></div></div>
-  <table class="estoque"><thead><tr><th scope="col">Produto</th><th scope="col" class="some">Mínimo</th><th scope="col">Quantidade</th><th scope="col">Situação</th></tr></thead><tbody></tbody></table></div>
-  <p class="nota">Demonstração com dados fictícios. O que você mudar aqui não fica salvo.</p>
-</div></section><section class="projeto"><div class="caixa">
-  <div class="demo-topo surge"><h2>Ordens de serviço</h2><p class="texto">Para assistências, oficinas e prestadores. Cada serviço mostra em que etapa está.</p></div>
-  <div class="demo surge" id="ordens"><div class="barra"><h3>Ordens de serviço</h3></div><div class="quadro"></div>
-  <form class="linha-form"><label>Serviço<input name="servico" maxlength="50" autocomplete="off" required></label><label>Cliente<input name="cliente" maxlength="40" autocomplete="off" required></label><button class="acao">Abrir OS</button></form>
-  <p class="nota" role="status">Inicie, conclua ou abra uma ordem nova.</p></div>
+<section class="projeto t-crm"><div class="caixa">
+  <div class="demo-topo surge"><h2>CRM de vendas</h2><p class="texto">Cada cliente é um cartão que anda pelo funil, com valor, responsável e histórico. Arraste para mudar de etapa.</p></div>
+  <div class="app crm surge" id="crm">
+    <div class="crm-topo"><div>Em aberto<b data-n="aberto"></b></div><div>Fechado<b data-n="fechado"></b></div><div>Conversão<b data-n="taxa"></b></div><div class="crm-regua" aria-hidden="true"></div></div>
+    <div class="crm-quadro"></div><aside class="crm-ficha" aria-label="Ficha do cliente"></aside>
+    <form class="crm-novo"><input name="nome" maxlength="40" autocomplete="off" required placeholder="Novo contato" aria-label="Novo contato"><input name="valor" type="number" inputmode="decimal" min="1" max="9999999" step="0.01" required placeholder="Valor estimado (R$)" aria-label="Valor estimado em reais"><button class="crm-b">Adicionar</button></form>
+  </div>
+  <p class="nota" role="status">Arraste um cartão ou clique nele para abrir a ficha.</p>
   <p class="nota">Demonstração com dados fictícios. O que você mudar aqui não fica salvo.</p>
 </div></section>
+<section class="projeto t-agenda"><div class="caixa">
+  <div class="demo-topo surge"><h2>Agenda da semana</h2><p class="texto">A equipe vê a semana inteira, com uma cor para cada serviço, e não marca dois clientes no mesmo horário.</p></div>
+  <div class="app agenda surge" id="agenda">
+    <div class="ag-lado"><h3>Semana de<br>14 a 18</h3><form><p class="ag-hora" aria-live="polite"></p><label>Cliente<input name="cliente" maxlength="40" autocomplete="off" required></label><label>Serviço<select name="servico"></select></label><label>Duração<select name="duracao"><option value="1">1 hora</option><option value="2">2 horas</option></select></label><button class="ag-b">Agendar</button></form><div class="ag-filtros" role="group" aria-label="Mostrar serviços"></div></div>
+    <div><div class="ag-dias" role="group" aria-label="Dia da semana"></div><div class="ag-semana"></div></div>
+  </div>
+  <p class="nota" role="status">Clique em um espaço livre para agendar. Clique em um horário marcado para desmarcar.</p>
+  <p class="nota">Demonstração com dados fictícios. O que você mudar aqui não fica salvo.</p>
+</div></section>
+<section class="projeto t-estoque"><div class="caixa">
+  <div class="demo-topo surge"><h2>Estoque em prateleiras</h2><p class="texto">A tela imita o depósito. A caixa esvazia a cada saída e fica vermelha quando passa do mínimo.</p></div>
+  <div class="app estq surge" id="estoque">
+    <div class="prateleiras"></div>
+    <div class="estq-lado"><div class="etiqueta" aria-live="polite"></div><div class="mov"><button type="button" aria-label="Dar saída de 1">−</button><b></b><button type="button" aria-label="Dar entrada de 1">+</button></div><div class="compras"></div></div>
+  </div>
+  <p class="nota">Demonstração com dados fictícios. O que você mudar aqui não fica salvo.</p>
+</div></section>
+<section class="projeto t-os"><div class="caixa">
+  <div class="demo-topo surge"><h2>Ordens de serviço</h2><p class="texto">O técnico marca as tarefas no celular, e o escritório acompanha no mesmo instante.</p></div>
+  <div class="app os surge" id="ordens">
+    <div class="os-mesa"><h3>No escritório</h3><div class="os-linhas"></div><p class="os-aviso" role="status">Marque uma tarefa no celular e veja aqui.</p></div>
+    <div class="fone-tec"><div class="fone-tela"></div></div>
+  </div>
+  <p class="nota">Demonstração com dados fictícios. O que você mudar aqui não fica salvo.</p>
+</div></section>
+
 </main>
 <section id="contato"><div class="caixa">
   <h2>Conte-nos sobre o seu negócio.</h2>
@@ -72,6 +80,7 @@
   <div class="acoes"><a class="btn" href="https://wa.me/5516992793465?text=Ol%C3%A1.%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Falar no WhatsApp</a><a class="tel" href="tel:+5516992793465">(16) 99279-3465</a></div>
 </div></section>
 <footer class="rodape"><div class="caixa"><span>Ouroborus Technology <span class="cnpj">CNPJ 70.044.336/0001-31</span></span><span>Cravinhos, SP</span></div></footer>
-<script src="../projetos.js?v=1"></script>
+<script src="../projetos.js?v=2"></script>
+<script src="sistemas.js?v=2"></script>
 </body>
 </html>

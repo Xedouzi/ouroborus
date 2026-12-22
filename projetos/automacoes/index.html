@@ -3,18 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Automações: projetos | Ouroborus Technology</title>
-<meta name="description" content="Demonstrações de automações da Ouroborus: relatório a partir de planilha, recibo automático e lembretes de vencimento.">
+<title>Projetos: Automações | Ouroborus Technology</title>
+<meta name="description" content="Demonstrações de automações da Ouroborus: workflows de pedido, atendimento com IA, leads e fechamento, além de relatório, recibo e lembretes.">
 <link rel="canonical" href="https://ouroborus.com.br/projetos/automacoes/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Automações: projetos | Ouroborus Technology">
-<meta property="og:description" content="Demonstrações de automações da Ouroborus: relatório a partir de planilha, recibo automático e lembretes de vencimento.">
+<meta property="og:title" content="Projetos: Automações | Ouroborus Technology">
+<meta property="og:description" content="Demonstrações de automações da Ouroborus: workflows de pedido, atendimento com IA, leads e fechamento, além de relatório, recibo e lembretes.">
 <meta property="og:url" content="https://ouroborus.com.br/projetos/automacoes/">
 <meta name="color-scheme" content="only light">
 <meta name="darkreader-lock">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../projetos.css?v=1">
+<link rel="stylesheet" href="../projetos.css?v=2">
+<link rel="stylesheet" href="automacoes.css?v=2">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -33,27 +34,44 @@
 <div class="cabeca"><div class="caixa">
   <a class="volta" href="../../#projetos"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5M11 6l-6 6 6 6"/></svg>Todos os projetos</a>
   <h1>Automações</h1>
-  <p class="lead">Tarefas repetidas que passam a acontecer sozinhas. Preparamos três demonstrações para você testar aqui mesmo.</p>
+  <p class="lead">Tarefas repetidas que passam a acontecer sozinhas. Execute os workflows, mude a situação e veja o caminho que cada um segue.</p>
   <nav class="trilho" aria-label="Tipos de projeto"><a href="../paginas-web/">Páginas web</a><a href="../lojas-virtuais/">Lojas virtuais</a><a href="../sistemas/">Sistemas</a><a href="../automacoes/" aria-current="page">Automações</a></nav>
 </div></div>
-<section class="projeto"><div class="caixa">
-  <div class="demo-topo surge"><h2>Da planilha ao relatório</h2><p class="texto">Cole as vendas do período e receba os totais por produto. Você pode trocar os dados do exemplo.</p></div>
-  <div class="demo surge" id="planilha"><ol class="etapas"><li><b>Planilha</b>As vendas chegam em lista</li><li><b>Cálculo</b>Os totais são somados por produto</li><li><b>Relatório</b>O resumo sai pronto para baixar</li></ol><div class="lados"><div class="campos"><label>Vendas (produto; quantidade; valor)<textarea rows="8" spellcheck="false">Produto; Quantidade; Valor
-Camiseta; 12; 59,90
-Boné; 7; 45,00
-Mochila; 3; 189,90
-Camiseta; 5; 59,90
-Garrafa; 9; 74,90</textarea></label><button type="button" class="acao">Gerar relatório</button></div><div class="saida" aria-live="polite"></div></div></div>
-  <p class="nota">Os dados são processados no seu navegador e não são enviados a ninguém.</p>
-</div></section><section class="projeto"><div class="caixa">
-  <div class="demo-topo surge"><h2>Recibo automático</h2><p class="texto">Preencha três campos e o recibo fica pronto, com o valor por extenso e a data do dia.</p></div>
-  <div class="demo surge" id="recibo"><ol class="etapas"><li><b>Dados</b>Nome, valor e serviço</li><li><b>Documento</b>O valor por extenso é escrito sozinho</li><li><b>Entrega</b>O recibo sai pronto para enviar</li></ol><div class="lados"><form class="campos"><label>Cliente<input name="nome" maxlength="60" value="Cliente 18" autocomplete="off"></label><label>Valor (R$)<input name="valor" type="number" inputmode="decimal" min="0.01" max="999999.99" step="0.01" value="1250.50"></label><label>Referente a<input name="ref" maxlength="90" value="manutenção mensal" autocomplete="off"></label></form><div class="saida"><div class="papel-recibo"></div><button type="button" class="acao leve">Copiar recibo</button></div></div></div>
-  <p class="nota">Demonstração. Os dados não são enviados nem salvos.</p>
-</div></section><section class="projeto"><div class="caixa">
-  <div class="demo-topo surge"><h2>Lembrete de vencimento</h2><p class="texto">O sistema confere quem está para vencer e prepara a mensagem de cada cliente.</p></div>
-  <div class="demo surge" id="lembretes"><ol class="etapas"><li><b>Vencimentos</b>A lista é conferida todos os dias</li><li><b>Regra</b>Você decide a antecedência</li><li><b>Mensagem</b>Cada cliente recebe o texto certo</li></ol><div class="lados"><div class="campos"><label>Avisar com antecedência de<select><option value="1">1 dia</option><option value="3" selected>3 dias</option><option value="7">7 dias</option></select></label><div class="numeros" style="grid-template-columns:1fr 1fr;margin:0"><div>Mensagens hoje<b data-n="env"></b></div><div>Aguardando<b data-n="esp"></b></div></div></div><div class="saida"><ul class="avisos" aria-live="polite"></ul></div></div></div>
+<section class="projeto t-fluxo"><div class="caixa">
+  <div class="demo-topo surge"><h2>Workflows em ação</h2><p class="texto">Clique em uma etapa para ver o que ela faz. No computador, você também pode arrastar.</p></div>
+  <div class="fx surge" id="workflows">
+    <div class="fx-abas" role="tablist" aria-label="Workflows"></div>
+    <div class="fx-barra"><p></p><div class="fx-caso" role="group" aria-label="Situação"></div><button type="button" class="fx-rodar"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.500v17l14-8.500z"/></svg>Executar</button></div>
+    <div class="fx-corpo"><div class="fx-rola"><div class="fx-tela"><svg aria-hidden="true"></svg></div></div><aside class="fx-lado" aria-label="Detalhes da etapa"></aside></div>
+    <ol class="fx-log" aria-label="Execução"></ol>
+  </div>
   <p class="nota">Demonstração com dados fictícios. Nenhuma mensagem é enviada.</p>
 </div></section>
+<section class="projeto t-plan"><div class="caixa">
+  <div class="demo-topo surge"><h2>Da planilha ao relatório</h2><p class="texto">Edite as vendas na planilha. O relatório se refaz a cada número digitado.</p></div>
+  <div class="pl surge" id="planilha">
+    <div class="pl-folha"><header>vendas-do-mes<button type="button">Nova linha</button></header><table><thead><tr><th scope="col" aria-label="Linha"></th><th scope="col">Produto</th><th scope="col">Quantidade</th><th scope="col">Valor</th></tr></thead><tbody></tbody></table></div>
+    <div class="pl-rel"><h3>Faturamento<b aria-live="polite"></b></h3><ul class="pl-graf"></ul><button type="button" class="pl-b">Baixar relatório</button></div>
+  </div>
+  <p class="nota">Os dados são processados no seu navegador e não são enviados a ninguém.</p>
+</div></section>
+<section class="projeto t-rec"><div class="caixa">
+  <div class="demo-topo surge"><h2>Recibo automático</h2><p class="texto">Preencha três campos e o recibo fica pronto, com o valor por extenso e a data do dia.</p></div>
+  <div class="rec surge" id="recibo">
+    <form><label>Cliente<input name="nome" maxlength="60" value="Cliente 18" autocomplete="off"></label><label>Valor (R$)<input name="valor" type="number" inputmode="decimal" min="0.01" max="999999.99" step="0.01" value="1250.50"></label><label>Referente a<input name="ref" maxlength="90" value="manutenção mensal" autocomplete="off"></label><button type="button" class="rec-b">Copiar recibo</button></form>
+    <div class="rec-papel"></div>
+  </div>
+  <p class="nota">Os dados não são enviados nem salvos.</p>
+</div></section>
+<section class="projeto t-lem"><div class="caixa">
+  <div class="demo-topo surge"><h2>Lembrete de vencimento</h2><p class="texto">Escolha a antecedência. Cada cliente recebe a mensagem certa para a situação dele.</p></div>
+  <div class="lem surge" id="lembretes">
+    <div><h3></h3><div class="lem-faixa"><input type="range" min="1" max="10" value="3" aria-label="Dias de antecedência"></div><div class="lem-linha"></div></div>
+    <div class="zapfone"><div aria-live="polite"></div></div>
+  </div>
+  <p class="nota">Demonstração com dados fictícios. Nenhuma mensagem é enviada.</p>
+</div></section>
+
 </main>
 <section id="contato"><div class="caixa">
   <h2>Conte-nos sobre o seu negócio.</h2>
@@ -61,6 +79,7 @@ Garrafa; 9; 74,90</textarea></label><button type="button" class="acao">Gerar rel
   <div class="acoes"><a class="btn" href="https://wa.me/5516992793465?text=Ol%C3%A1.%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Falar no WhatsApp</a><a class="tel" href="tel:+5516992793465">(16) 99279-3465</a></div>
 </div></section>
 <footer class="rodape"><div class="caixa"><span>Ouroborus Technology <span class="cnpj">CNPJ 70.044.336/0001-31</span></span><span>Cravinhos, SP</span></div></footer>
-<script src="../projetos.js?v=1"></script>
+<script src="../projetos.js?v=2"></script>
+<script src="automacoes.js?v=2"></script>
 </body>
 </html>
