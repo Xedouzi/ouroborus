@@ -28,7 +28,6 @@
 .crm-col h4::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
 .crm-col>p{font-size:13.5px;color:#A9ACDC;margin-bottom:12px;font-variant-numeric:tabular-nums}
 .crm-col ul{display:grid;gap:9px}
-.lead{margin:0;max-width:none}
 .negocio{width:100%;text-align:left;padding:13px;border-radius:11px;background:#1B1D45;display:grid;gap:9px;transition:background-color .18s ease,transform .16s var(--ease),opacity .18s ease;cursor:grab}
 .negocio:active{cursor:grabbing}
 .negocio b{font-size:15.5px;font-weight:560;color:#fff}
